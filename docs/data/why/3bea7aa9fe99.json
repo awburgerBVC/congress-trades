@@ -1,0 +1,161 @@
+{
+ "amounts": [
+  {
+   "amount": "$100,001 - $250,000",
+   "owner": "Child"
+  }
+ ],
+ "analysis": {
+  "caveats": "Disclosures give only dollar ranges and may be filed up to 45 days after a trade; this one took 15 days. Much of the trade-pattern data comes from third-party trackers, whose totals differ, and I did not verify each line against the official filing. I found no statement from the member or an adviser about the reason for the August 25 sales or who manages the account. The absence of later trades in trackers does not prove the account was closed or moved. Nothing found suggests wrongdoing, and the timing near insider sales is not evidence of it.",
+  "committee_relevance": "No meaningful link found. The House Agriculture and Science, Space, and Technology Committees have no evident direct jurisdiction over an athletic club operator. I found no related hearing, contract or bill, though my search was not exhaustive.",
+  "likely_reasons": [
+   {
+    "confidence": "high",
+    "evidence": "About 31 sales were dated August 25 across industrial, travel, consumer, financial and health-related names. A tracker labels them full sales, including LTH. The account had bought LTH the previous day, which is hard to square with a developing negative view on the company. A tracker updated in late November still showed August 25 as the latest trade.",
+    "reason": "Account-wide liquidation, restructuring or strategy/manager change (inference; the specific trigger is unknown)"
+   },
+   {
+    "confidence": "medium",
+    "evidence": "Frequent small buys across dozens of stocks, followed by a single-day exit, resemble managed-account activity. The member's 2024 new-filer report shows family trusts for dependent children. I found nothing confirming who directs this account's trades.",
+    "reason": "Trading directed by an outside manager or trustee under a portfolio-wide strategy"
+   },
+   {
+    "confidence": "low",
+    "evidence": "Maryland Bay News reports that she cosponsored a bill to bar members and their families, including dependent children, from holding individual stocks. That article appeared after the sale. I found no statement linking the August 25 sales to this.",
+    "reason": "Moving the child's account away from individual stocks to reduce conflict-of-interest or political criticism (speculation)"
+   },
+   {
+    "confidence": "low",
+    "evidence": "Some August valuation commentary called the shares expensive and large insider sales were occurring. Other coverage was positive, the company had just raised guidance, and the account sold many unrelated stocks the same day.",
+    "reason": "Company-specific concerns such as valuation or heavy insider selling (speculation, unlikely to be the main driver)"
+   }
+  ],
+  "pattern": "The account made about 13 small-to-mid-size LTH purchases from July 17 to August 24 and one sale. Adding the dollar ranges for those buys, including a July 29 purchase shown by trackers but missing from the supplied list, gives roughly $55,000-$300,000. That is consistent with the $100,001-$250,000 sale closing the position. More broadly, the member's reports show frequent trading in dependent and joint accounts across many stocks. The sale price was close to late-July and early-August levels, so the gain or loss was probably modest (inference; actual cost basis is not disclosed).",
+  "sources": [
+   {
+    "title": "House Clerk Periodic Transaction Report 20035408",
+    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035408.pdf"
+   },
+   {
+    "title": "Delaney child account audit (The Stochastic Parrot)",
+    "url": "https://thestochasticparrot.com/audits/delaney-child-account"
+   },
+   {
+    "title": "StockTools: April McClain Delaney trades",
+    "url": "https://stocktools.ai/congress/april-mcclain-delaney"
+   },
+   {
+    "title": "Business Quant: April McClain Delaney trades",
+    "url": "https://businessquant.com/congress-trades/politicians/april-mcclain-delaney-m001232"
+   },
+   {
+    "title": "The Company Chronicle: LTH congressional trades",
+    "url": "https://thecompanychronicle.com/stock/LTH"
+   },
+   {
+    "title": "Maryland Bay News on the dependent-child account",
+    "url": "https://mdbaynews.com/2026/09/12/april-mcclain-delaney-dependent-child-stock-trades-congress-ban/"
+   },
+   {
+    "title": "House Clerk 2024 new filer financial disclosure",
+    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2024/10066122.pdf"
+   },
+   {
+    "title": "Life Time Q2 2026 earnings release (SEC)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001869198/000186919826000041/lth-20260630xex991.htm"
+   },
+   {
+    "title": "Life Time Q3 2026 earnings release (SEC)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001869198/000186919826000053/lth-20260930xex991.htm"
+   },
+   {
+    "title": "Life Time holder sells 2.9M shares at $43.80 (StockTitan)",
+    "url": "https://www.stocktitan.net/sec-filings/LTH/form-4-life-time-group-holdings-inc-insider-trading-activity-51c3d3465382.html"
+   },
+   {
+    "title": "Life Time holders sell 5.1M shares at $43.16 (StockTitan)",
+    "url": "https://www.stocktitan.net/sec-filings/LTH/form-4-life-time-group-holdings-inc-insider-trading-activity-f7ac118118f8.html"
+   },
+   {
+    "title": "MarketBeat: LTH consensus rating, August 25, 2026",
+    "url": "https://www.marketbeat.com/instant-alerts/consensus-life-time-group-holdings-inc-nyse-lth-receives-consensus-rating-of-buy-from-brokerages-2026-08-25/"
+   },
+   {
+    "title": "Is Life Time Trading At A Premium To Fair Value? (Yahoo Finance)",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/life-time-group-holdings-lth-101256448.html"
+   }
+  ],
+  "summary": "The August 25 sale of Life Time stock in a dependent child's account was one of about 31 sales that day across many unrelated companies, and it apparently closed a position built only weeks earlier. The most likely explanation is an account-level liquidation or restructuring rather than a view on Life Time, but I found no public statement giving the reason.",
+  "timeline": [
+   {
+    "date": "2026-07-17",
+    "event": "First LTH purchase in the listed series ($1,001-$15,000)."
+   },
+   {
+    "date": "2026-07-30",
+    "event": "Life Time reports Q2 results above expectations and raises 2026 guidance."
+   },
+   {
+    "date": "2026-07-31",
+    "event": "Dependent account buys $15,001-$50,000 of LTH."
+   },
+   {
+    "date": "2026-08-03",
+    "event": "Another $15,001-$50,000 LTH purchase. Goldman Sachs initiates coverage the same day."
+   },
+   {
+    "date": "2026-08-10",
+    "event": "Leonard Green-linked funds sell about 5.1 million LTH shares at $43.16."
+   },
+   {
+    "date": "2026-08-24",
+    "event": "Last disclosed LTH purchase ($1,001-$15,000)."
+   },
+   {
+    "date": "2026-08-25",
+    "event": "LTH sale of $100,001-$250,000, alongside many other sales in the child's account. Close was $44.55."
+   },
+   {
+    "date": "2026-08-26",
+    "event": "Leonard Green-linked funds sell about 2.9 million LTH shares at $43.80."
+   },
+   {
+    "date": "2026-09-09",
+    "event": "Periodic transaction report filed, 15 days after the sale."
+   },
+   {
+    "date": "2026-10-29",
+    "event": "Life Time reports Q3 results and raises its 2026 outlook again."
+   }
+  ]
+ },
+ "generated": "2026-12-23",
+ "id": "3bea7aa9fe99",
+ "model": "claude-sonnet-5-6",
+ "price_context": {
+  "close_on_trade_date": 44.55,
+  "latest_close": 43.48,
+  "latest_date": "2026-12-21",
+  "pct_30d_before_trade": 5.2,
+  "pct_since_trade": -2.4
+ },
+ "searches": 8,
+ "trade": {
+  "asset": "Life Time Group Holdings, Inc. - Common Stock",
+  "chamber": "House",
+  "committees": [
+   "House Committee on Agriculture",
+   "House Committee on Science, Space, and Technology"
+  ],
+  "filed": "2026-09-09",
+  "location": "MD-6",
+  "name": "April McClain Delaney",
+  "party": "D",
+  "role": null,
+  "ticker": "LTH",
+  "title": "Representative",
+  "trade_date": "2026-08-25",
+  "type": "Sale",
+  "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035408.pdf"
+ }
+}

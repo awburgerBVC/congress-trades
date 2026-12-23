@@ -1,0 +1,153 @@
+{
+ "amounts": [
+  {
+   "amount": "$100,001 - $250,000",
+   "owner": "Child"
+  }
+ ],
+ "analysis": {
+  "caveats": "Amounts are ranges, so the exact size and any gain or loss are unknown. Disclosures can lag trades by up to 45 days, although this one took 15. The filing does not say who chose the trades or why. Much of the trade detail comes from third-party aggregators, whose totals differ, and I did not review the full official filing line by line. I did not establish whether proceeds were reinvested or whether later reports show new activity. I found no statement from her office about these sales, which does not mean none exists. Nothing found indicates wrongdoing.",
+  "committee_relevance": "Little to none apparent. Agriculture and Science, Space, and Technology do not have primary jurisdiction over clinical lab reimbursement or most lab-testing regulation. I found no committee hearing, contract or briefing tied to Labcorp around the trade, though my search for one was not exhaustive.",
+  "likely_reasons": [
+   {
+    "confidence": "high",
+    "evidence": "An outside tally counts 31 sales dated August 25 in the September 9 filing, across industrial, financial, consumer and health names. Trackers show Labcorp and others as full sales. The reason for the restructuring (new strategy or manager, move to funds, cash need, or ethics optics) is not documented.",
+    "reason": "Account-wide liquidation or restructuring of the dependent child's stock portfolio"
+   },
+   {
+    "confidence": "medium",
+    "evidence": "A blog from an apparent political opponent quotes Delaney's disclosures as saying a third party has trading discretion. The filings show frequent small trades across many names, which fits a managed account (inference). I did not confirm the wording in an official filing or that it applies to this account.",
+    "reason": "Decision made by a third-party manager rather than by the member"
+   },
+   {
+    "confidence": "low",
+    "evidence": "Delaney cosponsors H.R. 5106, which would bar members and dependent children from owning individual stocks. The House passed a separate trading measure on July 22, 2026, which she voted against. Nothing found ties the August 25 sales to either.",
+    "reason": "Speculative: reducing individual-stock exposure amid scrutiny of congressional trading"
+   },
+   {
+    "confidence": "low",
+    "evidence": "The stock had risen about 13.8% in the 30 days before the trade and was near its 52-week high and the reported average analyst target. Small partial sales also occurred August 5-7. The simultaneous sale of many other stocks makes a Labcorp-specific motive less likely. Tax-loss selling does not fit well given the rally, though the account's cost basis is unknown.",
+    "reason": "Taking gains or acting on Labcorp's valuation after a rally (unlikely as a stand-alone motive)"
+   }
+  ],
+  "pattern": "All transactions seen in the reviewed filings are in dependent-child accounts or, per one aggregator for 2026 as a whole, joint or dependent accounts. Activity is heavy, with many small buys and partial sales across a recurring set of mid- and large-cap names. Labcorp had small partial sales on August 5-7, followed by the large August 25 sale. The August 25 cluster, with several six-figure full exits, is a sharp break from the usual small trades.",
+  "sources": [
+   {
+    "title": "House Clerk Periodic Transaction Report 20035408 (filed 2026-09-09)",
+    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035408.pdf"
+   },
+   {
+    "title": "The Stochastic Parrot: audit of Delaney dependent-child filings",
+    "url": "https://thestochasticparrot.com/audits/delaney-child-account"
+   },
+   {
+    "title": "StockTools: April McClain Delaney trades",
+    "url": "https://stocktools.ai/congress/april-mcclain-delaney"
+   },
+   {
+    "title": "GetMarketAlerts: April McClain Delaney trades",
+    "url": "https://getmarketalerts.com/trades/april-mcclain-delaney"
+   },
+   {
+    "title": "Maryland Bay News: Delaney family account and trading-ban votes",
+    "url": "https://mdbaynews.com/2026/09/12/april-mcclain-delaney-dependent-child-stock-trades-congress-ban/"
+   },
+   {
+    "title": "Ethan for MD blog: The Delaney Family Business",
+    "url": "https://ethanformd.substack.com/p/what-i-found-when-i-started-doing?triedRedirect=true"
+   },
+   {
+    "title": "Labcorp Q2 2026 results (SEC 8-K exhibit)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000920148/000092014826000162/form8-kexhibit9912q26.htm"
+   },
+   {
+    "title": "Labcorp investor day release, September 2026 (SEC)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000920148/000092014826000201/formpr091026ex991investord.htm"
+   },
+   {
+    "title": "Labcorp Q3 2026 results (SEC 8-K exhibit)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000920148/000092014826000213/form8-kexhibit9913q26.htm"
+   },
+   {
+    "title": "Labcorp stock price history (6ix)",
+    "url": "https://6ix.com/deck/3ho0qka3/labcorp-holdings-q3-2026-earnings-presentation"
+   },
+   {
+    "title": "Daily Political: Labcorp analyst ratings and insider sales",
+    "url": "https://www.dailypolitical.com/2026/09/18/labcorp-nyselh-updates-fy-2026-earnings-guidance.html"
+   },
+   {
+    "title": "Ad-hoc News: Labcorp near 52-week high, price target",
+    "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/labcorp-stock-holds-above-330-as-hsbc-lifts-its-price-target/69992936"
+   }
+  ],
+  "summary": "The $100,001-$250,000 Labcorp sale came from a dependent child's account on the same day as about 30 other stock sales, so it was most likely a portfolio-wide restructuring or liquidation and not a call on Labcorp. I found no public explanation for the August 25 selling and no meaningful link between Labcorp and Delaney's committees.",
+  "timeline": [
+   {
+    "date": "2026-07-22",
+    "event": "House passed a congressional trading measure (Roll Call 280); Delaney voted no, according to Maryland Bay News."
+   },
+   {
+    "date": "2026-07-30",
+    "event": "Labcorp beat Q2 estimates, raised 2026 guidance and reported a $1.0 billion increase in buyback authorization."
+   },
+   {
+    "date": "2026-08-05",
+    "event": "First of three small partial Labcorp sales from the child's account (August 5, 6 and 7)."
+   },
+   {
+    "date": "2026-08-17",
+    "event": "A Labcorp director sold 3,000 shares at $318.02. This is unrelated public information, with no known link to this trade."
+   },
+   {
+    "date": "2026-08-25",
+    "event": "Labcorp sale of $100,001-$250,000 (close $337.68), alongside many other sales in the same child's account."
+   },
+   {
+    "date": "2026-09-09",
+    "event": "Periodic Transaction Report filed, 15 days after the trade and within the 45-day limit."
+   },
+   {
+    "date": "2026-09-10",
+    "event": "Labcorp investor day filing reaffirmed 2026 guidance; shares fell about 4.4% that day to $306.96."
+   },
+   {
+    "date": "2026-10-28",
+    "event": "Labcorp reported Q3 results and raised full-year guidance."
+   },
+   {
+    "date": "2026-12-21",
+    "event": "Shares closed at $380.49, about 13.1% above the trade-date close, so the sale missed later gains."
+   }
+  ]
+ },
+ "generated": "2026-12-23",
+ "id": "0faba29a67b3",
+ "model": "claude-sonnet-5-6",
+ "price_context": {
+  "close_on_trade_date": 337.68,
+  "latest_close": 380.49,
+  "latest_date": "2026-12-21",
+  "pct_30d_before_trade": 13.8,
+  "pct_since_trade": 13.1
+ },
+ "searches": 8,
+ "trade": {
+  "asset": "Labcorp Holdings Inc. Common Stock",
+  "chamber": "House",
+  "committees": [
+   "House Committee on Agriculture",
+   "House Committee on Science, Space, and Technology"
+  ],
+  "filed": "2026-09-09",
+  "location": "MD-6",
+  "name": "April McClain Delaney",
+  "party": "D",
+  "role": null,
+  "ticker": "LH",
+  "title": "Representative",
+  "trade_date": "2026-08-25",
+  "type": "Sale",
+  "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035408.pdf"
+ }
+}

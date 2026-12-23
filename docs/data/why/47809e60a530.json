@@ -1,0 +1,128 @@
+{
+ "amounts": [
+  {
+   "amount": "$100,001 - $250,000",
+   "owner": "Child"
+  }
+ ],
+ "analysis": {
+  "caveats": "Disclosures give only dollar ranges and can be filed up to 45 days late. I did not open the original PDF for filing 20035408; details of it come from third-party trackers, whose transaction counts differ (one lists 64 and others 78). Some trackers also differ on the member's historical trade totals. I found no statement from her office, but my search was limited and did not establish whether later filings show the proceeds being reinvested. Price figures since the trade are as supplied. Nothing found indicates illegal conduct or use of non-public information.",
+  "committee_relevance": "There is a general overlap but no specific link found. Trimble makes positioning and geospatial technology, which can touch Science, Space, and Technology topics. From background knowledge not checked in this research, it also has agriculture technology exposure, including a minority stake in the PTx Trimble venture with AGCO. I did not run a dedicated search of committee hearings, bills or federal contracts, so I cannot rule out relevant activity. The breadth of the same-day selling makes a committee-driven explanation unlikely. This is an inference.",
+  "likely_reasons": [
+   {
+    "confidence": "high",
+    "evidence": "An audit of House filing 20035408 counts 31 sales dated 2026-08-25, spanning many unrelated industries. Trackers list the Trimble sale as a full exit. Some names sold that day had small purchases in the account days earlier (e.g., ESE, LTH, FWONK), which suggests the block sale was a separate decision from routine stock picking.",
+    "reason": "Part of an account-wide liquidation or restructuring, such as a change of manager or strategy, a shift to funds, or raising cash. The fact of the block sale is documented; the motive behind it is inference."
+   },
+   {
+    "confidence": "low",
+    "evidence": "Maryland Bay News reported that the member cosponsored a bill to ban individual stock ownership by members, spouses and dependent children, while also drawing attention to trading in this account. I found no statement linking the sales to that. Its article appeared after the trade.",
+    "reason": "Speculation: reducing individual-stock exposure because of ethics or political concerns about congressional trading."
+   },
+   {
+    "confidence": "low",
+    "evidence": "TRMB rose 12.3% in the 30 days before the trade (user-supplied price data), after the August 12 earnings beat and guidance raise. The simultaneous sale of many other stocks makes a Trimble-specific timing decision much less likely.",
+    "reason": "Speculation: taking gains or trimming after a short-term rally."
+   }
+  ],
+  "pattern": "Trackers show four TRMB sales attributed to April McClain Delaney and no purchases: February 2025, two on January 28-29, 2026, and this much larger one. The account trades often, mostly in the $1,001-$15,000 range, across many mid- and large-cap stocks, and the filings reviewed by news and audit sites are coded as dependent child. Her annual disclosure refers to a fund manager letter on file with the Ethics Committee, but I could not confirm that it covers this brokerage account or who makes its trading decisions.",
+  "sources": [
+   {
+    "title": "Trimble Announces Second Quarter 2026 Results and Raises Full Year Guidance",
+    "url": "https://news.trimble.com/2026-08-12-Trimble-Announces-Second-Quarter-2026-Results-and-Raises-Full-Year-Guidance"
+   },
+   {
+    "title": "Trimble Inc. stock extends gains after Barclays raises target",
+    "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/trimble-inc-stock-extends-gains-after-barclays-raises-target/70126039"
+   },
+   {
+    "title": "Delaney Discloses 140 Trades in Two Filings (audit)",
+    "url": "https://thestochasticparrot.com/audits/delaney-child-account"
+   },
+   {
+    "title": "Disclosure Board: filing 20035408",
+    "url": "https://disclosureboard.com/filing/20035408/"
+   },
+   {
+    "title": "Delaney's Family Account Kept Buying Stock (Maryland Bay News)",
+    "url": "https://mdbaynews.com/2026/09/12/april-mcclain-delaney-dependent-child-stock-trades-congress-ban/"
+   },
+   {
+    "title": "TRMB Congress Stock Trades (Kadoa)",
+    "url": "https://www.kadoa.com/congress/ticker/TRMB"
+   },
+   {
+    "title": "House PTR 20033921 (January 2026 trades)",
+    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033921.pdf"
+   },
+   {
+    "title": "House Financial Disclosure 10066122",
+    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2024/10066122.pdf"
+   },
+   {
+    "title": "Trimble (TRMB) Stock Unloaded by Rep. April McClain Delaney (MarketBeat)",
+    "url": "https://www.marketbeat.com/instant-alerts/congress-trimble-nasdaq-trmb-stock-unloaded-rep-april-mcclain-delaney-2026-09-11/"
+   }
+  ],
+  "summary": "The August 25 sale of $100,001-$250,000 of Trimble from a dependent child's account came the same day as about 30 other sales in that account, which points to a portfolio-wide restructuring or cash-out rather than a view on Trimble. Why the account was sold down is not publicly known from what I found.",
+  "timeline": [
+   {
+    "date": "2026-01-28",
+    "event": "Small partial sale of TRMB ($1,001-$15,000) disclosed for the member's household; trackers attribute it to April McClain Delaney."
+   },
+   {
+    "date": "2026-01-29",
+    "event": "Second small partial TRMB sale ($1,001-$15,000)."
+   },
+   {
+    "date": "2026-08-12",
+    "event": "Trimble reports Q2 results above expectations, raises 2026 revenue and non-GAAP EPS guidance, and authorizes a $1.0 billion buyback. GAAP guidance shows a loss per share."
+   },
+   {
+    "date": "2026-08-19",
+    "event": "Barclays keeps an Overweight rating and raises its price target from $79 to $80."
+   },
+   {
+    "date": "2026-08-25",
+    "event": "Dependent child's account sells TRMB ($100,001-$250,000; close $59.43) along with many other holdings."
+   },
+   {
+    "date": "2026-09-09",
+    "event": "Periodic transaction report filed, 15 days after the sale and within the 45-day limit."
+   },
+   {
+    "date": "2026-12-21",
+    "event": "TRMB at $56.29, 5.3% below the trade-date close (user-supplied data)."
+   }
+  ]
+ },
+ "generated": "2026-12-23",
+ "id": "47809e60a530",
+ "model": "claude-sonnet-5-6",
+ "price_context": {
+  "close_on_trade_date": 59.43,
+  "latest_close": 56.29,
+  "latest_date": "2026-12-21",
+  "pct_30d_before_trade": 12.3,
+  "pct_since_trade": -5.3
+ },
+ "searches": 8,
+ "trade": {
+  "asset": "Trimble Inc. - Common Stock",
+  "chamber": "House",
+  "committees": [
+   "House Committee on Agriculture",
+   "House Committee on Science, Space, and Technology"
+  ],
+  "filed": "2026-09-09",
+  "location": "MD-6",
+  "name": "April McClain Delaney",
+  "party": "D",
+  "role": null,
+  "ticker": "TRMB",
+  "title": "Representative",
+  "trade_date": "2026-08-25",
+  "type": "Sale",
+  "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035408.pdf"
+ }
+}

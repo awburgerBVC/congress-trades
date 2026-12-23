@@ -1,0 +1,149 @@
+{
+ "amounts": [
+  {
+   "amount": "$100,001 - $250,000",
+   "owner": "Child"
+  }
+ ],
+ "analysis": {
+  "caveats": "Amounts are broad ranges, so the position size, price and gain or loss are unknown. Much of the trade detail comes from third-party trackers; I saw only fragments of the official Aug 25 filing. The trust structure was seen on a CDW entry, not confirmed for LYV. I found nothing establishing who directs the account or whether later filings show the money being reinvested. Reports can be filed up to 45 days after a trade, though this one took 15. Nothing found suggests wrongdoing.",
+  "committee_relevance": "No direct connection found. Agriculture and Science, Space, and Technology do not oversee antitrust enforcement, ticketing or live entertainment. I did not search hearing or briefing records exhaustively.",
+  "likely_reasons": [
+   {
+    "confidence": "high",
+    "evidence": "Filing 20035408 (78 transactions, 58 of them sells) includes 31 sales dated Aug 25, many marked as full sales in the $100,001-$250,000 range, across unrelated industries. LYV is listed as a full sale.",
+    "reason": "Part of an account-wide liquidation or restructuring"
+   },
+   {
+    "confidence": "low",
+    "evidence": "The account bought small amounts of LTH, FWONK and ESE on Aug 24 and tracker data show large or full exits the next day. This hints that a separate decision overrode routine trading. I found no document confirming a manager change, the use of the proceeds or any stated reason.",
+    "reason": "A change of manager or strategy, or a move to cash or diversified holdings (speculation)"
+   },
+   {
+    "confidence": "low",
+    "evidence": "Small partial sales on June 1, 2 and 12, July 20 and 21, and Aug 14 and 17 preceded the full exit. Frequent small trades across many names are consistent with managed-account activity, but the filings reviewed do not establish who chose the trades.",
+    "reason": "Continuation of an existing gradual reduction in LYV, possibly by whoever manages the account"
+   },
+   {
+    "confidence": "low",
+    "evidence": "LYV was near its 52-week high after a July 30 earnings report, while antitrust remedies, including a possible Ticketmaster divestiture, and an FTC suit were pending. These risks had been public for months, and the same-day sale of many unrelated stocks argues against this explanation.",
+    "reason": "A company-specific view on legal risk or valuation (possible but unsupported)"
+   }
+  ],
+  "pattern": "Trackers show 10 LYV transactions by the member's household disclosures: a partial sale in February 2025, a purchase in December 2025, seven small partial sales from June to August 2026, and the Aug 25 full sale. The reports reviewed by Maryland Bay News attribute every transaction to a dependent child, with frequent trading across many stocks. That outlet also reports that she has cosponsored a bill to ban individual stock ownership and trading by members and their families, and that she voted no on a separate trading measure in July 2026.",
+  "sources": [
+   {
+    "title": "House Periodic Transaction Report 20035408",
+    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035408.pdf"
+   },
+   {
+    "title": "The Stochastic Parrot: Delaney child account audit",
+    "url": "https://thestochasticparrot.com/audits/delaney-child-account"
+   },
+   {
+    "title": "StockTools: April McClain Delaney trades",
+    "url": "https://stocktools.ai/congress/april-mcclain-delaney"
+   },
+   {
+    "title": "Kadoa: LYV congressional trades",
+    "url": "https://www.kadoa.com/congress/ticker/LYV"
+   },
+   {
+    "title": "Signal8: April McClain Delaney",
+    "url": "https://signal8.ai/politicians/april-delaney"
+   },
+   {
+    "title": "Maryland Bay News: Delaney dependent child stock trades",
+    "url": "https://mdbaynews.com/2026/09/12/april-mcclain-delaney-dependent-child-stock-trades-congress-ban/"
+   },
+   {
+    "title": "Live Nation 10-Q, quarter ended June 30, 2026",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001335258/000133525826000035/lyv-20260630.htm"
+   },
+   {
+    "title": "Live Index: Live Nation-Ticketmaster antitrust tracker",
+    "url": "https://liveindex.io/live-nation-ticketmaster-antitrust"
+   },
+   {
+    "title": "OrganizerLab: Live Nation verdict status",
+    "url": "https://organizerlab.org/guides/live-nation-verdict-what-it-means/"
+   },
+   {
+    "title": "FTC: Order denying motion to dismiss",
+    "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/LiveNation-OrderDenyingMTD.pdf"
+   },
+   {
+    "title": "Ad-hoc-news: Live Nation stock holds near $182 after earnings beat",
+    "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/live-nation-stock-holds-near-182-after-earnings-beat/69994984"
+   }
+  ],
+  "summary": "The August 25 sale closed out the Live Nation position in a dependent child's account on a day when that account sold dozens of other stocks, so it looks like a portfolio-wide restructuring rather than a view on Live Nation. Why the account was cleared out is not known from what I found, and I found no link to the member's committee work.",
+  "timeline": [
+   {
+    "date": "2025-12-02",
+    "event": "Dependent child account buys LYV ($1,001-$15,000)."
+   },
+   {
+    "date": "2026-04-15",
+    "event": "Federal jury finds Live Nation and Ticketmaster liable on antitrust claims brought by states."
+   },
+   {
+    "date": "2026-05-21",
+    "event": "Plaintiff states propose remedies including divestiture of Ticketmaster."
+   },
+   {
+    "date": "2026-06-01",
+    "event": "First of a series of small partial LYV sales (also June 2 and 12, July 20 and 21, Aug 14 and 17)."
+   },
+   {
+    "date": "2026-07-30",
+    "event": "Live Nation reports Q2 results; secondary coverage describes a beat on estimates."
+   },
+   {
+    "date": "2026-08-25",
+    "event": "Full sale of LYV ($100,001-$250,000), alongside many other sales in the child's account. Close was $186.77."
+   },
+   {
+    "date": "2026-09-09",
+    "event": "Transaction report filed, 15 days after the trade and within the 45-day limit."
+   },
+   {
+    "date": "2026-09-28",
+    "event": "Court order in the FTC case, denying Live Nation's motion to dismiss, is dated after the trade."
+   },
+   {
+    "date": "2026-12-21",
+    "event": "LYV closes at $190.85, 2.2% above the trade-date close."
+   }
+  ]
+ },
+ "generated": "2026-12-23",
+ "id": "c561181c77db",
+ "model": "claude-sonnet-5-6",
+ "price_context": {
+  "close_on_trade_date": 186.77,
+  "latest_close": 190.85,
+  "latest_date": "2026-12-21",
+  "pct_30d_before_trade": 5.4,
+  "pct_since_trade": 2.2
+ },
+ "searches": 8,
+ "trade": {
+  "asset": "Live Nation Entertainment, Inc. - Common Stock",
+  "chamber": "House",
+  "committees": [
+   "House Committee on Agriculture",
+   "House Committee on Science, Space, and Technology"
+  ],
+  "filed": "2026-09-09",
+  "location": "MD-6",
+  "name": "April McClain Delaney",
+  "party": "D",
+  "role": null,
+  "ticker": "LYV",
+  "title": "Representative",
+  "trade_date": "2026-08-25",
+  "type": "Sale",
+  "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035408.pdf"
+ }
+}

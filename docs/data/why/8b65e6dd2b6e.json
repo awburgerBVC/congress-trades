@@ -1,0 +1,166 @@
+{
+ "amounts": [
+  {
+   "amount": "$100,001 - $250,000",
+   "owner": "Child"
+  }
+ ],
+ "analysis": {
+  "caveats": "Disclosures give only dollar ranges, so share count, cost basis, gain and the exact size of the position are unknown. Reports can be filed up to 45 days after a trade; this one took 15. Much of the trade history comes from third-party aggregators, and their trade totals differ. I did not read the official September filing line by line. No explanation from the member's office turned up in my limited searches, which does not mean none exists. The stock was down about 4.2% from the trade date as of December 21, which says nothing about why it was sold. Nothing found indicates use of non-public information or any wrongdoing.",
+  "committee_relevance": "I found little direct connection. Wabtec makes rail equipment and technology. Agriculture and Science, Space, and Technology could touch it indirectly, for example through farm freight or transportation research, but that is my inference. I found no hearing, contract or briefing from either committee tied to Wabtec around the trade date. I did not search committee calendars exhaustively.",
+  "likely_reasons": [
+   {
+    "confidence": "high",
+    "evidence": "Documented: a third-party review of House filing 20035408 counts 31 sales dated August 25 out of 78 rows. They span unrelated businesses, including ITT, Martin Marietta, Nasdaq, Live Nation, STERIS, EMCOR and Wabtec. Inference: selling this many names at once points to a portfolio-level decision.",
+    "reason": "Part of an account-wide liquidation or repositioning, not a Wabtec-specific call"
+   },
+   {
+    "confidence": "medium",
+    "evidence": "Documented: smaller Wabtec sales were disclosed in January, June, July and early August. Inference: the August 25 entry is marked 'Sale' while several recent ones are 'Sale (partial)', which suggests the remaining position was sold.",
+    "reason": "Closing out a position that had already been trimmed for months"
+   },
+   {
+    "confidence": "low",
+    "evidence": "An April 2026 post by a political opponent says her disclosures state that she does not personally trade and gives a third party discretion. I did not verify that wording in an official filing, or that it covers this child's account. A manager's discretion would also not explain why the liquidation happened.",
+    "reason": "Trades directed by a third-party manager"
+   },
+   {
+    "confidence": "low",
+    "evidence": "Maryland Bay News reports that she cosponsors H.R. 5106, which would bar members' dependent children from owning individual stocks, and has faced scrutiny over the child's account. She voted against a different bill, H.R. 7008, on July 22. No source links either bill to these sales.",
+    "reason": "Speculation: reducing individual-stock exposure for ethics, political or policy reasons"
+   },
+   {
+    "confidence": "low",
+    "evidence": "Wabtec closed at $296.94 on the trade date, not far below its 52-week high of $306.64. No source gives a cash need or planning event, and the cost basis is unknown.",
+    "reason": "Speculation: taking gains or raising cash (liquidity, tax, estate or family planning)"
+   }
+  ],
+  "pattern": "Trackers show repeated small Wabtec sales in January, June, July and August 2026, then this much larger one. The child's account trades often: an August 3 report listed 62 transactions across 19 stocks for July, with both purchases and sales. I did not find a Wabtec purchase by the member in the results reviewed, but I did not check the full history.",
+  "sources": [
+   {
+    "title": "House Periodic Transaction Report 20035408",
+    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035408.pdf"
+   },
+   {
+    "title": "Delaney Discloses 140 Trades in Two Filings (The Stochastic Parrot)",
+    "url": "https://thestochasticparrot.com/audits/delaney-child-account"
+   },
+   {
+    "title": "Rep. April McClain Delaney Sells Off Wabtec Shares (MarketBeat)",
+    "url": "https://www.marketbeat.com/instant-alerts/congress-rep-april-mcclain-delaney-sells-off-wabtec-nyse-wab-shares-2026-09-11/"
+   },
+   {
+    "title": "WAB historical prices and congressional trades (Quiver Quantitative)",
+    "url": "https://www.quiverquant.com/stock/WAB/historical-prices/"
+   },
+   {
+    "title": "Wabtec Q2 Earnings & Revenues Beat Estimates, EPS View Raised",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/wabtec-q2-earnings-revenues-beat-170700422.html"
+   },
+   {
+    "title": "Wabtec stock eases after Q2 rally as locomotive deals support freight growth",
+    "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/wabtec-stock-eases-after-q2-rally-as-locomotive-deals-support-freight/70044110"
+   },
+   {
+    "title": "Wabtec stock eases from highs as Citigroup lifts price target",
+    "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/wabtec-stock-eases-from-highs-as-citigroup-lifts-price-target-on-solid-q2/70039995"
+   },
+   {
+    "title": "Wabtec stock holds close to record levels after insider share sale",
+    "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/wabtec-stock-holds-close-to-record-levels-after-insider-share-sale/69986202"
+   },
+   {
+    "title": "Delaney's Family Account Kept Buying Stock (Maryland Bay News)",
+    "url": "https://mdbaynews.com/2026/09/12/april-mcclain-delaney-dependent-child-stock-trades-congress-ban/"
+   },
+   {
+    "title": "April McClain Delaney Reported 62 Dependent-Child Stock Transactions",
+    "url": "https://congressionaltrader.com/blog/april-mcclain-delaney-dependent-child-stock-trades-august-2026"
+   },
+   {
+    "title": "What I Found When I Started Doing Opposition Research (opponent's post)",
+    "url": "https://ethanformd.substack.com/p/what-i-found-when-i-started-doing?triedRedirect=true"
+   }
+  ],
+  "summary": "The August 25 sale of $100,001-$250,000 in Wabtec was made for a dependent child, on the same day as many other stock sales in that account. It most likely reflects an account-wide liquidation or restructuring rather than a view on Wabtec, though the reason for that liquidation has not been publicly explained in anything I found.",
+  "timeline": [
+   {
+    "date": "2026-01-14",
+    "event": "Small Wabtec sale ($1,001-$15,000) disclosed; more followed later in January"
+   },
+   {
+    "date": "2026-06-04",
+    "event": "First of several small Wabtec sales in June"
+   },
+   {
+    "date": "2026-07-22",
+    "event": "Wabtec beat Q2 estimates and raised 2026 revenue and EPS guidance; the House also passed H.R. 7008, a stock trading bill"
+   },
+   {
+    "date": "2026-07-23",
+    "event": "Partial Wabtec sale, $15,001-$50,000"
+   },
+   {
+    "date": "2026-07-28",
+    "event": "Partial Wabtec sale, $1,001-$15,000"
+   },
+   {
+    "date": "2026-07-29",
+    "event": "Wabtec reached a 52-week high of $306.64"
+   },
+   {
+    "date": "2026-08-03",
+    "event": "Partial Wabtec sale, $15,001-$50,000"
+   },
+   {
+    "date": "2026-08-13",
+    "event": "Citigroup reportedly raised its Wabtec price target to $341"
+   },
+   {
+    "date": "2026-08-20",
+    "event": "A Wabtec division president sold 3,250 shares; no link to this trade is known"
+   },
+   {
+    "date": "2026-08-25",
+    "event": "Wabtec sale of $100,001-$250,000 for a dependent child, alongside many other sales"
+   },
+   {
+    "date": "2026-08-31",
+    "event": "Wabtec closed at $279.80 after four straight down sessions"
+   },
+   {
+    "date": "2026-09-09",
+    "event": "Transaction report filed, 15 days after the trade and within the 45-day limit"
+   }
+  ]
+ },
+ "generated": "2026-12-23",
+ "id": "8b65e6dd2b6e",
+ "model": "claude-sonnet-5-6",
+ "price_context": {
+  "close_on_trade_date": 296.94,
+  "latest_close": 284.15,
+  "latest_date": "2026-12-21",
+  "pct_30d_before_trade": -1.7,
+  "pct_since_trade": -4.2
+ },
+ "searches": 7,
+ "trade": {
+  "asset": "Westinghouse Air Brake Technologies Corporation Common Stock",
+  "chamber": "House",
+  "committees": [
+   "House Committee on Agriculture",
+   "House Committee on Science, Space, and Technology"
+  ],
+  "filed": "2026-09-09",
+  "location": "MD-6",
+  "name": "April McClain Delaney",
+  "party": "D",
+  "role": null,
+  "ticker": "WAB",
+  "title": "Representative",
+  "trade_date": "2026-08-25",
+  "type": "Sale",
+  "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035408.pdf"
+ }
+}

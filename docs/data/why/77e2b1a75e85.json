@@ -1,0 +1,150 @@
+{
+ "amounts": [
+  {
+   "amount": "$500,001 - $1,000,000",
+   "owner": "Spouse"
+  }
+ ],
+ "analysis": {
+  "caveats": "Disclosures give only ranges and can be filed up to 45 days after a trade. Execution time and price are not known from what I reviewed, so I cannot say whether the July 28 purchase preceded the earnings release, although a market-hours trade would have. I relied on press and tracker accounts rather than reading the House filing itself. They disagree on the size of the July 28 option purchase ($500,001-$1M in some, $1M-$5M in others). Some also give August 24 as the disclosure date, against the August 21 filing date. The stock's later rise says nothing about what the buyer knew. The motives above are inferences.",
+  "committee_relevance": "I found no committee link. Your data lists committees as unknown. From background knowledge not checked in this research, Pelosi as Speaker Emerita holds no standing committee assignment. Also from unchecked background knowledge, federal energy tax credits affect fuel-cell makers, but I found no pending action, hearing or contract tied to her and timed to this trade. She is retiring, with her term ending January 3, 2027.",
+  "likely_reasons": [
+   {
+    "confidence": "medium",
+    "evidence": "Documented: the shares closed at $184.89 on July 24 and $166.84 on July 28, and your data shows a 33.8% fall over the prior 30 days. A short-seller report and a broad selloff in AI and fuel-cell stocks contributed. Inference: the buyer saw the drop as an entry point.",
+    "reason": "Buying into a sharp pullback"
+   },
+   {
+    "confidence": "medium",
+    "evidence": "Documented: Bloom had announced large data-center arrangements, including Oracle and an expanded $25B Brookfield framework. The household also held Vistra, another AI-power name, and bought Bloom calls expiring June 2027. Inference: Bloom fits the same theme.",
+    "reason": "Long-term bet on power for AI data centers"
+   },
+   {
+    "confidence": "medium",
+    "evidence": "Documented: 10,000 shares and calls on July 24, then 5,000 shares and more calls on July 28. At the July 28 close, 5,000 shares is about $834,000, consistent with the disclosed $500,001-$1,000,000 range. Inference: both dates were part of one plan.",
+    "reason": "Second step in building one position"
+   },
+   {
+    "confidence": "low",
+    "evidence": "The trade date was the day results were due after the close. Bloom had beaten estimates in the four preceding quarters, which was public. The execution time and the buyer's intent are unknown. Results beat expectations and guidance was raised, but the stock's initial gain on July 29 reversed during the morning.",
+    "reason": "Positioning ahead of Q2 earnings (speculative)"
+   }
+  ],
+  "pattern": "Coverage describes these July 2026 buys as the household's first reported Bloom trades. Paul Pelosi, a venture capital investor, has often bought long-dated, deep in-the-money calls on large technology and AI-related companies and later exercised some into shares. Examples include Nvidia, Alphabet, Amazon, Tempus AI and Vistra. The $100-strike Bloom calls fit that style. Intel was also bought on July 24. I found no disclosed Bloom sale since, though my check was not exhaustive. This does not look like tax-loss selling or routine trimming, since it is a new, concentrated purchase. I found nothing showing the account is managed by an independent professional.",
+  "sources": [
+   {
+    "title": "Bloom Energy 8-K responding to Hunterbrook report",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001664703/000162828026047734/be-20260709.htm"
+   },
+   {
+    "title": "Benzinga: Pelosi Bloom Energy filing",
+    "url": "https://www.benzinga.com/government/26/08/61385680/recent-filing-shows-rep-nancy-pelosi-bought-over-4-25m-worth-bloom-energy-stock"
+   },
+   {
+    "title": "Yahoo Finance: Bloom shares jump after Pelosi disclosure",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-shares-jump-nancy-110446950.html"
+   },
+   {
+    "title": "Daily Caller: Pelosi trade and office statement",
+    "url": "https://dailycaller.com/2026/08/25/nancy-pelosi-bloom-energy-artificial-intelligence-data-centers-stock-trade/"
+   },
+   {
+    "title": "KuCoin News: spouse purchases and July 24 close",
+    "url": "https://www.kucoin.com/news/flash/nancy-pelosi-s-spouse-buys-bloom-energy-stock-amid-26-jump"
+   },
+   {
+    "title": "24/7 Wall St.: selloff ahead of Q2 report",
+    "url": "https://247wallst.com/investing/2026/07/28/bloom-energy-sinks-13-fuelcell-drops-7-plug-power-falls-4-ahead-of-blooms-q2-report/"
+   },
+   {
+    "title": "24/7 Wall St.: Q2 results and reaction",
+    "url": "https://247wallst.com/investing/2026/07/29/bloom-energy-soars-11-on-record-1-07b-q2-revenue-raised-2026-guidance/"
+   },
+   {
+    "title": "TIKR: July selloff and $1.7B financing",
+    "url": "https://www.tikr.com/blog/bloom-energy-stock-fell-8-to-197-is-the-selloff-a-buying-opportunity-or-a-warning"
+   },
+   {
+    "title": "GR1D: Bloom data-center deals",
+    "url": "https://gr1d.us/insights/bloom-energy-fuel-cells-data-centers"
+   },
+   {
+    "title": "Capitol Trades: January 2026 Pelosi filing",
+    "url": "https://www.capitoltrades.com/articles/pelosi-repositioned-69m-across-big-tech-names-2026-01-27"
+   },
+   {
+    "title": "PR Newswire: S&P 500 additions",
+    "url": "https://www.prnewswire.com/news-releases/bloom-energy-illumina-and-everpure-set-to-join-sp-500-others-to-join-sp-100-sp-midcap-400-and-sp-smallcap-600-302870517.html"
+   },
+   {
+    "title": "Pelosi Tracker: farewell address and 2026 filings",
+    "url": "https://pelositracker.app/articles/nancy-pelosi-farewell-address"
+   }
+  ],
+  "summary": "Pelosi's spouse, Paul Pelosi, bought Bloom Energy shares on July 28, 2026, four days after a larger first purchase, following a steep fall in the stock. The most plausible reading is a deliberate bet on AI data-center power demand at a lower price; I found no evidence that non-public information was involved.",
+  "timeline": [
+   {
+    "date": "2026-07-08",
+    "event": "Hunterbrook, which disclosed it may profit from a decline, publishes a critical report. Bloom rejects it in an SEC filing."
+   },
+   {
+    "date": "2026-07-09",
+    "event": "Reported date of coverage of the Brookfield partnership expansion from $5B to $25B."
+   },
+   {
+    "date": "2026-07-16",
+    "event": "$1.7B financing commitment announced to fund Bloom fuel cells for Nebius AI infrastructure."
+   },
+   {
+    "date": "2026-07-24",
+    "event": "Spouse buys 10,000 BE shares and 100 calls ($100 strike, expiring June 17, 2027). Stock closes at $184.89 amid a fuel-cell and AI-power selloff."
+   },
+   {
+    "date": "2026-07-28",
+    "event": "Spouse buys 5,000 shares and 100 more calls. Stock closes at $166.84. Q2 results released after the close: revenue about $1.07B, well above estimates, with higher guidance."
+   },
+   {
+    "date": "2026-08-21",
+    "event": "Periodic transaction report filed, within the 45-day limit."
+   },
+   {
+    "date": "2026-09-04",
+    "event": "S&P Dow Jones announces BE will join the S&P 500. This came after both the trades and the filing."
+   },
+   {
+    "date": "2026-09-21",
+    "event": "S&P 500 inclusion takes effect."
+   },
+   {
+    "date": "2026-12-21",
+    "event": "Latest close in your data: $210.72, up 26.3% from the trade-date close."
+   }
+  ]
+ },
+ "generated": "2026-12-23",
+ "id": "77e2b1a75e85",
+ "model": "claude-sonnet-5-6",
+ "price_context": {
+  "close_on_trade_date": 166.84,
+  "latest_close": 210.72,
+  "latest_date": "2026-12-21",
+  "pct_30d_before_trade": -33.8,
+  "pct_since_trade": 26.3
+ },
+ "searches": 8,
+ "trade": {
+  "asset": "Bloom Energy Corporation Class A - Common Stock",
+  "chamber": "House",
+  "committees": [],
+  "filed": "2026-08-21",
+  "location": "CA-11",
+  "name": "Nancy Pelosi",
+  "party": "D",
+  "role": null,
+  "ticker": "BE",
+  "title": "Representative",
+  "trade_date": "2026-07-28",
+  "type": "Purchase",
+  "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035143.pdf"
+ }
+}

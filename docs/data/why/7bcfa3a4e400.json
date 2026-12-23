@@ -1,0 +1,141 @@
+{
+ "amounts": [
+  {
+   "amount": "$100,001 - $250,000",
+   "owner": "Child"
+  }
+ ],
+ "analysis": {
+  "caveats": "Disclosures give only dollar ranges and can be filed up to 45 days after a trade (this one took 15). I relied mainly on third-party trackers and did not open the Sept. 9 filing itself. Trackers disagree on total transaction counts for that report (64 versus 78). I found no comment from her office about these sales and no confirmation of who makes the account's investment decisions. Not finding an explanation does not mean none exists. Nothing here is evidence of wrongdoing.",
+  "committee_relevance": "I found no meaningful connection. Agriculture and Science, Space, and Technology do not directly oversee jewelry retail, and the tariff issues affecting Signet are not a core responsibility of either. I did not search hearing calendars exhaustively.",
+  "likely_reasons": [
+   {
+    "confidence": "high",
+    "evidence": "Documented: trackers of PTR 20035408 show Aug. 25 sales in the dependent child's account across at least 30 tickers, including ITT, MLM, LYV, BWXT, NDAQ, TDG, WAB and SIG, many in the $100,001-$250,000 range. One tracker labels them full sales. Inference: selling this many unrelated names at once points to a decision about the whole account.",
+    "reason": "Signet was swept up in an account-wide liquidation or portfolio restructuring"
+   },
+   {
+    "confidence": "low",
+    "evidence": "Maryland Bay News reports that she cosponsored a bill to bar members, spouses and dependent children from owning or trading individual stocks, and that her filings have drawn attention for activity in the child's account. I found no statement saying the Aug. 25 sales were made for this reason.",
+    "reason": "Move away from individual stocks, possibly for ethics or political reasons (speculative)"
+   },
+   {
+    "confidence": "low",
+    "evidence": "The account had traded often and in small amounts across many mid-cap names, which resembles a managed stock strategy. That is my inference. I found no confirmation of a professional manager, a strategy change, a tax motive or a liquidity need.",
+    "reason": "Manager-driven strategy change, tax planning or a need for cash (speculative)"
+   },
+   {
+    "confidence": "low",
+    "evidence": "Gold costs and tariffs were real pressures, and the stock had fallen about 7% in the prior 30 days. But the simultaneous sale of many unrelated stocks argues against a Signet-specific call.",
+    "reason": "A Signet-specific view, such as concern about gold costs, tariffs or the coming earnings report"
+   }
+  ],
+  "pattern": "The supplied data show no other SIG trades by the member in the last 180 days. More broadly, she reports very high trading volume, largely in joint or dependent-child accounts, often in small amounts. The Aug. 25 full-position sales stand out from that routine. I did not establish when or at what price the SIG position was bought, so any gain or loss and any tax effect are unknown.",
+  "sources": [
+   {
+    "title": "Disclosure Board: April McClain Delaney filing 20035408",
+    "url": "https://disclosureboard.com/filing/20035408/"
+   },
+   {
+    "title": "Penblock: McClain Delaney trade disclosure",
+    "url": "https://penblock.com/events/rep-april-mcclain-delaney-discloses-trade-s-in-bro-bwxt-chrw-clh-cnm-bbdc5027-a8d2-46f2-9cd9-0c277ad95e18"
+   },
+   {
+    "title": "StockTools: April McClain Delaney trades",
+    "url": "https://stocktools.ai/congress/april-mcclain-delaney"
+   },
+   {
+    "title": "Maryland Bay News: Delaney's family account and trading ban",
+    "url": "https://mdbaynews.com/2026/09/12/april-mcclain-delaney-dependent-child-stock-trades-congress-ban/"
+   },
+   {
+    "title": "CongressionalTrader: 62 dependent-child transactions",
+    "url": "https://congressionaltrader.com/blog/april-mcclain-delaney-dependent-child-stock-trades-august-2026"
+   },
+   {
+    "title": "Signet Q1 Fiscal 2027 results (SEC)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000832988/000083298826000158/fy27ex99106x02x26pressrele.htm"
+   },
+   {
+    "title": "Signet Q2 Fiscal 2027 results (SEC)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000832988/000083298826000227/fy27ex99109x09x26pressrele.htm"
+   },
+   {
+    "title": "6ix: Signet news and price reactions",
+    "url": "https://6ix.com/stock/nyse-sig/signet-jewelers-ltd"
+   },
+   {
+    "title": "Investing.com: Signet trims full-year sales outlook",
+    "url": "https://ca.investing.com/news/earnings/signet-shares-tumble-as-it-trims-fullyear-sales-outlook-bridal-softens-4990383"
+   }
+  ],
+  "summary": "The $100,001-$250,000 Signet sale on Aug. 25, 2026 was in a dependent child's account and happened the same day as sales of at least 30 other stocks, so it was most likely an account-wide liquidation or restructuring rather than a view on Signet. The reason for the liquidation is not documented in anything I found. The sale came before a sharp post-earnings rally, and I found no link to the member's committee work.",
+  "timeline": [
+   {
+    "date": "2026-06-02",
+    "event": "Signet reported fiscal Q1 results and raised adjusted EPS guidance."
+   },
+   {
+    "date": "2026-08-03",
+    "event": "The member's earlier report listed 62 transactions, all in a dependent child's account, showing frequent trading before the liquidation."
+   },
+   {
+    "date": "2026-08-11",
+    "event": "Signet announced new leadership for Zales, Banter and Blue Nile."
+   },
+   {
+    "date": "2026-08-12",
+    "event": "Signet announced the timing of its fiscal Q2 earnings release."
+   },
+   {
+    "date": "2026-08-25",
+    "event": "The child's account sold $100,001-$250,000 of SIG (close $84.60), alongside sales of many other stocks."
+   },
+   {
+    "date": "2026-09-09",
+    "event": "Signet beat expectations and raised profit guidance. The stock closed at $102.48, up 24% on the day. The member's disclosure was filed the same day, 15 days after the trade."
+   },
+   {
+    "date": "2026-11-04",
+    "event": "SIG closed at $128.40."
+   },
+   {
+    "date": "2026-12-02",
+    "event": "Signet reported fiscal Q3 results, cited softening in bridal and trimmed the top of its full-year sales outlook."
+   },
+   {
+    "date": "2026-12-21",
+    "event": "Latest supplied close of $99.25, 17.7% above the trade-date close."
+   }
+  ]
+ },
+ "generated": "2026-12-23",
+ "id": "7bcfa3a4e400",
+ "model": "claude-sonnet-5-6",
+ "price_context": {
+  "close_on_trade_date": 84.6,
+  "latest_close": 99.25,
+  "latest_date": "2026-12-21",
+  "pct_30d_before_trade": -7.3,
+  "pct_since_trade": 17.7
+ },
+ "searches": 8,
+ "trade": {
+  "asset": "Signet Jewelers Limited Common - Shares",
+  "chamber": "House",
+  "committees": [
+   "House Committee on Agriculture",
+   "House Committee on Science, Space, and Technology"
+  ],
+  "filed": "2026-09-09",
+  "location": "MD-6",
+  "name": "April McClain Delaney",
+  "party": "D",
+  "role": null,
+  "ticker": "SIG",
+  "title": "Representative",
+  "trade_date": "2026-08-25",
+  "type": "Sale",
+  "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035408.pdf"
+ }
+}

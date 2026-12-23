@@ -1,0 +1,153 @@
+{
+ "amounts": [
+  {
+   "amount": "$100,001 - $250,000",
+   "owner": "Self"
+  }
+ ],
+ "analysis": {
+  "caveats": "Amounts are ranges, and reports can be filed up to 45 days after a trade. Cost basis, share count, execution price and whether this closed the whole position are unknown. I did not confirm which account or trust held the BABA shares; some of his August trades are listed under a trust at Bank of America. The adviser statements are his own and were not independently verified. Much of the trade history and price narrative comes from third-party aggregators and market-news sites. The price drop after the sale is hindsight and says nothing about what was known at the time. The research was limited to a small number of searches.",
+  "committee_relevance": "There is a real subject-matter overlap. Cisneros sits on House Armed Services, and the 1260H list is a Defense Department list required by defense authorization law. The June 8 designation was public about seven weeks before the sale. I found no Armed Services briefing, hearing or action specific to Alibaba tied to the trade date, though my search for one was not exhaustive. I found no meaningful link to the Small Business Committee. The overlap is not evidence of wrongdoing.",
+  "likely_reasons": [
+   {
+    "confidence": "medium",
+    "evidence": "Cisneros has said publicly that a financial adviser makes all the decisions, and that he and his wife do not manage day-to-day trading. His reports contain very large numbers of trades across many tickers, including an Adobe sale on the same day. These are general statements, not an explanation of this sale.",
+    "reason": "Trade made by an outside financial adviser as part of routine portfolio management"
+   },
+   {
+    "confidence": "medium",
+    "evidence": "The supplied data show a 12.4% gain in the 30 days before the trade. The ADR closed at $120.34 on July 20, then fell for four straight sessions to the trade date ($112.14 close). His cost basis is unknown, so it is not known whether the sale produced a gain.",
+    "reason": "Profit-taking after a rally that had begun to fade (inference)"
+   },
+   {
+    "confidence": "low",
+    "evidence": "Alibaba was added to the Pentagon's 1260H list on June 8, and the EU fined AliExpress EUR 550 million around July 20. Both were public before the sale. Positive Apple and Qwen AI news arrived in the same period, and nothing shows which factors the seller weighed.",
+    "reason": "Reducing exposure to China-related regulatory and policy risk (speculative)"
+   },
+   {
+    "confidence": "low",
+    "evidence": "No cost basis or purchase history for the BABA ADR position was found. A late-July sale after a rally does not by itself suggest tax-loss selling.",
+    "reason": "Tax-loss harvesting (not supported by available information)"
+   }
+  ],
+  "pattern": "Cisneros is a very frequent trader across many stocks, and many of his reported lines are $1,001-$15,000, so this sale is large relative to those. The only earlier Alibaba trade I found is the March 27 BABAF purchase of $1,001-$15,000. It does not account for the size of this sale, so the position may have been built earlier or in ways my search did not capture. The supplied data show no other BABA-ticker trades in the last 180 days.",
+  "sources": [
+   {
+    "title": "House Clerk periodic transaction report 20035190 (Cisneros)",
+    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035190.pdf"
+   },
+   {
+    "title": "NOTUS: Mega Millions-Winning Congressman Violates the STOCK Act (Washington Sun copy)",
+    "url": "https://www.washingtonsun.com/money/gil-cisneros-stock-act-disclosures-palantir"
+   },
+   {
+    "title": "Conservative Institute: House passes stock trading ban (Cisneros adviser statement)",
+    "url": "https://conservativeinstitute.org/politics/house-passes-stock-trading-ban-for-lawmakers-but-voter-id-provision-drove-most-democrats-away.htm"
+   },
+   {
+    "title": "WilmerHale: Pentagon Adds 65 New Entities to the 1260H List",
+    "url": "https://www.wilmerhale.com/en/insights/client-alerts/20260611-pentagon-adds-65-new-entities-to-the-1260h-list-of-chinese-military-companies"
+   },
+   {
+    "title": "BISI: Alibaba Challenges Pentagon Over Chinese Military Companies List Designation",
+    "url": "https://bisi.org.uk/reports/alibaba-challenges-pentagon-over-chinese-military-companies-list-designation"
+   },
+   {
+    "title": "CNBC: Alibaba shares rise after Qwen set to be integrated in Apple Intelligence",
+    "url": "https://www.cnbc.com/2026/07/15/alibaba-qwen-ai-apple-intelligence.html"
+   },
+   {
+    "title": "TradingNews: BABA gives back the Qwen rally",
+    "url": "https://www.tradingnews.com/news/baba-closes-at-112-usd-after-giving-back-the-qwen-rally-75b-in-cash"
+   },
+   {
+    "title": "Alibaba 6-K: Pricing of HK$80 billion share placing",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001577552/000119312526361715/baba-ex99_3.htm"
+   },
+   {
+    "title": "The Money GPS: Gilbert Cisneros stock trades",
+    "url": "https://themoneygps.com/congress-trades/gilbert-cisneros"
+   },
+   {
+    "title": "YieldTheory: Gilbert Cisneros stock trades",
+    "url": "https://www.yieldtheory.app/politician-trades/gilbert-cisneros"
+   }
+  ],
+  "summary": "Cisneros reported selling $100,001-$250,000 of Alibaba on July 24, 2026, after a sharp rally had started to reverse. The most plausible explanation is an adviser-directed portfolio decision such as profit-taking or risk reduction; this is inference, and I found no evidence that non-public information played a part.",
+  "timeline": [
+   {
+    "date": "2026-03-27",
+    "event": "An aggregator lists a $1,001-$15,000 Cisneros purchase of Alibaba under ticker BABAF (a different ticker from the BABA ADR)."
+   },
+   {
+    "date": "2026-06-08",
+    "event": "Pentagon adds Alibaba to the Section 1260H Chinese military companies list. Alibaba rejected the designation and later sued."
+   },
+   {
+    "date": "2026-06-30",
+    "event": "Ban on direct Pentagon contracting with listed companies takes effect."
+   },
+   {
+    "date": "2026-07-15",
+    "event": "News that Alibaba's Qwen AI will be integrated into Apple Intelligence in China; US shares rise about 4% premarket."
+   },
+   {
+    "date": "2026-07-20",
+    "event": "Qwen3.8-Max preview; ADR closes at $120.34. A record EUR 550 million EU fine on AliExpress under the Digital Services Act is also reported for this date."
+   },
+   {
+    "date": "2026-07-24",
+    "event": "Cisneros's reported BABA sale ($100,001-$250,000, Self); close $112.14."
+   },
+   {
+    "date": "2026-08-14",
+    "event": "Notification date shown on the periodic transaction report."
+   },
+   {
+    "date": "2026-08-23",
+    "event": "Alibaba prices an HK$80 billion new share placement to fund AI investment, a month after the sale."
+   },
+   {
+    "date": "2026-09-04",
+    "event": "Sale disclosed, 42 days after the trade and within the 45-day limit."
+   },
+   {
+    "date": "2026-09-08",
+    "event": "NOTUS reports that Cisneros disclosed more than 50 other trades late."
+   },
+   {
+    "date": "2026-12-21",
+    "event": "BABA at $84.72, 24.5% below the trade-date close."
+   }
+  ]
+ },
+ "generated": "2026-12-23",
+ "id": "c42a92fd7e42",
+ "model": "claude-sonnet-5-6",
+ "price_context": {
+  "close_on_trade_date": 112.14,
+  "latest_close": 84.72,
+  "latest_date": "2026-12-21",
+  "pct_30d_before_trade": 12.4,
+  "pct_since_trade": -24.5
+ },
+ "searches": 8,
+ "trade": {
+  "asset": "Alibaba Group Holding Limited - American Depositary Shares each representing eight Ordinary share",
+  "chamber": "House",
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "filed": "2026-09-04",
+  "location": "CA-31",
+  "name": "Gilbert Ray Cisneros, Jr.",
+  "party": "D",
+  "role": null,
+  "ticker": "BABA",
+  "title": "Representative",
+  "trade_date": "2026-07-24",
+  "type": "Sale",
+  "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035190.pdf"
+ }
+}

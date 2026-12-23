@@ -1,0 +1,161 @@
+{
+ "amounts": [
+  {
+   "amount": "$100,001 - $250,000",
+   "owner": "Child"
+  }
+ ],
+ "analysis": {
+  "caveats": "Disclosures give only dollar ranges, so share count, cost basis and gain or loss are unknown, and tax motives cannot be assessed. Reports can be filed up to 45 days after a trade; this one took 15. Much of the trade history comes from third-party aggregators, and I did not open and verify the line items of the August filing itself. The Paychex drop after the sale came largely with later news and is not evidence that anyone knew of it in advance. No evidence of wrongdoing was found.",
+  "committee_relevance": "I found no meaningful connection. Paychex provides payroll, HR, benefits and insurance services, which are not a focus of the House Agriculture or Science, Space, and Technology Committees. I did not exhaustively search hearings or briefings.",
+  "likely_reasons": [
+   {
+    "confidence": "high",
+    "evidence": "Documented: many holdings in the child's account were sold on 2026-08-25, including ITT, Martin Marietta, BWX Technologies, Trimble, Wabtec and Paychex, several in six-figure ranges. Earlier Paychex sales were $1,001-$15,000 partial sales, while this one is listed as a sale without the 'partial' label, which suggests the position was closed. Why the account was liquidated is not documented.",
+    "reason": "Account-wide liquidation, restructuring or change of strategy (inference)"
+   },
+   {
+    "confidence": "low",
+    "evidence": "She cosponsors H.R. 5106, which would bar members' dependent children from owning individual stocks. The House passed a different bill, H.R. 7008, on 2026-07-22 with her voting no; it would have banned new purchases and required advance notice of sales. Trading in the child's account had also drawn some coverage in early August. Nothing I found connects any of these to the decision.",
+    "reason": "Voluntary move away from individual stocks for ethics or political reasons (speculation)"
+   },
+   {
+    "confidence": "low",
+    "evidence": "The history of frequent, small trades across the same group of stocks is consistent with a managed strategy. I found no document confirming who manages the child's account or whether that person has discretion.",
+    "reason": "Routine portfolio management by whoever runs the account, such as a reallocation or a liquidity need (speculation)"
+   },
+   {
+    "confidence": "low",
+    "evidence": "The stock was up 11.2% in the 30 days before the trade, and in mid-August it traded above the average analyst target. The simultaneous sale of many unrelated stocks makes a Paychex-specific motive unlikely.",
+    "reason": "Taking gains after a Paychex rally (speculation)"
+   }
+  ],
+  "pattern": "Trackers show repeated Paychex sales from the dependent child's account in 2026: February 23 and 24, April 16 and 21, then the much larger August 25 sale. The account has traded frequently, usually in small amounts, across a recurring set of stocks. Totals of her disclosed trades differ between trackers (roughly 440 to 515).",
+  "sources": [
+   {
+    "title": "House Clerk: Periodic Transaction Report signed 2026-09-09",
+    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035408.pdf"
+   },
+   {
+    "title": "Disclosure Board: 78 trades in one report",
+    "url": "https://disclosureboard.com/filing/20035408/"
+   },
+   {
+    "title": "CycleWatch: Paychex congressional transactions",
+    "url": "https://cyclewatch.org/companies/0000723531.html"
+   },
+   {
+    "title": "The Company Chronicle: Congress trades in PAYX",
+    "url": "https://thecompanychronicle.com/stock/PAYX"
+   },
+   {
+    "title": "HillScore: April McClain Delaney trades",
+    "url": "https://hillscore.com/politicians/april-mcclain-delaney/"
+   },
+   {
+    "title": "Maryland Bay News: Delaney's family account and trading bills",
+    "url": "https://mdbaynews.com/2026/09/12/april-mcclain-delaney-dependent-child-stock-trades-congress-ban/"
+   },
+   {
+    "title": "CongressionalTrader: 62 dependent-child transactions",
+    "url": "https://congressionaltrader.com/blog/april-mcclain-delaney-dependent-child-stock-trades-august-2026"
+   },
+   {
+    "title": "Ad-hoc-news: Paychex stock above consensus (Aug 18, 2026)",
+    "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/resilient-paychex-stock-holds-above-consensus-as-dividend-and-guidance/69965480"
+   },
+   {
+    "title": "GreekSoup: Paychex price data",
+    "url": "https://greeksoup.ai/stocks/us/payx/"
+   },
+   {
+    "title": "GlobeNewswire: Paychex fiscal Q1 2027 results",
+    "url": "https://www.globenewswire.com/news-release/2026/09/23/3367453/0/en/paychex-reports-first-quarter-fiscal-2027-results.html"
+   },
+   {
+    "title": "Benzinga: Why Paychex stock fell",
+    "url": "https://www.benzinga.com/markets/earnings/26/09/61954978/paychex-says-key-segment-was-slightly-below-expectations-stock-sinks"
+   },
+   {
+    "title": "Congress.gov: H.R. 7008",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/7008"
+   },
+   {
+    "title": "Independent Center: Status of congressional stock trading ban",
+    "url": "https://www.independentcenter.org/resources/congressional-stock-trading-ban-status"
+   }
+  ],
+  "summary": "The $100,001-$250,000 Paychex sale was in a dependent child's account and happened the same day as sales of many other stocks, so it most likely reflects an account-wide liquidation or restructuring. I found no stated reason, no committee link and no Paychex-specific trigger that would explain the timing.",
+  "timeline": [
+   {
+    "date": "2026-04-16",
+    "event": "Partial Paychex sale in the child's account ($1,001-$15,000)."
+   },
+   {
+    "date": "2026-04-21",
+    "event": "Another partial Paychex sale in the child's account ($1,001-$15,000)."
+   },
+   {
+    "date": "2026-07-22",
+    "event": "House passes H.R. 7008, the Stop Insider Trading Act, 232-198."
+   },
+   {
+    "date": "2026-08-03",
+    "event": "Delaney signs a report covering 62 July transactions in the child's account."
+   },
+   {
+    "date": "2026-08-17",
+    "event": "Paychex closes at $118.54, above a cited average analyst target of $109.20."
+   },
+   {
+    "date": "2026-08-25",
+    "event": "Paychex sold at a $124.99 closing-price reference, alongside many other holdings."
+   },
+   {
+    "date": "2026-08-31",
+    "event": "One data site records a Paychex high of $127.34, after the sale."
+   },
+   {
+    "date": "2026-09-09",
+    "event": "Report disclosing the sale is filed, 15 days after the trade."
+   },
+   {
+    "date": "2026-09-23",
+    "event": "Paychex reports fiscal Q1 2027 results with a small beat and unchanged total revenue guidance; shares fall sharply, about 7-9% depending on the measurement point."
+   },
+   {
+    "date": "2026-09-30",
+    "event": "H.R. 7008 fails a Senate cloture vote, 53-47."
+   }
+  ]
+ },
+ "generated": "2026-12-23",
+ "id": "4f9ed3bc37fa",
+ "model": "claude-sonnet-5-6",
+ "price_context": {
+  "close_on_trade_date": 124.99,
+  "latest_close": 107.46,
+  "latest_date": "2026-12-21",
+  "pct_30d_before_trade": 11.2,
+  "pct_since_trade": -13.1
+ },
+ "searches": 8,
+ "trade": {
+  "asset": "Paychex, Inc. - Common Stock",
+  "chamber": "House",
+  "committees": [
+   "House Committee on Agriculture",
+   "House Committee on Science, Space, and Technology"
+  ],
+  "filed": "2026-09-09",
+  "location": "MD-6",
+  "name": "April McClain Delaney",
+  "party": "D",
+  "role": null,
+  "ticker": "PAYX",
+  "title": "Representative",
+  "trade_date": "2026-08-25",
+  "type": "Sale",
+  "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035408.pdf"
+ }
+}

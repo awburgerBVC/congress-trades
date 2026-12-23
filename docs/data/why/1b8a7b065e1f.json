@@ -1,0 +1,153 @@
+{
+ "amounts": [
+  {
+   "amount": "$100,001 - $250,000",
+   "owner": "Child"
+  }
+ ],
+ "analysis": {
+  "caveats": "Disclosures give only dollar ranges and can be filed up to 45 days after a trade (this one took 15). The owner is a dependent child, and the filing data I saw does not show who chose the trade. I did not open the September filing itself, and relied largely on third-party trackers and summaries. The purchase history may be incomplete. The share price fell after the sale and later recovered above the sale-date level; neither move says anything about intent. I found no evidence of wrongdoing.",
+  "committee_relevance": "No direct connection found. She sits on the Agriculture and the Science, Space, and Technology committees. TransDigm makes aerospace components, so there is at most a broad thematic overlap with the science and space panel. I did not search committee hearings or briefings from this period specifically, so this is not an exhaustive check.",
+  "likely_reasons": [
+   {
+    "confidence": "high",
+    "evidence": "A third-party review of House filing 20035408 counts 31 of 78 rows as sales dated 2026-08-25. Trackers show many of them in the $100,001-$500,000 range, and many are marked as full sales. I did not confirm whether the TDG line is marked full or partial.",
+    "reason": "Part of a broad same-day liquidation or restructuring of the dependent child's account"
+   },
+   {
+    "confidence": "medium",
+    "evidence": "A newsletter and an opposition-research post both report that she has said a third party has discretion to trade for her. Neither is a primary source, and I found nothing specific to the child's account. This addresses who likely decided, not why.",
+    "reason": "Trade decided by an outside manager rather than by the Representative"
+   },
+   {
+    "confidence": "low",
+    "evidence": "She cosponsors the Restore Trust in Congress Act, which would bar dependent children from owning or trading individual stocks. A September 12 article also drew attention to the account, but that came after the sale. I found no statement connecting either to the August 25 sales.",
+    "reason": "Speculation: a planned change such as moving out of individual stocks (for ethics or political optics), a new manager or strategy, or a need for cash"
+   },
+   {
+    "confidence": "low",
+    "evidence": "The August 4 results beat estimates and guidance rose, but the shares reportedly fell premarket on valuation and margin concerns. The sale of many unrelated stocks the same day makes a TDG-specific motive unlikely.",
+    "reason": "Speculation: a company-specific judgment on TransDigm, such as valuation or margin concerns"
+   }
+  ],
+  "pattern": "The dependent account trades often, mostly in small amounts, across many mid- and large-cap names. A report signed August 3 alone listed 62 transactions for July. TDG was bought repeatedly from April to July. The disclosed purchase ranges add up to roughly $25,000-$200,000, which is broadly compatible with a $100,001-$250,000 exit, though ranges and price changes prevent an exact match.",
+  "sources": [
+   {
+    "title": "Quiver Quantitative: TDG stock and congressional trades",
+    "url": "https://www.quiverquant.com/stock/TDG/"
+   },
+   {
+    "title": "The Stochastic Parrot: Delaney dependent-child account audit",
+    "url": "https://thestochasticparrot.com/audits/delaney-child-account"
+   },
+   {
+    "title": "StockTools: April McClain Delaney trades",
+    "url": "https://stocktools.ai/congress/april-mcclain-delaney"
+   },
+   {
+    "title": "Congressional Trader: 62 dependent-child transactions",
+    "url": "https://congressionaltrader.com/blog/april-mcclain-delaney-dependent-child-stock-trades-august-2026"
+   },
+   {
+    "title": "Insider Trackers: What Congress Was Buying, July 6-10, 2026",
+    "url": "https://insidertrackers.beehiiv.com/p/what-congress-was-buying-and-dumping-this-week-july-6-10-2026"
+   },
+   {
+    "title": "Substack (opposition research): The Delaney Family Business",
+    "url": "https://ethanformd.substack.com/p/what-i-found-when-i-started-doing?triedRedirect=true"
+   },
+   {
+    "title": "Maryland Bay News: Delaney's family account and trading ban",
+    "url": "https://mdbaynews.com/2026/09/12/april-mcclain-delaney-dependent-child-stock-trades-congress-ban/"
+   },
+   {
+    "title": "Investing.com: TransDigm Q3 2026 earnings call transcript",
+    "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-transdigm-tops-q3-2026-estimates-lifts-outlook-93CH-4835204"
+   },
+   {
+    "title": "Investing.com: Transdigm earnings page",
+    "url": "https://www.investing.com/equities/transdigm-group-inc-earnings"
+   },
+   {
+    "title": "Ad-hoc-news: TransDigm falls to 52-week low as Stifel cuts target",
+    "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/transdigm-group-stock-falls-to-52-week-low-as-stifel-cuts-target/70083689"
+   },
+   {
+    "title": "Ad-hoc-news: Guggenheim flags margin risks and new debt",
+    "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/transdigm-group-stock-falls-as-guggenheim-flags-margin-risks-and-new-debt/70106505"
+   },
+   {
+    "title": "Ad-hoc-news: TransDigm close on September 17, 2026",
+    "url": "https://www.ad-hoc-news.de/boerse/news/vorboerse/transdigm-group-stock-slips-0-38-percent-ahead-of-the-open/70180376"
+   }
+  ],
+  "summary": "The TransDigm sale was made for a dependent child's account on the same day as about 30 other sales from that filing, so it looks like an account-wide liquidation or restructuring rather than a view on TransDigm. Why the account was sold down is not publicly known from what I found, and I found no link to the Representative's committee work.",
+  "timeline": [
+   {
+    "date": "2026-04-15",
+    "event": "Earliest of a series of dependent-account TDG purchases shown by Quiver: mostly $1,001-$15,000, with one of $15,001-$50,000 on April 16. Purchases continued through May 22."
+   },
+   {
+    "date": "2026-07-28",
+    "event": "Another TDG purchase of $1,001-$15,000."
+   },
+   {
+    "date": "2026-08-04",
+    "event": "TransDigm beat fiscal Q3 estimates and raised FY2026 guidance."
+   },
+   {
+    "date": "2026-08-25",
+    "event": "TDG sale of $100,001-$250,000 (close $1,192.60), alongside many other sales in the account."
+   },
+   {
+    "date": "2026-09-09",
+    "event": "Periodic transaction report filed, 15 days after the trade and within the 45-day limit."
+   },
+   {
+    "date": "2026-09-10",
+    "event": "TDG hit a 52-week low amid a Stifel price target cut."
+   },
+   {
+    "date": "2026-09-15",
+    "event": "Shares stayed weak as Guggenheim started coverage at Neutral, citing margin risks, around a new debt offering."
+   },
+   {
+    "date": "2026-09-17",
+    "event": "TDG closed at $1,076.01, about 10% below the trade-date close."
+   },
+   {
+    "date": "2026-12-21",
+    "event": "TDG at $1,279.04, 7.2% above the trade-date close."
+   }
+  ]
+ },
+ "generated": "2026-12-23",
+ "id": "1b8a7b065e1f",
+ "model": "claude-sonnet-5-6",
+ "price_context": {
+  "close_on_trade_date": 1192.6,
+  "latest_close": 1279.04,
+  "latest_date": "2026-12-21",
+  "pct_30d_before_trade": -3.6,
+  "pct_since_trade": 7.2
+ },
+ "searches": 8,
+ "trade": {
+  "asset": "Transdigm Group Incorporated - Common Stock",
+  "chamber": "House",
+  "committees": [
+   "House Committee on Agriculture",
+   "House Committee on Science, Space, and Technology"
+  ],
+  "filed": "2026-09-09",
+  "location": "MD-6",
+  "name": "April McClain Delaney",
+  "party": "D",
+  "role": null,
+  "ticker": "TDG",
+  "title": "Representative",
+  "trade_date": "2026-08-25",
+  "type": "Sale",
+  "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035408.pdf"
+ }
+}

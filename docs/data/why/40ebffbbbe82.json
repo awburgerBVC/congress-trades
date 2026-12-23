@@ -1,0 +1,141 @@
+{
+ "amounts": [
+  {
+   "amount": "$100,001 - $250,000",
+   "owner": "Child"
+  }
+ ],
+ "analysis": {
+  "caveats": "Amounts are broad ranges, so share counts, cost basis and gain or loss are unknown. A modest short-term gain is plausible but unconfirmed, and tax motives cannot be assessed. The 'full sale' label and the other-trade details come partly from third-party aggregators; I did not read the line items in the official PDF directly. I found no statement from the office or manager about the August 25 sales, and no later filing showing what happened to the proceeds. That does not establish that none exists. Some automated news write-ups attach a '42.66% decrease' in holdings to this story, but that figure appears to describe a corporate insider's sale, not Delaney's. Nothing here is evidence of wrongdoing.",
+  "committee_relevance": "I found no meaningful link. The Agriculture and Science, Space, and Technology committees do not ordinarily oversee motorsport media rights or Liberty Media. I did not do a dedicated search of hearings or briefings for this company.",
+  "likely_reasons": [
+   {
+    "confidence": "high",
+    "evidence": "Filing 20035408 shows August 25 sales across many unrelated companies, including ITT, BWXT, Hubbell, EMCOR, Brown & Brown, Life Time and FWONK. An aggregator labels many of them, FWONK included, as full sales. The filing documents the sales, not the motive.",
+    "reason": "Account-wide liquidation or restructuring of the child's individual stock holdings"
+   },
+   {
+    "confidence": "medium",
+    "evidence": "Public accounts say Rep. Delaney does not trade herself and gives a third party discretion. It is inference that this arrangement covers the child's account and that the manager initiated this sale. FWONK was bought on August 24, a day before the full sale, which hints that the liquidation was a separate, fairly abrupt instruction. That reading is speculative.",
+    "reason": "A decision by a discretionary third-party manager, possibly a change of strategy, manager or account structure"
+   },
+   {
+    "confidence": "low",
+    "evidence": "Speculation. She cosponsors the Restore Trust in Congress Act, which would bar members' dependent children from owning individual stocks, and her trading had drawn criticism. I found no statement linking the sales to either. A September 12 article criticizing the account postdates the sale.",
+    "reason": "Reducing individual-stock exposure for ethics or political optics"
+   },
+   {
+    "confidence": "low",
+    "evidence": "The stock had risen into late August and closed at $104.50 on the trade date, above the roughly $96 seen in early August. Q2 results on August 6 missed estimates, while analysts later raised price targets. The simultaneous sales of unrelated stocks make this a weak explanation.",
+    "reason": "A company-specific view on FWONK, such as taking profits after a rally"
+   }
+  ],
+  "pattern": "The nine other FWONK trades listed for the past 180 days are all purchases between July 22 and August 24. Their reported ranges add up to roughly $93,000-$345,000, which is compatible with the August 25 sale closing out a recently built position. The child's account trades very actively across many mid- and large-cap stocks, with frequent small buys and partial sales. The large, simultaneous full exits on August 25 stand out from that routine. The stock is up about 6.3% since the sale (to $111.09 on December 21), so the sale did not avoid a decline.",
+  "sources": [
+   {
+    "title": "House Periodic Transaction Report 20035408",
+    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035408.pdf"
+   },
+   {
+    "title": "Disclosure Board: filing 20035408 line items",
+    "url": "https://disclosureboard.com/filing/20035408/"
+   },
+   {
+    "title": "StockTools: April McClain Delaney trades",
+    "url": "https://stocktools.ai/congress/april-mcclain-delaney"
+   },
+   {
+    "title": "Wikipedia: April McClain Delaney (third-party trading discretion)",
+    "url": "https://en.wikipedia.org/wiki/April_McClain-Delaney"
+   },
+   {
+    "title": "Maryland Bay News: dependent-child account trades and stock-ban bills",
+    "url": "https://mdbaynews.com/2026/09/12/april-mcclain-delaney-dependent-child-stock-trades-congress-ban/"
+   },
+   {
+    "title": "MarketBeat: FWONK Q2 2026 earnings",
+    "url": "https://www.marketbeat.com/earnings/reports/2026-8-6-formula-one-group-stock-2/"
+   },
+   {
+    "title": "MarketBeat: analyst ratings, August 22, 2026",
+    "url": "https://www.marketbeat.com/instant-alerts/liberty-media-corporation-liberty-formula-one-series-c-nasdaqfwonk-given-average-rating-of-moderate-buy-by-analysts-2026-08-22/"
+   },
+   {
+    "title": "Public.com: FWONK news (convertible notes announcement)",
+    "url": "https://public.com/stocks/fwonk/news"
+   },
+   {
+    "title": "TIKR: Formula One Group stock performance, August 2026",
+    "url": "https://www.tikr.com/blog/formula-one-group-locked-in-its-biggest-star-through-2030-investors-noticed"
+   }
+  ],
+  "summary": "The FWONK sale was one of many large sales made on August 25, 2026 in a dependent child's account, so it most likely reflects an account-wide liquidation or restructuring rather than a view on Formula One. Why the account was sold down is not publicly explained in anything I found, and I found nothing suggesting that committee information played a role.",
+  "timeline": [
+   {
+    "date": "2026-07-22",
+    "event": "First of the recent FWONK purchases in the child's account ($1,001-$15,000); more followed on July 23, 24, 28, 29 and 31"
+   },
+   {
+    "date": "2026-08-03",
+    "event": "FWONK purchase ($15,001-$50,000). An earlier report covering July trades was also filed this day"
+   },
+   {
+    "date": "2026-08-06",
+    "event": "Q2 2026 results: EPS of $0.02 against a $0.24 consensus, with revenue also below estimates"
+   },
+   {
+    "date": "2026-08-07",
+    "event": "FWONK purchase ($15,001-$50,000); Wells Fargo and UBS raised price targets while keeping neutral-type ratings"
+   },
+   {
+    "date": "2026-08-10",
+    "event": "Liberty Media announced a proposed private offering of convertible senior notes"
+   },
+   {
+    "date": "2026-08-17",
+    "event": "Guggenheim raised its FWONK price target from $125 to $134 and kept a Buy rating"
+   },
+   {
+    "date": "2026-08-24",
+    "event": "Small FWONK purchase ($1,001-$15,000)"
+   },
+   {
+    "date": "2026-08-25",
+    "event": "FWONK sale ($100,001-$250,000), alongside many other sales in the same account"
+   },
+   {
+    "date": "2026-09-09",
+    "event": "Sale disclosed, 15 days after the trade and within the 45-day limit"
+   }
+  ]
+ },
+ "generated": "2026-12-23",
+ "id": "40ebffbbbe82",
+ "model": "claude-sonnet-5-6",
+ "price_context": {
+  "close_on_trade_date": 104.5,
+  "latest_close": 111.09,
+  "latest_date": "2026-12-21",
+  "pct_30d_before_trade": 7.7,
+  "pct_since_trade": 6.3
+ },
+ "searches": 8,
+ "trade": {
+  "asset": "Liberty Media Corporation - Series C Liberty Formula One Common Stock",
+  "chamber": "House",
+  "committees": [
+   "House Committee on Agriculture",
+   "House Committee on Science, Space, and Technology"
+  ],
+  "filed": "2026-09-09",
+  "location": "MD-6",
+  "name": "April McClain Delaney",
+  "party": "D",
+  "role": null,
+  "ticker": "FWONK",
+  "title": "Representative",
+  "trade_date": "2026-08-25",
+  "type": "Sale",
+  "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035408.pdf"
+ }
+}

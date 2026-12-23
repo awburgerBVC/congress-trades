@@ -1,0 +1,161 @@
+{
+ "amounts": [
+  {
+   "amount": "$100,001 - $250,000",
+   "owner": "Child"
+  }
+ ],
+ "analysis": {
+  "caveats": "Disclosures give only dollar ranges, so share count, cost basis, gain or loss and any remaining position are unknown. Reports can be filed up to 45 days after a trade; this one took 15. I relied mainly on third-party trackers and did not review the full text of the filing. I did not establish where the sale proceeds went. I found no statement from her office, which does not mean none exists. Nothing found indicates wrongdoing.",
+  "committee_relevance": "The link is indirect. House Agriculture oversees the CFTC, so derivatives and digital-asset market policy can touch exchange operators, and Nasdaq is pursuing tokenization and has a surveillance partnership with prediction-market operator Kalshi. Science, Space, and Technology has little obvious connection. I found no committee action or briefing tied to this trade, though I did not search committee calendars specifically.",
+  "likely_reasons": [
+   {
+    "confidence": "high",
+    "evidence": "Trackers of filing #20035408 show August 25 sales of NDAQ, BRO, BWXT, CHRW, CNM, ENTG, SGI, STE and TDG, among others, many at $100,001-$250,000. The breadth is documented; the motive behind it is inferred and unknown.",
+    "reason": "Portfolio-wide liquidation, restructuring or reallocation of the dependent child's account"
+   },
+   {
+    "confidence": "medium",
+    "evidence": "An opposition-research post quotes her disclosure as saying a third party has discretion to make trades. I did not verify this in the original filing, and it does not show whether the family gave any instruction about this sell-off.",
+    "reason": "Decision made by a third-party manager rather than the Representative"
+   },
+   {
+    "confidence": "low",
+    "evidence": "Stock-ban bills covering dependent children were active in 2026, and she reportedly cosponsors the Restore Trust in Congress Act. I found nothing from her or her office linking the sales to this. The Maryland Bay News criticism appeared after the trade.",
+    "reason": "Speculative: reducing individual-stock exposure because of scrutiny or pending trading-ban legislation"
+   },
+   {
+    "confidence": "low",
+    "evidence": "The stock rose 7.2% in the 30 days before the trade and was near its then 52-week high of about $101.79. Because so many other stocks were sold the same day, a Nasdaq-specific motive is unlikely.",
+    "reason": "Taking profit on Nasdaq after a rally"
+   }
+  ],
+  "pattern": "One tracker shows 11 NDAQ purchases and 1 sale in the dependent's account from September 2025 through August 2026, with August 25 the only sale. Another tracker lists some additional sales, so the data conflict. The purchases seen were mostly $1,001-$15,000, so the large sale may have closed most or all of the accumulated position (inference). The account has traded frequently across many stocks.",
+  "sources": [
+   {
+    "title": "House Clerk PTR 20035408 (filed 2026-09-09)",
+    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035408.pdf"
+   },
+   {
+    "title": "April McClain Delaney Stock Trades (tracker)",
+    "url": "https://shikshannivesh.com/congress/april-mcclain-delaney"
+   },
+   {
+    "title": "Nasdaq trades tracker (listed under John Delaney)",
+    "url": "https://www.yieldtheory.app/politician-trades/john-delaney/NDAQ"
+   },
+   {
+    "title": "CycleWatch: NDAQ congressional trades",
+    "url": "https://cyclewatch.org/companies/0001120193.html"
+   },
+   {
+    "title": "CapitolTrader: NDAQ trades",
+    "url": "https://capitoltrader.com/ticker/ndaq"
+   },
+   {
+    "title": "NexusTrade: McClain Delaney disclosures",
+    "url": "https://nexustrade.io/research/congress/april-mcclain-delaney"
+   },
+   {
+    "title": "Opposition research post on the Delaney family business",
+    "url": "https://ethanformd.substack.com/p/what-i-found-when-i-started-doing?triedRedirect=true"
+   },
+   {
+    "title": "Maryland Bay News on the dependent-child trades",
+    "url": "https://mdbaynews.com/2026/09/12/april-mcclain-delaney-dependent-child-stock-trades-congress-ban/"
+   },
+   {
+    "title": "Senate blocks the congressional stock-buying ban",
+    "url": "https://thecompanychronicle.com/story/senate-blocks-congress-stock-ban-53-47-data-center-ratepayer-bill-57-43-spouse-child-purchases-half-of-dollars"
+   },
+   {
+    "title": "Nasdaq stock holds above $97 after July 23 earnings beat",
+    "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/nasdaq-stock-holds-above-97-after-july-23-earnings-beat/69986334"
+   },
+   {
+    "title": "Simply Wall St: Nasdaq back in focus",
+    "url": "https://simplywall.st/stocks/us/diversified-financials/nasdaq-ndaq/nasdaq/news/nasdaq-ndaq-is-back-in-focus-what-is-catching-investors-atte"
+   },
+   {
+    "title": "Nasdaq Q3 2026 earnings release",
+    "url": "https://www.sec.gov/Archives/edgar/data/1120193/000112019326000017/earningsrelease3q26ex-991.htm"
+   },
+   {
+    "title": "FN2: Nasdaq Q3 2026 earnings",
+    "url": "https://fn2.ai/earnings/ndaq/2026-q3"
+   }
+  ],
+  "summary": "The most likely explanation is an account-wide liquidation or reallocation: the dependent child's account sold Nasdaq on the same day as many other individual stocks. I found no Nasdaq-specific trigger and no public explanation for the sell-off. The stock was up 14.4% from the trade-date close as of December 21, so the sale gave up later gains.",
+  "timeline": [
+   {
+    "date": "2025-10-22",
+    "event": "Dependent child account bought NDAQ ($15,001-$50,000)."
+   },
+   {
+    "date": "2026-03-31",
+    "event": "One of several small NDAQ purchases in early 2026 ($1,001-$15,000)."
+   },
+   {
+    "date": "2026-04-24",
+    "event": "NDAQ purchase ($1,001-$15,000). One tracker also lists a sale that day, which conflicts with other trackers."
+   },
+   {
+    "date": "2026-07-23",
+    "event": "Nasdaq reported Q2 results that beat estimates."
+   },
+   {
+    "date": "2026-08-24",
+    "event": "The account was still buying another stock (ESE), the day before the broad sales."
+   },
+   {
+    "date": "2026-08-25",
+    "event": "NDAQ sold ($100,001-$250,000) alongside many other holdings; close was $98.73."
+   },
+   {
+    "date": "2026-09-09",
+    "event": "Periodic transaction report filed, 15 days after the trade."
+   },
+   {
+    "date": "2026-09-30",
+    "event": "A report describes the Senate blocking a congressional stock-buying ban, 53-47."
+   },
+   {
+    "date": "2026-10-22",
+    "event": "Nasdaq reported Q3 results above estimates; one source puts the share reaction at about +7.5%."
+   },
+   {
+    "date": "2026-12-21",
+    "event": "NDAQ closed at $112.27, 14.4% above the trade-date close."
+   }
+  ]
+ },
+ "generated": "2026-12-23",
+ "id": "88740e3d976e",
+ "model": "claude-sonnet-5-6",
+ "price_context": {
+  "close_on_trade_date": 98.73,
+  "latest_close": 112.27,
+  "latest_date": "2026-12-21",
+  "pct_30d_before_trade": 7.2,
+  "pct_since_trade": 14.4
+ },
+ "searches": 8,
+ "trade": {
+  "asset": "Nasdaq, Inc. - Common Stock",
+  "chamber": "House",
+  "committees": [
+   "House Committee on Agriculture",
+   "House Committee on Science, Space, and Technology"
+  ],
+  "filed": "2026-09-09",
+  "location": "MD-6",
+  "name": "April McClain Delaney",
+  "party": "D",
+  "role": null,
+  "ticker": "NDAQ",
+  "title": "Representative",
+  "trade_date": "2026-08-25",
+  "type": "Sale",
+  "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035408.pdf"
+ }
+}

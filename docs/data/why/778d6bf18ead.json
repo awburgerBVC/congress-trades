@@ -1,0 +1,169 @@
+{
+ "amounts": [
+  {
+   "amount": "$250,001 - $500,000",
+   "owner": "Child"
+  }
+ ],
+ "analysis": {
+  "caveats": "Amounts are broad ranges, so share count, cost basis, gain or loss and tax effects are unknown. Disclosures can be filed up to 45 days after a trade; this one took 15. I relied on search excerpts and third-party trackers, not a full reading of the filing or of her annual report. I could not confirm the current manager, the account's mandate or whether the proceeds were reinvested. The delegation statement came from her campaign. The stock was 3.2% above the sale-date close as of December 21, which says little about the reason for the trade. Nothing found here is evidence of wrongdoing.",
+  "committee_relevance": "Little or none that I can see. Martin Marietta supplies aggregates, cement and asphalt, much of it for construction and roads. Highway legislation falls mainly to the Transportation and Infrastructure Committee, which is not one of her listed assignments. Any link through Agriculture or Science (for example, agricultural uses of lime) would be remote. I did not specifically search committee hearings or briefings from this period, and found no MLM-related committee action in the material I reviewed.",
+  "likely_reasons": [
+   {
+    "confidence": "high",
+    "evidence": "Filing 20035408 and trackers based on it show sales on August 25 across some two dozen or more companies, including ITT, Nasdaq, Hubbell, Wabtec, TransDigm and Markel. The MLM line is coded 'S' rather than 'S (partial)', which suggests the whole position was sold (my reading of the form code).",
+    "reason": "Account-wide liquidation or restructuring"
+   },
+   {
+    "confidence": "medium",
+    "evidence": "Her campaign manager said she has delegated investment responsibility and plays no role in choosing specific stocks. The September 1 notification date is consistent with learning of the trade afterwards. This does not show who decided on the sell-off or what instructions the manager had, and delegation is not the same as a qualified blind trust.",
+    "reason": "Decision made by a delegated manager rather than by the Representative"
+   },
+   {
+    "confidence": "low",
+    "evidence": "She cosponsors H.R. 5106, which would bar members' dependent children from owning individual stocks, and congressional trading was a live political issue in 2026. I found no statement connecting the sales to either. A change of manager or strategy, tax or estate planning, or a need for cash would also fit.",
+    "reason": "Speculation: moving the child's account out of individual stocks because of ethics or political concerns"
+   },
+   {
+    "confidence": "low",
+    "evidence": "The deal closed August 21 and brought about $7 billion in cash consideration and 10.95 million new shares. It does not explain why many unrelated stocks were sold the same day. Purchases of MLM as recently as August 19 also show no earlier sign of an exit.",
+    "reason": "Speculation: reaction to company news (Lhoist deal closing, higher debt, share issuance)"
+   }
+  ],
+  "pattern": "The disclosed history shows repeated MLM purchases in the dependent child's account from December 2025 to August 2026, mostly in the $1,001-$15,000 range, amid frequent trading in many industrial and other stocks. The $250,001-$500,000 sale is far larger than the recent buys listed, which suggests the position had been built up earlier or had a larger base than those buys show. Trackers count several hundred disclosed trades for the household filings, though their totals differ.",
+  "sources": [
+   {
+    "title": "House Periodic Transaction Report 20035408 (filed 2026-09-09)",
+    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035408.pdf"
+   },
+   {
+    "title": "Ficker seeks Maryland's District 6 congressional seat (includes campaign statement)",
+    "url": "https://www.yahoo.com/news/politics/articles/ficker-seeks-marylands-district-6-035900475.html"
+   },
+   {
+    "title": "Maryland Bay News: Delaney's family account and trading votes",
+    "url": "https://mdbaynews.com/2026/09/12/april-mcclain-delaney-dependent-child-stock-trades-congress-ban/"
+   },
+   {
+    "title": "Hillscore: April McClain Delaney recent trades",
+    "url": "https://hillscore.com/politicians/april-mcclain-delaney/"
+   },
+   {
+    "title": "The Distributed: April McClain Delaney disclosures",
+    "url": "https://thedistributed.co/politicians/april-mcclain-delaney"
+   },
+   {
+    "title": "GetSignal: MLM congressional trades",
+    "url": "https://getsignal.finance/stocks/mlm"
+   },
+   {
+    "title": "Martin Marietta Completes Combination With Lhoist North America",
+    "url": "https://ir.martinmarietta.com/news-releases/news-release-details/martin-marietta-completes-combination-lhoist-north-america"
+   },
+   {
+    "title": "StockTitan: 8-K on Lhoist closing",
+    "url": "https://www.stocktitan.net/sec-filings/MLM/8-k-martin-marietta-materials-inc-reports-material-event-ac56bc338a6f.html"
+   },
+   {
+    "title": "StockTitan: Martin Marietta debt pricing",
+    "url": "https://www.stocktitan.net/news/MLM/martin-marietta-announces-pricing-terms-of-debt-wd9zj9y0jq2o.html"
+   },
+   {
+    "title": "Ad-hoc-news: stock dips after notes pricing",
+    "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/martin-marietta-stock-dips-after-pricing-5-5-billion-notes-for-lhoist/69944547"
+   },
+   {
+    "title": "Investing.com: DA Davidson initiates MLM at Neutral",
+    "url": "https://www.investing.com/news/analyst-ratings/martin-marietta-materials-stock-initiated-at-neutral-by-da-davidson-93CH-4875347"
+   }
+  ],
+  "summary": "The August 25 sale was almost certainly part of a broad same-day sell-off of individual stocks in a dependent child's account, not a move specific to Martin Marietta. I found no public explanation for the sell-off and no meaningful link between the trade and Delaney's committees.",
+  "timeline": [
+   {
+    "date": "2025-12-02",
+    "event": "Dependent child account buys MLM ($1,001-$15,000)."
+   },
+   {
+    "date": "2026-03-09",
+    "event": "Another small MLM purchase."
+   },
+   {
+    "date": "2026-05-28",
+    "event": "Another small MLM purchase."
+   },
+   {
+    "date": "2026-06-29",
+    "event": "Lhoist North America combination, about $13.5 billion, in the news as announced; one source shows MLM down 5.7% in connection with it."
+   },
+   {
+    "date": "2026-07-17",
+    "event": "MLM purchase ($1,001-$15,000), followed by another on July 20."
+   },
+   {
+    "date": "2026-07-22",
+    "event": "House passes H.R. 7008, the Stop Insider Trading Act; Delaney votes no, according to Maryland Bay News."
+   },
+   {
+    "date": "2026-07-24",
+    "event": "MLM purchase ($15,001-$50,000)."
+   },
+   {
+    "date": "2026-08-05",
+    "event": "Martin Marietta announces regulatory approvals for the Lhoist deal."
+   },
+   {
+    "date": "2026-08-12",
+    "event": "Company prices senior notes to help fund the deal; shares fell 1.92% that day."
+   },
+   {
+    "date": "2026-08-19",
+    "event": "Latest disclosed MLM purchase ($1,001-$15,000)."
+   },
+   {
+    "date": "2026-08-21",
+    "event": "Lhoist combination closes."
+   },
+   {
+    "date": "2026-08-24",
+    "event": "Company announces the closing. The account also makes some small purchases in other stocks."
+   },
+   {
+    "date": "2026-08-25",
+    "event": "MLM sold ($250,001-$500,000) alongside many other holdings; DA Davidson initiates coverage at Neutral."
+   },
+   {
+    "date": "2026-09-09",
+    "event": "Periodic transaction report filed, 15 days after the sale."
+   }
+  ]
+ },
+ "generated": "2026-12-23",
+ "id": "778d6bf18ead",
+ "model": "claude-sonnet-5-6",
+ "price_context": {
+  "close_on_trade_date": 531.74,
+  "latest_close": 547.21,
+  "latest_date": "2026-12-21",
+  "pct_30d_before_trade": -5.0,
+  "pct_since_trade": 3.2
+ },
+ "searches": 8,
+ "trade": {
+  "asset": "Martin Marietta Materials, Inc. - Common Stock",
+  "chamber": "House",
+  "committees": [
+   "House Committee on Agriculture",
+   "House Committee on Science, Space, and Technology"
+  ],
+  "filed": "2026-09-09",
+  "location": "MD-6",
+  "name": "April McClain Delaney",
+  "party": "D",
+  "role": null,
+  "ticker": "MLM",
+  "title": "Representative",
+  "trade_date": "2026-08-25",
+  "type": "Sale",
+  "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035408.pdf"
+ }
+}

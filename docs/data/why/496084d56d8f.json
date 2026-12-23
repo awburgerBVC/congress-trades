@@ -1,0 +1,157 @@
+{
+ "amounts": [
+  {
+   "amount": "$500,001 - $1,000,000",
+   "owner": "Spouse"
+  }
+ ],
+ "analysis": {
+  "caveats": "The reasons are inferences. Disclosures give only dollar ranges and can be filed up to 45 days late. I relied on press and third-party accounts of the filing and did not open the original report. One outlet reported 100 Intel calls in July, while others report 50. Intraday purchase price, option premiums and any later sales not yet reported are unknown. Rebalancing or tax-loss selling is unlikely to explain a purchase, but the household's wider portfolio or tax planning could matter in ways not visible here. The later price drop says nothing about what was known on July 24. Timing near the July 22 trading-ban vote drew media attention, but it is not evidence of wrongdoing or of a motive.",
+  "committee_relevance": "No direct committee link found. The House Clerk's profile shows Pelosi has no committee assignments in the 119th Congress. She is a former Speaker, and Intel is affected by federal policy through CHIPS Act funding and the government's stake, but I found nothing connecting her to non-public information about this trade.",
+  "likely_reasons": [
+   {
+    "confidence": "medium",
+    "evidence": "The household had bought 200 Intel $50 calls on May 29. By July 24 the stock was about 30% lower than 30 days earlier, and it closed that day at $92.32, down 7.9%. The same filing shows 50 more calls bought with the shares.",
+    "reason": "Buying a pullback to add to an existing bullish position (inference)"
+   },
+   {
+    "confidence": "medium",
+    "evidence": "Intel reported Q2 results on July 23: revenue of $16.1B, up 25%, adjusted EPS of $0.42 against about $0.21 expected, and 59% growth in Data Center and AI. The household also bought Bloom Energy, another AI-infrastructure name, on July 24 and 28.",
+    "reason": "A view that Intel's results supported an AI-driven turnaround (inference)"
+   },
+   {
+    "confidence": "low",
+    "evidence": "The US government holds about a 10% stake, Nvidia has invested, and an Apple foundry arrangement was announced in June. All were public before the trade, and nothing found shows they specifically prompted it.",
+    "reason": "Confidence in Intel's publicly known strategic support and customer wins (speculative)"
+   }
+  ],
+  "pattern": "The May 29 call purchase shows the household was already bullish on Intel. All transactions in Pelosi's 2026 reports are attributed to her spouse, and the household has a history of using long-dated call options on large technology names. In 2022, a Nvidia purchase by Paul Pelosi ahead of a Senate chip-bill vote drew public scrutiny, and her office denied any involvement. I did not research Intel holdings before 2026 or find evidence that the account is professionally managed.",
+  "sources": [
+   {
+    "title": "Nancy Pelosi Disclosure Reveals Two Fresh AI Stock Bets (Yahoo Finance)",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/nancy-pelosi-disclosure-reveals-two-183432115.html"
+   },
+   {
+    "title": "INTC: Pelosi Bought Intel Calls the Day After Earnings (Sigro Research)",
+    "url": "https://sigroresearch.substack.com/p/intc-pelosi-bought-intel-calls-the"
+   },
+   {
+    "title": "Nancy Pelosi's Husband Just Bought Intel options (Motley Fool)",
+    "url": "https://www.fool.com/investing/2026/06/26/nancy-pelosi-just-bought-jim-cramers-favorite-arti/"
+   },
+   {
+    "title": "Intel Stock Drop: Why Shares Fell 7.9% After Q2 2026 (Value Slate)",
+    "url": "https://valueslate.com/intel-stock-drop-q2-2026-earnings/"
+   },
+   {
+    "title": "Intel tops Q2 2026 estimates, earnings call transcript (Investing.com)",
+    "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-intel-tops-q2-2026-estimates-as-shares-rebound-after-hours-93CH-4810201"
+   },
+   {
+    "title": "Apple-Intel Chip Manufacturing Deal Reshapes Foundry Race (Investing.com)",
+    "url": "https://www.investing.com/analysis/appleintel-chip-manufacturing-deal-reshapes-foundry-race-200682398"
+   },
+   {
+    "title": "Intel Stock Fell 9% in a Day After Soaring (Motley Fool)",
+    "url": "https://www.fool.com/investing/2026/07/02/intel-stock-fell-9-in-a-day-after-soaring-about-27/"
+   },
+   {
+    "title": "Intel stock plunges nearly 30% (Yahoo Finance)",
+    "url": "https://ca.finance.yahoo.com/news/intel-stock-plunges-nearly-30-on-pace-for-its-worst-day-since-1974-135850305.html"
+   },
+   {
+    "title": "Intel Stock Crash: Why INTC Fell 28.6% (Admiral Markets)",
+    "url": "https://admiralmarkets.com/education/articles/shares/intel-stock-crash-october-2026"
+   },
+   {
+    "title": "How Congress Voted on the Stock Trading Ban (Capitol Markets)",
+    "url": "https://capitolmarkets.org/research/stock-trading-ban-vote"
+   },
+   {
+    "title": "California's Wealthiest Lawmakers Are Heavily Invested in the Stock Market (Washington Sun)",
+    "url": "https://www.washingtonsun.com/capitol-gains/california-delegation-net-worth-stocks"
+   },
+   {
+    "title": "Pelosi's team responds to chip stock purchase, 2022 (Denver Gazette)",
+    "url": "https://www.denvergazette.com/2022/07/18/nancy-pelosis-team-responds-to-uproar-over-computer-chip-stock-purchase-by-husband-a3718b35-7068-5981-8af5-e8b19a2a4e72/"
+   },
+   {
+    "title": "Nancy Pelosi, 119th Congress Profile (House Clerk)",
+    "url": "https://clerk.house.gov/members/P000197"
+   },
+   {
+    "title": "Nancy Pelosi's Farewell Address (Pelosi Tracker)",
+    "url": "https://pelositracker.app/articles/nancy-pelosi-farewell-address"
+   }
+  ],
+  "summary": "Paul Pelosi bought Intel shares, plus call options, on July 24, 2026, the day after a strong earnings report was followed by a sharp selloff, adding to call options bought in May. The most plausible reading is a dip-buy on a continuing AI and chip-turnaround bet, though no reason has been disclosed. The shares are about 36% below the trade-date close as of December 21.",
+  "timeline": [
+   {
+    "date": "2026-05-29",
+    "event": "Spouse buys 200 Intel calls, $50 strike, expiring March 2027 ($1M-$5M); disclosed June 23."
+   },
+   {
+    "date": "2026-06-18",
+    "event": "President Trump announces that Apple will work with Intel on US chip design and manufacturing."
+   },
+   {
+    "date": "2026-06-22",
+    "event": "Intel reaches a record high, reported at $142.35."
+   },
+   {
+    "date": "2026-07-22",
+    "event": "House passes the Stop Insider Trading Act 232-198, which would bar members and spouses from buying individual stocks. Pelosi votes no. The bill had not become law."
+   },
+   {
+    "date": "2026-07-23",
+    "event": "Intel reports Q2 results after the close, beating estimates."
+   },
+   {
+    "date": "2026-07-24",
+    "event": "Intel falls 7.9% to $92.32 amid spending concerns, with the semiconductor index down 4.5%. Spouse buys 10,000 shares and 50 calls."
+   },
+   {
+    "date": "2026-08-21",
+    "event": "Trade is filed, 28 days after the transaction and within the 45-day limit."
+   },
+   {
+    "date": "2026-09-30",
+    "event": "Senate blocks the Stop Insider Trading Act, according to a vote tracker."
+   },
+   {
+    "date": "2026-10-30",
+    "event": "Intel falls 28.6% to $65.76, its worst day since 1974, after a weak Q4 outlook."
+   },
+   {
+    "date": "2026-12-21",
+    "event": "Latest close supplied: $59.20, 35.9% below the trade-date close."
+   }
+  ]
+ },
+ "generated": "2026-12-23",
+ "id": "496084d56d8f",
+ "model": "claude-sonnet-5-6",
+ "price_context": {
+  "close_on_trade_date": 92.32,
+  "latest_close": 59.2,
+  "latest_date": "2026-12-21",
+  "pct_30d_before_trade": -29.9,
+  "pct_since_trade": -35.9
+ },
+ "searches": 8,
+ "trade": {
+  "asset": "Intel Corporation - Common Stock",
+  "chamber": "House",
+  "committees": [],
+  "filed": "2026-08-21",
+  "location": "CA-11",
+  "name": "Nancy Pelosi",
+  "party": "D",
+  "role": null,
+  "ticker": "INTC",
+  "title": "Representative",
+  "trade_date": "2026-07-24",
+  "type": "Purchase",
+  "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035143.pdf"
+ }
+}

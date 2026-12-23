@@ -1,0 +1,163 @@
+{
+ "amounts": [
+  {
+   "amount": "$100,001 - $250,000",
+   "owner": "Spouse"
+  }
+ ],
+ "analysis": {
+  "caveats": "Amounts are broad ranges, so the exact size, cost basis and gain or loss are unknown. Periodic reports can be filed up to 45 days after a trade; this one took 29. I did not open the original Senate filings and relied largely on third-party aggregators. An aggregator also lists an Amazon holding of $50,000-$100,000, but the excerpt does not clearly show its date or owner; price appreciation or multiple lots could explain a larger sale. I do not know how or when the spouse acquired the shares, whether an adviser manages the account, or whether taxes or cash needs played a part. Amazon was about 1% below the trade-date close on December 21. Nothing found suggests wrongdoing.",
+  "committee_relevance": "The link is indirect. The Judiciary Committee has jurisdiction over antitrust, which matters to Amazon, and Agriculture and Foreign Relations touch areas such as food retail and trade more loosely. I found no hearing, briefing, bill or contract tied to these committees that lines up with the trade, though my search was limited. The August 4 antitrust suit was a public state action, not a Senate matter.",
+  "likely_reasons": [
+   {
+    "confidence": "high",
+    "evidence": "Fact: the disclosure lists full sales of six public stocks on August 11, all owned by the spouse, then a sale of private company webAI on August 18, with no purchases reported. Inference: Amazon, the largest position sold by disclosed range, went as part of this exit.",
+    "reason": "Broad liquidation of the spouse's individual stocks (inferred portfolio cleanup)"
+   },
+   {
+    "confidence": "medium",
+    "evidence": "Fact: the couple married in November 2025; a trading-ban bill passed the House on July 22, 2026; the sale came weeks before the November 3 election and two days before the reported August 13 annual filing. Inference: these prompted the sale. No statement from Booker or his spouse was found. The House bill restricted purchases and did not require this sale.",
+    "reason": "Avoiding ethics or political optics from a senator's household holding individual stocks, after the marriage and ahead of the election"
+   },
+   {
+    "confidence": "low",
+    "evidence": "The stock hit a record on August 3 after strong Q2 results and was up about 11% in the 30 days before the trade. This does not explain why the other stocks were sold the same day.",
+    "reason": "Taking gains or reducing risk after Amazon's post-earnings rally"
+   },
+   {
+    "confidence": "low",
+    "evidence": "All were public around early August. Nothing found links them to this decision, and the simultaneous sale of unrelated stocks argues against it.",
+    "reason": "Reaction to Amazon-specific negatives such as the New Jersey antitrust suit, Bezos's planned share sale or AI spending concerns"
+   }
+  ],
+  "pattern": "The collected disclosures show only sales. Booker sold a batch of his own stocks in August 2014, including a small Amazon position. The next trades I found are the seven spouse sales in August 2026. I found no other Amazon trade by him or his spouse in the past 180 days.",
+  "sources": [
+   {
+    "title": "Quiver Quantitative: Booker AMZN trade, Aug. 11, 2026",
+    "url": "https://www.quiverquant.com/congresstrading/trade/Senate-B001288-17"
+   },
+   {
+    "title": "Yield Theory: Cory Booker stock trades",
+    "url": "https://www.yieldtheory.app/politician-trades/cory-booker"
+   },
+   {
+    "title": "Equibles: Cory A Booker disclosures",
+    "url": "https://equibles.com/congress/members/fe851116-5cf1-42d8-b4e2-44805137730a/cory-a-booker"
+   },
+   {
+    "title": "ContactSenators: Booker disclosed trades since 2014",
+    "url": "https://contactsenators.com/new-jersey/cory-a-booker"
+   },
+   {
+    "title": "Wikipedia: Cory Booker",
+    "url": "https://en.wikipedia.org/wiki/Cory_Booker"
+   },
+   {
+    "title": "CNBC: Amazon tops $3 trillion market cap",
+    "url": "https://www.cnbc.com/2026/08/03/amazon-amzn-stock-market-cap-earnings.html"
+   },
+   {
+    "title": "CNBC: New Jersey sues Amazon on antitrust grounds",
+    "url": "https://www.cnbc.com/2026/08/04/nj-amazon-antitrust-lawsuit-delivery-contractors.html"
+   },
+   {
+    "title": "Vantage Markets: AMZN outlook August 2026",
+    "url": "https://www.vantagemarkets.com/market-analysis/amzn-stock-amazon-share-price-monthly-outlook/"
+   },
+   {
+    "title": "Congress.gov: H.R.7008 Stop Insider Trading Act",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/7008"
+   },
+   {
+    "title": "Capitol Markets: How Congress voted on the stock trading ban",
+    "url": "https://capitolmarkets.org/research/stock-trading-ban-vote"
+   },
+   {
+    "title": "Wikipedia: 2026 U.S. Senate election in New Jersey",
+    "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_New_Jersey"
+   }
+  ],
+  "summary": "Booker's spouse fully exited Amazon on August 11, 2026, the same day she fully exited McDonald's, Nvidia, Netflix, JD.com and Alnylam, so this looks like a portfolio cleanup rather than a call on Amazon. The likeliest motive is reducing individual-stock exposure after the marriage, around his annual disclosure and re-election campaign, but that is inference.",
+  "timeline": [
+   {
+    "date": "2014-08-08",
+    "event": "Booker sold several of his own stocks, including a small Amazon position ($1,001-$15,000), also in August of an election year"
+   },
+   {
+    "date": "2025-11-24",
+    "event": "Booker and Alexis Lewis married in a civil ceremony"
+   },
+   {
+    "date": "2026-07-22",
+    "event": "House passed the Stop Insider Trading Act, restricting stock purchases by members and spouses"
+   },
+   {
+    "date": "2026-07-30",
+    "event": "Amazon reported strong Q2 results with accelerating cloud growth"
+   },
+   {
+    "date": "2026-08-03",
+    "event": "Amazon hit a record high and passed $3 trillion in market value"
+   },
+   {
+    "date": "2026-08-04",
+    "event": "New Jersey's Attorney General filed an antitrust suit against Amazon over its delivery contractor program"
+   },
+   {
+    "date": "2026-08-11",
+    "event": "Spouse sold Amazon ($100,001-$250,000) and five other public stocks; Amazon closed at $272.27"
+   },
+   {
+    "date": "2026-08-13",
+    "event": "Booker's 2025 annual financial disclosure filed, according to an aggregator"
+   },
+   {
+    "date": "2026-08-18",
+    "event": "Spouse sold a private holding in webAI ($50,001-$100,000)"
+   },
+   {
+    "date": "2026-09-09",
+    "event": "Periodic transaction report filed, 29 days after the August 11 trades"
+   },
+   {
+    "date": "2026-09-30",
+    "event": "Senate failed to advance the Stop Insider Trading Act; Democrats opposed it"
+   },
+   {
+    "date": "2026-11-03",
+    "event": "Booker won re-election"
+   }
+  ]
+ },
+ "generated": "2026-12-23",
+ "id": "1769b56ffcac",
+ "model": "claude-sonnet-5-6",
+ "price_context": {
+  "close_on_trade_date": 272.27,
+  "latest_close": 269.62,
+  "latest_date": "2026-12-21",
+  "pct_30d_before_trade": 11.0,
+  "pct_since_trade": -1.0
+ },
+ "searches": 8,
+ "trade": {
+  "asset": "Amazon.com, Inc. - Common Stock",
+  "chamber": "Senate",
+  "committees": [
+   "Senate Committee on Agriculture, Nutrition, and Forestry",
+   "Senate Committee on Foreign Relations",
+   "Senate Committee on Small Business and Entrepreneurship",
+   "Senate Committee on the Judiciary"
+  ],
+  "filed": "2026-09-09",
+  "location": "NJ",
+  "name": "Cory A. Booker",
+  "party": "D",
+  "role": "Senate Democratic Strategic Communications Committee Chair",
+  "ticker": "AMZN",
+  "title": "Senator",
+  "trade_date": "2026-08-11",
+  "type": "Sale",
+  "url": "https://efdsearch.senate.gov/search/view/ptr/e5144197-e49c-4f74-bec4-19f1f3124668/"
+ }
+}

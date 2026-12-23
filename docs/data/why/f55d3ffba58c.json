@@ -1,0 +1,150 @@
+{
+ "amounts": [
+  {
+   "amount": "$100,001 - $250,000",
+   "owner": "Joint"
+  }
+ ],
+ "analysis": {
+  "caveats": "Disclosures give only value ranges and may be filed up to 45 days after a trade. I saw the primary filing as a search excerpt rather than the full document. One aggregator lists this exchange as July 1 and filed July 15, while the filing excerpt shows July 2 and a July 16 signature. The price figures you supplied (down 8.3% before, up 15.2% after) say nothing about intent here, because no investment choice was involved.",
+  "committee_relevance": "Hern sat on House Ways and Means, including its Health Subcommittee, while in the House. Ways and Means writes tax law, which can affect oil companies in general. This has no practical bearing on an automatic share conversion approved by Exxon shareholders. I did not search for specific committee actions on energy tax during this period.",
+  "likely_reasons": [
+   {
+    "confidence": "high",
+    "evidence": "Exxon's SEC filings show a one-for-one automatic share exchange effective July 1, 2026. Hern's report (#20035013) codes the entry as an exchange and notes the change to the Holdings company. The one-day gap from the effective date to the reported July 2 date is probably broker processing (inference).",
+    "reason": "Mandatory corporate reorganization (Texas redomiciliation)"
+   },
+   {
+    "confidence": "high",
+    "evidence": "The $100,001-$250,000 range reflects the value of shares already held, not new money. Coverage of the filing indicates two XOM entries of that size, tied to the Hern Family Revocable Trust and the Hern Family Foundation, although the record you supplied shows one.",
+    "reason": "Appearing as a large transaction only because existing holdings had to be reported as exchanged"
+   }
+  ],
+  "pattern": "Disclosures show small XOM purchases ($1,001-$15,000) in December 2020 and December 2024, this exchange, and the August 31, 2026 partial sale. The August sale was a real transaction, separate from the exchange; I did not establish why it was made. Hern trades widely, with one aggregator counting 243 transactions in 2025-2026 reports, mostly sales. In January 2026 his spokesperson said a longtime financial adviser makes all of the family trust's trades without his involvement. His office later said he has no involvement in buying or selling stocks. These are the office's statements and I did not independently verify them. NOTUS reported in March 2026 that some of his filings appeared late, which his office disputed. That does not apply to this filing's timing.",
+  "sources": [
+   {
+    "title": "Hern Periodic Transaction Report #20035013 (House Clerk)",
+    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035013.pdf"
+   },
+   {
+    "title": "ExxonMobil Holdings Form 10-Q (redomiciliation)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0002115436/000211543626000020/xom-20260930.htm"
+   },
+   {
+    "title": "Exxon DEFA14A, March 2026 (Texas proposal)",
+    "url": "https://www.sec.gov/Archives/edgar/data/34088/000119312526099413/d10491ddefa14a.htm"
+   },
+   {
+    "title": "Exxon wins shareholder backing for legal move to Texas (Spokesman-Review)",
+    "url": "https://www.spokesman.com/stories/2026/may/27/exxon-wins-shareholder-backing-for-legal-move-to-t/"
+   },
+   {
+    "title": "Exxon Mobil drops with oil after U.S.-Iran deal (ts2.tech)",
+    "url": "https://ts2.tech/en/exxon-mobil-drops-with-oil-after-u-s-iran-deal/"
+   },
+   {
+    "title": "Kevin Hern invests in Exxon Mobil and Honeywell Aerospace stocks (Investing.com; describes the exchange as a purchase)",
+    "url": "https://www.investing.com/news/company-news/kevin-hern-invests-in-exxon-mobil-and-honeywell-aerospace-stocks-93CH-4796499"
+   },
+   {
+    "title": "ExxonMobil stock sold by Rep. Kevin Hern (MarketBeat)",
+    "url": "https://www.marketbeat.com/instant-alerts/congress-exxonmobil-nyse-xom-stock-sold-by-rep-kevin-hern-2026-09-29/"
+   },
+   {
+    "title": "Hern 2020 transaction report with XOM purchase (House Clerk)",
+    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2021/20018029.pdf"
+   },
+   {
+    "title": "Exxon congressional trades (Yield Theory)",
+    "url": "https://www.yieldtheory.app/politician-trades/ticker/XOM"
+   },
+   {
+    "title": "Kevin Hern trade summary (Yield Theory)",
+    "url": "https://www.yieldtheory.app/politician-trades/kevin-hern"
+   },
+   {
+    "title": "House Health Panel Member Kevin Hern Sold UnitedHealth (Forbes)",
+    "url": "https://www.forbes.com/sites/zacheverson/2026/01/27/kevin-hern-sold-unitedhealth-amid-congressional-stock-ban/"
+   },
+   {
+    "title": "Rep. Kevin Hern appears to have tardy stock disclosures (Oklahoma Watch/NOTUS)",
+    "url": "https://oklahomawatch.org/2026/03/10/rep-kevin-hern-appears-to-have-tardy-stock-disclosures-his-office-disputes-hes-late/"
+   },
+   {
+    "title": "Kevin Hern sworn in as U.S. Senator (KOSU)",
+    "url": "https://www.kosu.org/politics/2026-12-01/kevin-hern-sworn-in-as-oklahomas-newest-u-s-senator"
+   }
+  ],
+  "summary": "The July 2 'Exchange' reflects ExxonMobil's move from a New Jersey to a Texas parent company, which automatically swapped each old share for one new share. Hern did not need to buy or sell anything, so oil prices, committee work and the stock's later rise do not explain this entry.",
+  "timeline": [
+   {
+    "date": "2026-03-10",
+    "event": "Exxon announces that its board recommends moving the company's legal domicile to Texas."
+   },
+   {
+    "date": "2026-05-27",
+    "event": "Shareholders approve the move with 71.3% support (preliminary result)."
+   },
+   {
+    "date": "2026-06-15",
+    "event": "Oil and XOM fall on news of a U.S.-Iran deal. This is background for the prior 30-day price drop, not a cause of the exchange."
+   },
+   {
+    "date": "2026-07-01",
+    "event": "Redomiciliation takes effect and shares convert one-for-one into ExxonMobil Holdings."
+   },
+   {
+    "date": "2026-07-02",
+    "event": "Transaction date on Hern's report for the XOM exchange (notification date July 3)."
+   },
+   {
+    "date": "2026-07-16",
+    "event": "Hern signs and files the report, 14 days after the transaction date and within the 45-day limit."
+   },
+   {
+    "date": "2026-08-31",
+    "event": "Partial XOM sale of $100,001-$250,000, reported by MarketBeat as coming from the Hern Family Foundation."
+   },
+   {
+    "date": "2026-09-25",
+    "event": "The August 31 sale is filed."
+   },
+   {
+    "date": "2026-11-03",
+    "event": "Hern wins the Oklahoma U.S. Senate special election."
+   },
+   {
+    "date": "2026-11-30",
+    "event": "Hern is sworn in as a senator. At the time of the July exchange he was a U.S. Representative."
+   }
+  ]
+ },
+ "generated": "2026-12-23",
+ "id": "f55d3ffba58c",
+ "model": "claude-sonnet-5-6",
+ "price_context": {
+  "close_on_trade_date": 137.09,
+  "latest_close": 155.9,
+  "latest_date": "2026-12-21",
+  "pct_30d_before_trade": -8.3,
+  "pct_since_trade": 15.2
+ },
+ "searches": 7,
+ "trade": {
+  "asset": "Exxon Mobil Corporation Common - Stock",
+  "chamber": "House",
+  "committees": [
+   "House Committee on Ways and Means"
+  ],
+  "filed": "2026-07-16",
+  "location": "OK",
+  "name": "Kevin Hern",
+  "party": "R",
+  "role": null,
+  "ticker": "XOM",
+  "title": "Senator",
+  "trade_date": "2026-07-02",
+  "type": "Exchange",
+  "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035013.pdf"
+ }
+}

@@ -1,0 +1,174 @@
+{
+ "amounts": [
+  {
+   "amount": "$1,000,001 - $5,000,000",
+   "owner": "Spouse"
+  }
+ ],
+ "analysis": {
+  "caveats": "Disclosures give only ranges. The four Bloom lines total roughly $3M-$12M; some reports cite $4.25M-$14.5M, which does not match the lines in the filing as retrieved. Option premiums, execution prices and any later hedging are unknown. The motive is inference, as neither Pelosi nor her spouse gave a reason in anything I found. The price change since the trade applies to the shares, not to the option returns. The stock has been very volatile, so the 14% figure depends heavily on the dates chosen. The S&P 500 addition came after the purchases, and that sequence is not evidence of advance knowledge or wrongdoing.",
+  "committee_relevance": "No direct link found. The House Clerk profile shows no committee assignments. As a former Speaker she may still have broad access and influence, but I found nothing connecting her to any Bloom-specific briefing, contract or legislation. Federal energy tax credits and data center policy affect Bloom in general. I did not do a dedicated search of Pelosi's votes or statements on those topics.",
+  "likely_reasons": [
+   {
+    "confidence": "medium",
+    "evidence": "The stock peaked at $351.28 on June 25 and closed at $184.89 on July 24, after falling about 15% that day. Drivers reported at the time were a short-seller report and a sector-wide unwinding of AI power trades. The second purchase came on July 28, another double-digit down day. The motive is inferred from timing.",
+    "reason": "Buying a sharp pullback in a high-momentum AI power stock"
+   },
+   {
+    "confidence": "medium",
+    "evidence": "Public news before the trade included the Brookfield financing framework rising from $5B to $25B (June 30), an Oracle agreement for up to 2.8 GW (April), and $1.7B of project funding for Bloom-powered Nebius infrastructure (July 16). Options running to June 2027 suggest a horizon of many months. The same report shows Intel purchases, another AI infrastructure name.",
+    "reason": "A longer-term view that AI data centers will need on-site power"
+   },
+   {
+    "confidence": "high",
+    "evidence": "Earlier filings show similar calls on Nvidia, Apple, Amazon, Alphabet, Vistra, Tempus AI, Intel and Uber. The Bloom calls have a $100 strike against a share price of about $167-185. This explains how the trade was structured more than why Bloom was chosen.",
+    "reason": "The household's usual style: large positions using long-dated, deep in-the-money calls"
+   },
+   {
+    "confidence": "low",
+    "evidence": "The July 28 report date was public. Both buys preceded the after-close release, which beat expectations and raised guidance. Bloom had also beaten estimates in the four prior quarters. The shares jumped after hours but gave up the gain during the next session, and nothing shows the buyer knew the results in advance.",
+    "reason": "Positioning around the Q2 earnings report (speculative)"
+   }
+  ],
+  "pattern": "Coverage at the time described these as the first reported Bloom trades linked to Pelosi. The household has often bought long-dated calls on large technology and AI-related stocks and later exercised some into shares. In late December 2025 it sold shares of several large holdings and bought calls on some of the same names. These Bloom buys do not look like tax-loss selling or routine rebalancing: they opened a new, concentrated position. I did not establish whether an outside professional manager is involved; Paul Pelosi is himself a professional investor.",
+  "sources": [
+   {
+    "title": "House Clerk Periodic Transaction Report 20035143 (Pelosi, signed Aug. 21, 2026)",
+    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035143.pdf"
+   },
+   {
+    "title": "Bloom Energy 8-K responding to the Hunterbrook report",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001664703/000162828026047734/be-20260709.htm"
+   },
+   {
+    "title": "Motley Fool: Why Bloom Energy Stock Crashed in July",
+    "url": "https://www.fool.com/investing/2026/08/11/why-bloom-energy-stock-crashed-in-july/"
+   },
+   {
+    "title": "KoalaGains: Bloom drops 14.91% (July 24)",
+    "url": "https://koalagains.com/daily-top-movers/top-losers/details/c6123dbc-9b9e-463e-886c-7451feabeece"
+   },
+   {
+    "title": "Investing.com: Q2 2026 earnings call transcript",
+    "url": "https://in.investing.com/news/transcripts/earnings-call-transcript-bloom-energy-tops-q2-2026-forecasts-shares-jump-after-hours-93CH-5518831"
+   },
+   {
+    "title": "24/7 Wall St.: Bloom gains and loses 11% after Q2",
+    "url": "https://247wallst.com/investing/2026/07/29/bloom-energy-soars-11-on-record-1-07b-q2-revenue-raised-2026-guidance/"
+   },
+   {
+    "title": "Energy Changemakers: Brookfield and Oracle expansions",
+    "url": "https://energychangemakers.com/fuel-cells-gain-ground-in-data-centers/"
+   },
+   {
+    "title": "TIKR: Nebius financing and July 16 share drop",
+    "url": "https://www.tikr.com/blog/bloom-energy-stock-fell-8-to-197-is-the-selloff-a-buying-opportunity-or-a-warning"
+   },
+   {
+    "title": "Yahoo Finance: Shares jump after Pelosi disclosure",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-shares-jump-nancy-110446950.html"
+   },
+   {
+    "title": "Bloomberg: Bloom to join S&P 500",
+    "url": "https://www.bloomberg.com/news/articles/2026-09-04/bloom-energy-illumina-everpure-to-join-s-p-500-in-september"
+   },
+   {
+    "title": "Bloom Energy Q3 2026 results (SEC)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001664703/000162828026066890/ex991_q326financialresults.htm"
+   },
+   {
+    "title": "Office of the Clerk: Nancy Pelosi member profile",
+    "url": "https://clerk.house.gov/members/P000197"
+   },
+   {
+    "title": "Yahoo Finance: Pelosi retiring; spokesperson on husband's investing",
+    "url": "https://finance.yahoo.com/news/nancy-pelosi-retiring-stock-traders-201428764.html"
+   },
+   {
+    "title": "Capitol Trades: January 2026 Pelosi repositioning",
+    "url": "https://www.capitoltrades.com/articles/pelosi-repositioned-69m-across-big-tech-names-2026-01-27"
+   },
+   {
+    "title": "Quantral: Pelosi trades since January 2025",
+    "url": "https://quantral.com/blog/nancy-pelosi-stock-tracker"
+   }
+  ],
+  "summary": "Pelosi's spouse bought Bloom Energy shares and deep in-the-money call options on July 24 and 28, 2026, after a steep fall from the stock's June high and around its Q2 earnings report. The most plausible reading is a leveraged, buy-the-dip bet on electricity demand from AI data centers; I found no evidence that non-public information played a part.",
+  "timeline": [
+   {
+    "date": "2026-06-25",
+    "event": "Bloom reaches a 52-week high of $351.28"
+   },
+   {
+    "date": "2026-06-30",
+    "event": "Brookfield partnership expansion from $5B to $25B announced"
+   },
+   {
+    "date": "2026-07-08",
+    "event": "Bloom files a response rejecting the Hunterbrook short report published that day (some outlets date the report July 7)"
+   },
+   {
+    "date": "2026-07-16",
+    "event": "$1.7B project funding for Bloom-powered Nebius infrastructure announced; the stock still fell about 13%"
+   },
+   {
+    "date": "2026-07-24",
+    "event": "Spouse buys 10,000 shares and 100 calls ($100 strike, June 2027); stock closes at $184.89, down about 15%"
+   },
+   {
+    "date": "2026-07-28",
+    "event": "Spouse buys 5,000 shares and 100 more calls; stock closes at $166.84; Q2 beat and raised guidance released after the close"
+   },
+   {
+    "date": "2026-08-21",
+    "event": "Periodic transaction report signed and filed, within the 45-day limit; several outlets date the public reaction to Aug. 24-25"
+   },
+   {
+    "date": "2026-09-04",
+    "event": "S&P Dow Jones announces Bloom will join the S&P 500, about six weeks after the trades"
+   },
+   {
+    "date": "2026-09-21",
+    "event": "Bloom joins the S&P 500"
+   },
+   {
+    "date": "2026-10-22",
+    "event": "Record Q3 results and another guidance raise"
+   },
+   {
+    "date": "2026-12-08",
+    "event": "Pelosi gives her farewell House speech; her term ends Jan. 3, 2027"
+   },
+   {
+    "date": "2026-12-21",
+    "event": "Latest close supplied: $210.72, about 14% above the July 24 close and about 26% above the July 28 close"
+   }
+  ]
+ },
+ "generated": "2026-12-23",
+ "id": "2993dcc5a17b",
+ "model": "claude-sonnet-5-6",
+ "price_context": {
+  "close_on_trade_date": 184.89,
+  "latest_close": 210.72,
+  "latest_date": "2026-12-21",
+  "pct_30d_before_trade": -43.3,
+  "pct_since_trade": 14.0
+ },
+ "searches": 8,
+ "trade": {
+  "asset": "Bloom Energy Corporation Class A - Common Stock",
+  "chamber": "House",
+  "committees": [],
+  "filed": "2026-08-21",
+  "location": "CA-11",
+  "name": "Nancy Pelosi",
+  "party": "D",
+  "role": null,
+  "ticker": "BE",
+  "title": "Representative",
+  "trade_date": "2026-07-24",
+  "type": "Purchase",
+  "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035143.pdf"
+ }
+}
