@@ -286,6 +286,12 @@
     window.addEventListener("hashchange", () => { readHash(); apply(); });
   }
 
+  // ---------- keep fresh when reopened from the home screen
+  const loadedAt = Date.now();
+  document.addEventListener("visibilitychange", () => {
+    if (document.visibilityState === "visible" && Date.now() - loadedAt > 10 * 60 * 1000) location.reload();
+  });
+
   // ---------- boot
   fetch("data/trades.json", { cache: "no-cache" }).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then((d) => {
     state.data = d;
