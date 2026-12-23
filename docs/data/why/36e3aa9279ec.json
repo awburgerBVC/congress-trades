@@ -1,0 +1,185 @@
+{
+ "amounts": [
+  {
+   "amount": "$100,001 - $250,000",
+   "owner": "Child"
+  }
+ ],
+ "analysis": {
+  "caveats": "Disclosures give only dollar ranges and can be filed up to 45 days late, so exact share counts, proceeds and gains or losses are unknown. I relied mostly on third-party trackers and news summaries and did not read the full transaction table in the September filing. Trackers disagree on some totals. One Benzinga report gives a much larger July 24 BWXT purchase range ($200,032-$900,000) than the data supplied, which I could not reconcile. The loss estimate compares reported May prices with the August 25 close, not actual execution prices. Motive cannot be determined from public filings.",
+  "committee_relevance": "There is a plausible sector link. The House Science, Space, and Technology Committee has an Energy Subcommittee that works on nuclear power, and Delaney's name appears in the record of a committee hearing on nuclear energy for AI infrastructure. I did not confirm her subcommittee assignment or her attendance at the September 2 hearing. That hearing came eight days after the sale, which is a coincidence of timing and not evidence of wrongdoing. I found nothing showing her committees had non-public information about BWXT. The August 26 reactor selection was favorable company news that came after the sale. The Agriculture Committee has no evident connection.",
+  "likely_reasons": [
+   {
+    "confidence": "high",
+    "evidence": "A third-party review of House filing 20035408 counts 31 sales dated 2026-08-25 among 78 transactions. Trackers show sales that day across industrial, services, consumer and other names, many in the $100,001-$250,000 range, and list BWXT as a full sale. The pattern is documented; the purpose behind it (cash need, new strategy or manager, move out of individual stocks) is unknown.",
+    "reason": "Part of a broad liquidation or restructuring of the child's account"
+   },
+   {
+    "confidence": "medium",
+    "evidence": "A political opponent's blog quotes her disclosures as saying she assigns a third party discretion to trade on her behalf. I did not verify that wording in an original filing, or confirm that it covers this child's account or this trade. The frequent small trades across many stocks also look like a managed strategy, which is my inference.",
+    "reason": "Decision made by a third-party manager, not by the Representative"
+   },
+   {
+    "confidence": "low",
+    "evidence": "The House passed a trading-restriction bill (H.R. 7008) on 2026-07-22. Delaney voted against it, has cosponsored a broader ban (H.R. 5106) covering dependent children, and has faced campaign attacks over her trading. No source says the August 25 sales were made for this reason.",
+    "reason": "Response to political or ethics pressure over individual stock trading (speculation)"
+   },
+   {
+    "confidence": "low",
+    "evidence": "The stock had fallen 14.1% in the prior 30 days and hit a 52-week low around August 20. The May purchases were at about $205-$211, so those lots were likely sold roughly 27-29% lower. However, the account was still buying in late July and on August 3, and many other stocks were sold the same day. Tax-loss selling cannot be established.",
+    "reason": "Cutting a weak position in BWXT specifically (unlikely to be the main driver)"
+   }
+  ],
+  "pattern": "The account has traded BWXT actively, with several buys in May and more from late July to August 3. The August 25 sale is larger than the four listed July-August buys combined (at most $95,000), so it probably included earlier holdings. More broadly, trackers show hundreds of disclosed trades across a recurring set of companies, mostly in small ranges. The August 25 batch stands out for its concentration and larger sale sizes. I found no BWXT trades after it, but the latest filing the trackers showed was September 9.",
+  "sources": [
+   {
+    "title": "House PTR filing 20035408 (signed 2026-09-09)",
+    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035408.pdf"
+   },
+   {
+    "title": "The Stochastic Parrot: review of Delaney child-account filings",
+    "url": "https://thestochasticparrot.com/audits/delaney-child-account"
+   },
+   {
+    "title": "StockTools: April McClain Delaney trades",
+    "url": "https://stocktools.ai/congress/april-mcclain-delaney"
+   },
+   {
+    "title": "Capitol Trades: BWXT purchase 2026-05-15",
+    "url": "https://www.capitoltrades.com/trades/20003799674"
+   },
+   {
+    "title": "Maryland Bay News: family account trading and stock-ban votes",
+    "url": "https://mdbaynews.com/2026/09/12/april-mcclain-delaney-dependent-child-stock-trades-congress-ban/"
+   },
+   {
+    "title": "Opposition blog on the Delaney family finances",
+    "url": "https://ethanformd.substack.com/p/what-i-found-when-i-started-doing?triedRedirect=true"
+   },
+   {
+    "title": "Benzinga: Delaney BWXT purchase report",
+    "url": "https://www.benzinga.com/government/26/08/60911865/maryland-rep-april-mcclain-delaney-bought-900k-worth-bwx-technologies-stock"
+   },
+   {
+    "title": "Sure Dividend BWXT report (Q2 results)",
+    "url": "https://www.suredividend.com/wp-content/uploads/2026/08/BWXT-2026-08-24.pdf"
+   },
+   {
+    "title": "MarketBeat: BWXT FY2026 guidance",
+    "url": "https://www.marketbeat.com/instant-alerts/bwx-technologies-nysebwxt-issues-fy-2026-earnings-guidance-2026-08-03/"
+   },
+   {
+    "title": "MarketBeat: BWXT hits new 52-week low",
+    "url": "https://www.marketbeat.com/instant-alerts/bwx-technologies-nysebwxt-hits-new-52-week-low-heres-what-happened-2026-08-20/"
+   },
+   {
+    "title": "Defense World: BWXT analyst rating changes",
+    "url": "https://www.defenseworld.net/2026/10/12/bwx-technologies-bwxt-research-analysts-weekly-ratings-changes.html"
+   },
+   {
+    "title": "Poisar: BWXT news feed (Janus selection)",
+    "url": "https://poisar.com/stocks/BWXT"
+   },
+   {
+    "title": "Investing.com: Wells Fargo upgrade",
+    "url": "https://www.investing.com/news/analyst-ratings/wells-fargo-upgrades-bwx-technologies-stock-rating-on-investor-day-outlook-93CH-4878937"
+   },
+   {
+    "title": "Investing.com: BWXT 52-week low, September 29",
+    "url": "https://www.investing.com/news/company-news/bwxt-stock-hits-52week-low-at-13366-usd-93CH-4923175"
+   },
+   {
+    "title": "House Science Committee: September 2 advanced reactor hearing",
+    "url": "https://science.house.gov/hearings?ContentRecord_id=DBEE59D2-1992-4D84-B2D2-297AFCB4B84C"
+   },
+   {
+    "title": "GovInfo: Powering Demand: Nuclear Solutions for AI Infrastructure",
+    "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg60594/html/CHRG-119hhrg60594.htm"
+   }
+  ],
+  "summary": "The BWXT sale was made in a dependent child's account on the same day as about 30 other stock sales, so it most likely reflects an account-wide decision rather than a view on BWXT. Why the account sold so much that day is not publicly explained in anything I found.",
+  "timeline": [
+   {
+    "date": "2026-05-07",
+    "event": "First of the May BWXT purchases found (May 7, 8, 14 and 15; child's account per the tracker for May 15), at about $205-$211."
+   },
+   {
+    "date": "2026-07-22",
+    "event": "House passes H.R. 7008, the Stop Insider Trading Act, 232-198."
+   },
+   {
+    "date": "2026-07-24",
+    "event": "BWXT purchase ($15,001-$50,000), followed by smaller buys on July 27 and 30."
+   },
+   {
+    "date": "2026-08-03",
+    "event": "Another small BWXT purchase. BWXT reports Q2 results, with revenue up 18%, and issues FY2026 EPS guidance of $4.70-$4.80."
+   },
+   {
+    "date": "2026-08-12",
+    "event": "BWXT's CEO sells 10,000 shares at an average of $172.50."
+   },
+   {
+    "date": "2026-08-14",
+    "event": "Truist lowers its BWXT price target from $212 to $202 and keeps a Hold rating."
+   },
+   {
+    "date": "2026-08-20",
+    "event": "BWXT touches what was then a 52-week low near $157."
+   },
+   {
+    "date": "2026-08-25",
+    "event": "Child's account sells BWXT ($100,001-$250,000; close $149.73) along with about 30 other positions."
+   },
+   {
+    "date": "2026-08-26",
+    "event": "News that BWXT was selected to deploy its advanced reactor technology in support of the Janus program."
+   },
+   {
+    "date": "2026-08-27",
+    "event": "Wells Fargo upgrades BWXT to Equal Weight but cuts its target from $200 to $170."
+   },
+   {
+    "date": "2026-09-02",
+    "event": "House Science Energy Subcommittee holds a hearing on advanced nuclear reactors. BWXT is not on the witness list."
+   },
+   {
+    "date": "2026-09-09",
+    "event": "Periodic transaction report filed, 15 days after the sale and within the 45-day limit."
+   },
+   {
+    "date": "2026-09-29",
+    "event": "BWXT investor day had been scheduled for this date; the stock hit a 52-week low of $133.66."
+   }
+  ]
+ },
+ "generated": "2026-12-23",
+ "id": "36e3aa9279ec",
+ "model": "claude-sonnet-5-6",
+ "price_context": {
+  "close_on_trade_date": 149.73,
+  "latest_close": 138.12,
+  "latest_date": "2026-12-21",
+  "pct_30d_before_trade": -14.1,
+  "pct_since_trade": -7.5
+ },
+ "searches": 8,
+ "trade": {
+  "asset": "BWX Technologies, Inc. Common Stock",
+  "chamber": "House",
+  "committees": [
+   "House Committee on Agriculture",
+   "House Committee on Science, Space, and Technology"
+  ],
+  "filed": "2026-09-09",
+  "location": "MD-6",
+  "name": "April McClain Delaney",
+  "party": "D",
+  "role": null,
+  "ticker": "BWXT",
+  "title": "Representative",
+  "trade_date": "2026-08-25",
+  "type": "Sale",
+  "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035408.pdf"
+ }
+}

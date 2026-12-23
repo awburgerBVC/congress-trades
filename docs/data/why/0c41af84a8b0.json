@@ -1,0 +1,149 @@
+{
+ "amounts": [
+  {
+   "amount": "$100,001 - $250,000",
+   "owner": "Child"
+  }
+ ],
+ "analysis": {
+  "caveats": "Disclosures give only dollar ranges, so position size, gain or loss and whether any CHRW remains are unknown. Reports can be filed up to 45 days late; this sale was reported in 15. I relied largely on third-party trackers and search excerpts and did not open filing 20035408 directly. I found no statement from her office about this sale, which does not mean none exists. I did not check for trades after the filing. The supplied 1.2% change since the trade does not match the supplied prices, which imply about 0.3%. Nothing found here is evidence of wrongdoing.",
+  "committee_relevance": "I found no meaningful link. Agriculture and Science, Space, and Technology do not appear to have driven the main issue affecting CHRW, which was broker liability from court rulings and a jury verdict. C.H. Robinson moves freight, including for agriculture, but that is a general connection. A broker-liability bill (H.R. 5337) was reported as not having moved as of September 2026. I found no related hearing, briefing or contract tied to her committees.",
+  "likely_reasons": [
+   {
+    "confidence": "high",
+    "evidence": "Filing 20035408 shows 31 sales dated August 25, including ITT, Wabtec, Nasdaq, BWXT, Brown & Brown, Core & Main and CHRW, many in the $100,001-$250,000 range. The account had bought some names, such as LTH, FWONK and ESE, on August 24 and sold them the next day. That the CHRW sale was part of this event is documented; calling it a restructuring is inference.",
+    "reason": "Account-wide liquidation, restructuring or strategy change"
+   },
+   {
+    "confidence": "low",
+    "evidence": "Inference from many small, frequent trades followed by a one-day bulk exit. The member's annual report refers to a fund manager letter on file with the Ethics Committee, but I could not confirm that it covers this child's account.",
+    "reason": "Decision made by a money manager or model strategy rather than a CHRW-specific judgment by the member"
+   },
+   {
+    "confidence": "low",
+    "evidence": "Maryland Bay News reported that she cosponsored a bill to bar members, spouses and dependent children from owning or trading individual stocks, and that her trading had drawn campaign attacks. I found nothing saying this prompted the sale.",
+    "reason": "Move away from individual stocks because of scrutiny or ethics considerations (speculative)"
+   },
+   {
+    "confidence": "low",
+    "evidence": "A July jury verdict of about $604 million, which the company says it will appeal, followed the Supreme Court's May ruling allowing negligent-hiring claims against brokers. Q2 earnings beat estimates, but the outlook and cash flow worried investors. The account kept buying through August 14, after this news was public.",
+    "reason": "Cutting exposure to CHRW's legal and business risk (at most a secondary factor)"
+   }
+  ],
+  "pattern": "The dependent child's account traded CHRW often in 2026: purchases in February, small partial sales and repurchases in May, and a run of purchases from July 20 to August 14, followed by the August 25 sale. Public trackers also show purchases on July 22 and August 5 that are not in the list supplied. The July and August buys were mostly made at prices at or above the sale price, so the position was probably sold at a loss. This is an estimate, since share counts and cost basis are not disclosed. Tax-loss selling alone does not explain a sale that spanned so many holdings.",
+  "sources": [
+   {
+    "title": "Disclosure Board: filing 20035408, 78 trades",
+    "url": "https://disclosureboard.com/filing/20035408/"
+   },
+   {
+    "title": "The Stochastic Parrot: audit of Delaney dependent-child account filings",
+    "url": "https://thestochasticparrot.com/audits/delaney-child-account"
+   },
+   {
+    "title": "Maryland Bay News: Delaney's family account and trading legislation",
+    "url": "https://mdbaynews.com/2026/09/12/april-mcclain-delaney-dependent-child-stock-trades-congress-ban/"
+   },
+   {
+    "title": "Pelosi Tracker: August 3 filing with July CHRW purchases",
+    "url": "https://pelositracker.app/filings/5c04fd6a6989c74c59db5d1a579db20f476e2ed2224a3769594b640d47757ec5"
+   },
+   {
+    "title": "Capitol Trades: April McClain Delaney",
+    "url": "https://www.capitoltrades.com/politicians/M001232"
+   },
+   {
+    "title": "House Clerk: annual financial disclosure 10066122",
+    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2024/10066122.pdf"
+   },
+   {
+    "title": "Trucking Info: $604 million verdict tests broker liability",
+    "url": "https://www.truckinginfo.com/news/604-million-verdict-tests-broker-liability-after-supreme-court-ruling"
+   },
+   {
+    "title": "FreightWaves: 3PL stocks drop after Texas case",
+    "url": "https://www.freightwaves.com/news/3pl-stocks-drop-in-wake-of-stunning-texas-case-against-c-h-robinson"
+   },
+   {
+    "title": "Tickeron: CHRW falls on verdict and cautious outlook",
+    "url": "https://tickeron.com/blogs/c-h-robinson-chrw-shares-fall-24-in-30-days-on-legal-verdict-and-cautious-outlook-15977/"
+   },
+   {
+    "title": "GuruFocus: CHRW shares surge 5.6% (Aug 26)",
+    "url": "https://www.gurufocus.com/news/9054989/ch-robinson-worldwide-inc-chrw-shares-surge-56-what-gf-score-of-76-tells-investors"
+   },
+   {
+    "title": "Simplex Group: Supreme Court ruling on freight broker liability",
+    "url": "https://simplexgroup.net/supreme-court-expands-freight-broker-liability/"
+   }
+  ],
+  "summary": "The August 25 CHRW sale was made for a dependent child's account on the same day that account sold about 30 positions across many industries, so it was most likely an account-wide liquidation or restructuring. CHRW had fallen sharply after a large July jury verdict and cautious guidance, but the breadth of the selling suggests that news was not the main trigger. I found no public explanation for why the account sold.",
+  "timeline": [
+   {
+    "date": "2026-05-14",
+    "event": "Supreme Court rules in Montgomery v. Caribe Transport II, a case involving C.H. Robinson, that federal law does not block state negligent-hiring claims against brokers"
+   },
+   {
+    "date": "2026-07-20",
+    "event": "First of the recent CHRW purchases listed in the trade data"
+   },
+   {
+    "date": "2026-07-23",
+    "event": "Dallas County jury returns an advisory verdict of about $604 million in a case against C.H. Robinson"
+   },
+   {
+    "date": "2026-07-24",
+    "event": "CHRW and other freight brokers sell off; the account also buys CHRW"
+   },
+   {
+    "date": "2026-07-31",
+    "event": "Account buys $15,001-$50,000 of CHRW, after the verdict and Q2 results"
+   },
+   {
+    "date": "2026-08-14",
+    "event": "Last CHRW purchase listed before the sale"
+   },
+   {
+    "date": "2026-08-25",
+    "event": "Account sells $100,001-$250,000 of CHRW (close $143.66) along with many other holdings"
+   },
+   {
+    "date": "2026-08-26",
+    "event": "CHRW trades up about 5.6% intraday, the day after the sale"
+   },
+   {
+    "date": "2026-09-09",
+    "event": "Periodic transaction report filed, 15 days after the sale and within the 45-day limit"
+   }
+  ]
+ },
+ "generated": "2026-12-23",
+ "id": "0c41af84a8b0",
+ "model": "claude-sonnet-5-6",
+ "price_context": {
+  "close_on_trade_date": 143.66,
+  "latest_close": 144.15,
+  "latest_date": "2026-12-21",
+  "pct_30d_before_trade": -23.0,
+  "pct_since_trade": 1.2
+ },
+ "searches": 8,
+ "trade": {
+  "asset": "C.H. Robinson Worldwide, Inc. - - Common Stock F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New",
+  "chamber": "House",
+  "committees": [
+   "House Committee on Agriculture",
+   "House Committee on Science, Space, and Technology"
+  ],
+  "filed": "2026-09-09",
+  "location": "MD-6",
+  "name": "April McClain Delaney",
+  "party": "D",
+  "role": null,
+  "ticker": "CHRW",
+  "title": "Representative",
+  "trade_date": "2026-08-25",
+  "type": "Sale",
+  "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035408.pdf"
+ }
+}

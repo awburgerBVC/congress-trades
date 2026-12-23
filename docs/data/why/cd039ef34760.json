@@ -1,0 +1,148 @@
+{
+ "amounts": [
+  {
+   "amount": "$100,001 - $250,000",
+   "owner": "Child"
+  }
+ ],
+ "analysis": {
+  "caveats": "Disclosures give only dollar ranges, not share counts, cost basis or execution prices. I did not open the official PTR text directly; the trade details come from your data and third-party aggregators, which report different trade totals. Some aggregators label these filings 'John Delaney' (her husband) although the report is filed under April McClain Delaney. I could not determine whether the account is professionally managed, where the proceeds went, or whether it traded again after Aug 25. The 6.3% decline since the sale is hindsight and is not evidence of foreknowledge or wrongdoing.",
+  "committee_relevance": "Limited. Hubbell makes electrical and utility grid equipment. Agriculture (rural utility programs) and Science, Space, and Technology (energy research) have at most indirect links to that business; this is my general assessment, not a finding from a source. I found no hearing, contract or briefing connected to Hubbell near the trade, though my search was not exhaustive on this point.",
+  "likely_reasons": [
+   {
+    "confidence": "high",
+    "evidence": "Documented: 31 of the 78 rows in PTR 20035408 are sales dated 2026-08-25, many in the $100,001-$250,000 range, across unrelated businesses such as Brown & Brown, Labcorp, Nasdaq and Hubbell. Some names bought on Aug 24 (ESE, FWONK, LTH) also show Aug 25 sales or were being accumulated just before. HUBB is listed as a sale, not a partial sale, in the aggregator table. Inference: this points to an account-level exit, not a view on Hubbell.",
+    "reason": "Broad liquidation or restructuring of the child's account"
+   },
+   {
+    "confidence": "low",
+    "evidence": "Speculation. She cosponsors H.R. 5106, which would bar members' dependent children from owning individual stocks, and press coverage in September noted the tension with the child account's trading. No statement I found links the August 25 sales to that bill, a new manager or any other motive.",
+    "reason": "Change of manager or strategy, or a move away from individual stocks (for example, for ethics or political reasons)"
+   },
+   {
+    "confidence": "low",
+    "evidence": "Hubbell fell from about $512.90 on Aug 13 to $464.19 on Aug 25, and a market note described a sector-wide selloff. But the account was still buying HUBB on Aug 14, 18 and 19, and sold many unrelated stocks on Aug 25, so this is unlikely to be the main driver.",
+    "reason": "Reaction to Hubbell or electrical-equipment weakness"
+   }
+  ],
+  "pattern": "All HUBB trades reviewed here are attributed to a dependent child. An aggregator counts 15 purchases and 1 sale from May 13 to Aug 25, 2026, mostly small, so the position was built gradually and then sold. The account trades often: the Aug 3 filing listed 62 transactions and the Sept 9 filing 78. Inference: the frequent small trades resemble a managed account, but I found nothing confirming who makes the decisions. The Aug 2026 purchases I could price were above the $464.19 sale-date close, so those lots were probably sold at a loss. That alone does not show tax-loss selling.",
+  "sources": [
+   {
+    "title": "House Clerk PTR 20035408",
+    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035408.pdf"
+   },
+   {
+    "title": "Disclosure Board: 78 trades in one report",
+    "url": "https://disclosureboard.com/filing/20035408/"
+   },
+   {
+    "title": "The Stochastic Parrot: Delaney child account audit",
+    "url": "https://thestochasticparrot.com/audits/delaney-child-account"
+   },
+   {
+    "title": "April McClain Delaney Stock Trades (aggregator table)",
+    "url": "https://shikshannivesh.com/congress/april-mcclain-delaney"
+   },
+   {
+    "title": "Yield Theory: HUBB trades",
+    "url": "https://www.yieldtheory.app/politician-trades/john-delaney/HUBB"
+   },
+   {
+    "title": "Maryland Bay News: child account and trading-ban votes",
+    "url": "https://mdbaynews.com/2026/09/12/april-mcclain-delaney-dependent-child-stock-trades-congress-ban/"
+   },
+   {
+    "title": "Ortex: Hubbell slides with the sector",
+    "url": "https://ortex.news/articles/156812/hubbell-slides-with-the-sector-but-options-tell-a-sharper-story"
+   },
+   {
+    "title": "Yahoo Finance: Hubbell and AI infrastructure (Aug 13 close)",
+    "url": "https://finance.yahoo.com/technology/ai/articles/hubbell-hubb-quietly-winning-ai-102520794.html"
+   },
+   {
+    "title": "Investing.com: Hubbell Q2 2026 slides",
+    "url": "https://www.investing.com/news/company-news/hubbell-q2-2026-slides-doubledigit-growth-raised-outlook-93CH-4817490"
+   },
+   {
+    "title": "Hubbell 8-K: NSI acquisition completion",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000048898/000119312526263819/d143835d8k.htm"
+   },
+   {
+    "title": "TIKR: Hubbell falls despite Q3 beat",
+    "url": "https://www.tikr.com/blog/hubbell-sinks-6-despite-q3-beat-as-raised-outlook-only-matches-wall-street?.tsrc=rss"
+   }
+  ],
+  "summary": "The August 25 Hubbell sale was one of 31 sales that day in a dependent child's account, so it most likely reflects a decision about the whole account or a large part of it. Why that decision was made is not publicly known from what I found, and I found nothing tying it to Rep. McClain Delaney's committee work.",
+  "timeline": [
+   {
+    "date": "2026-05-13",
+    "event": "Earliest HUBB purchase for 2025-2026 found by an aggregator (dependent child, $1,001-$15,000)."
+   },
+   {
+    "date": "2026-06-09",
+    "event": "Hubbell completes its $3.0 billion acquisition of NSI Industries."
+   },
+   {
+    "date": "2026-07-28",
+    "event": "Hubbell reports Q2: earnings beat and higher guidance, but shares fall amid valuation and debt concerns."
+   },
+   {
+    "date": "2026-08-03",
+    "event": "HUBB purchase, $1,001-$15,000."
+   },
+   {
+    "date": "2026-08-14",
+    "event": "HUBB purchase, $1,001-$15,000."
+   },
+   {
+    "date": "2026-08-19",
+    "event": "HUBB purchase, $15,001-$50,000 (following a $1,001-$15,000 buy on Aug 18)."
+   },
+   {
+    "date": "2026-08-22",
+    "event": "Market note reports an 8% weekly loss in HUBB, attributed to sector-wide selling."
+   },
+   {
+    "date": "2026-08-25",
+    "event": "HUBB sale, $100,001-$250,000, one of 31 sales that day in the report."
+   },
+   {
+    "date": "2026-09-09",
+    "event": "Periodic Transaction Report 20035408 filed, 15 days after the sale and within the 45-day limit."
+   },
+   {
+    "date": "2026-10-27",
+    "event": "Hubbell beats Q3 estimates and raises guidance only to about consensus; shares fall about 6%. This came two months after the sale."
+   }
+  ]
+ },
+ "generated": "2026-12-23",
+ "id": "cd039ef34760",
+ "model": "claude-sonnet-5-6",
+ "price_context": {
+  "close_on_trade_date": 464.19,
+  "latest_close": 432.31,
+  "latest_date": "2026-12-22",
+  "pct_30d_before_trade": -4.5,
+  "pct_since_trade": -6.3
+ },
+ "searches": 8,
+ "trade": {
+  "asset": "Hubbell Inc Common Stock",
+  "chamber": "House",
+  "committees": [
+   "House Committee on Agriculture",
+   "House Committee on Science, Space, and Technology"
+  ],
+  "filed": "2026-09-09",
+  "location": "MD-6",
+  "name": "April McClain Delaney",
+  "party": "D",
+  "role": null,
+  "ticker": "HUBB",
+  "title": "Representative",
+  "trade_date": "2026-08-25",
+  "type": "Sale",
+  "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035408.pdf"
+ }
+}

@@ -1,0 +1,182 @@
+{
+ "amounts": [
+  {
+   "amount": "$100,001 - $250,000",
+   "owner": "Self"
+  }
+ ],
+ "analysis": {
+  "caveats": "Disclosures give only dollar ranges and can be filed up to 45 days after a trade; this one was filed after 14 days. Share counts, cost basis, remaining holdings and who directed the trade are not established, so it is unclear whether either account fully exited Costco. Much of the trade history comes from third-party aggregators that disagree on totals, and I did not open the original House filing. One listed Disney sale is dated October 28, after the October 27 filing date, which suggests a data or filing error. The supplied 11.2% gain since the trade does not match the supplied prices ($954.63 to $1,030.56 is about 8.0%). Nothing found indicates wrongdoing.",
+  "committee_relevance": "I found no direct link. Financial Services, including its Capital Markets Subcommittee according to Finbold, oversees financial markets rather than warehouse retail. Oversight has broad jurisdiction, but I did not find any Costco-related hearing or inquiry. My search was limited and did not systematically check committee calendars or lobbying records.",
+  "likely_reasons": [
+   {
+    "confidence": "high",
+    "evidence": "The October 27 filing lists sales in many unrelated companies, including Apple, Microsoft, Alphabet, Amazon, Walmart and Costco. That this was a portfolio-level decision is an inference; the filing gives no motive.",
+    "reason": "Part of a broad reduction of individual stock holdings across household accounts"
+   },
+   {
+    "confidence": "medium",
+    "evidence": "Benzinga reported in September that apart from 2025 bond purchases, his recent activity was all selling, with the last stock purchase in December 2024. It later reported only sales in 2026. The destination of the proceeds is unknown.",
+    "reason": "Continuation of a longer shift away from buying and holding individual stocks"
+   },
+   {
+    "confidence": "low",
+    "evidence": "Annual disclosure data show Costco as a sizable holding in both ET Invest ($250K-$500K) and Trust One ($100K-$250K). Costco traded around 41 times forward earnings in early October. Neither fact shows this drove the decision.",
+    "reason": "Taking gains or trimming a large, highly valued position (speculative)"
+   },
+   {
+    "confidence": "low",
+    "evidence": "The scale and breadth of the selling would be consistent with these, but I found nothing confirming any of them, or whether the accounts are professionally managed. Tax-loss selling alone seems an unlikely explanation for Costco, though cost basis is not disclosed.",
+    "reason": "Personal liquidity, estate or tax planning, or an adviser-directed reallocation (speculative)"
+   },
+   {
+    "confidence": "low",
+    "evidence": "The Senate blocked a House-passed ban on September 30, two days before the first wave of sales. That bill targeted new purchases and required notice of sales, not divestment. Sessions later publicly called a trading ban silly.",
+    "reason": "Response to proposed stock-trading restrictions (speculative and weak)"
+   }
+  ],
+  "pattern": "Costco is a long-standing holding. Trackers show purchases in Trust One as far back as 2015 and as recently as January 2024, plus a small partial sale in November 2021. One tracker counts 11 Costco trades (7 buys, 4 sales), while others give different totals. The two October 2026 sales are much larger than the earlier Costco trades I saw, which were in the $1,001-$15,000 range.",
+  "sources": [
+   {
+    "title": "Disclosure Board: Sessions filing 20035563",
+    "url": "https://disclosureboard.com/filing/20035563/"
+   },
+   {
+    "title": "MarketBeat: Sessions Costco sale, October 13",
+    "url": "https://www.marketbeat.com/instant-alerts/congress-costco-wholesale-nasdaq-cost-stock-sale-disclosed-by-rep-pete-sessions-2026-10-29/"
+   },
+   {
+    "title": "MarketBeat: Sessions Costco sale, October 2",
+    "url": "https://www.marketbeat.com/instant-alerts/congress-costco-wholesale-nasdaq-cost-stock-sale-reported-by-rep-pete-sessions-2026-10-29/"
+   },
+   {
+    "title": "YieldTheory: Pete Sessions stock trades",
+    "url": "https://www.yieldtheory.app/politician-trades/pete-sessions"
+   },
+   {
+    "title": "Benzinga: Congressman keeps selling stocks",
+    "url": "https://www.benzinga.com/news/politics/26/09/61934074/congressman-with-11-5-million-in-trades-keeps-selling-stocks-heres-the-latest-moves"
+   },
+   {
+    "title": "Benzinga: Sessions calls stock trading ban silly",
+    "url": "https://www.benzinga.com/news/politics/26/11/63658174/republican-congressman-who-has-made-14-million-in-trades-says-ban-on-stock-trading-silly"
+   },
+   {
+    "title": "Equibles: Pete Sessions 2025 disclosure",
+    "url": "https://equibles.com/congress/members/ecdcca16-e732-4610-a677-3f849ec885da/pete-sessions"
+   },
+   {
+    "title": "AlphaScala: Pete Sessions trades",
+    "url": "https://alphascala.com/politicians/pete-sessions"
+   },
+   {
+    "title": "PelosiTracker: Sessions filing, February 2024",
+    "url": "https://pelositracker.app/filings/bbd78989ca5f9f06ba7c4f448bfe6b287315ea5b3322a49b5ee4701c35ba231f"
+   },
+   {
+    "title": "PelosiTracker: Sessions filing, June 2022",
+    "url": "https://pelositracker.app/filings/a00b7e23b4a9a1c634db9807ef0bc76cf1f57a862d8b3c1941f8cb41fb94f43f"
+   },
+   {
+    "title": "PelosiTracker: Sessions filing with 2015 trades",
+    "url": "https://pelositracker.app/filings/bde6977220bce767aaa05345cc06aa7188be4a92caab9939aabea4cb74755450"
+   },
+   {
+    "title": "Finbold: Sessions stock sales",
+    "url": "https://finbold.com/u-s-politician-makes-super-suspicious-big-tech-stock-trades/"
+   },
+   {
+    "title": "SEC: Costco fiscal Q4 2026 release",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000909832/000090983226000084/costex9918-k92426.htm"
+   },
+   {
+    "title": "Nasdaq: Costco September sales results",
+    "url": "https://www.nasdaq.com/press-release/costco-wholesale-corporation-reports-september-sales-results-2026-10-07"
+   },
+   {
+    "title": "Yahoo Finance: Costco September sales and valuation",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/costco-september-sales-jumped-13-140016493.html"
+   },
+   {
+    "title": "Independent Center: Trading ban status",
+    "url": "https://www.independentcenter.org/resources/congressional-stock-trading-ban-status"
+   },
+   {
+    "title": "Washington Post: House passes stock trading ban",
+    "url": "https://www.washingtonpost.com/politics/2026/12/09/house-passes-bill-banning-stock-trading-all-branches-government/"
+   }
+  ],
+  "summary": "Sessions's $100,001-$250,000 Costco sale was one of roughly 30 stock sales reported together, after a $250,001-$500,000 Costco sale in a spouse account on October 2. A broad portfolio reduction or reallocation is the most plausible explanation, but the reason for it is not public, and I found no evidence tying the trade to Costco news or his committee work.",
+  "timeline": [
+   {
+    "date": "2026-09-14",
+    "event": "Sessions sells Alphabet and AbbVie shares, before the larger October wave."
+   },
+   {
+    "date": "2026-09-22",
+    "event": "An Apple sale of $100,001-$250,000 is reported in a spouse account."
+   },
+   {
+    "date": "2026-09-24",
+    "event": "Costco reports fiscal Q4 EPS of $6.75, above estimates, including a $0.15 one-time tariff refund benefit."
+   },
+   {
+    "date": "2026-09-30",
+    "event": "The Stop Insider Trading Act fails a Senate cloture vote, 53-47."
+   },
+   {
+    "date": "2026-10-02",
+    "event": "Many sales, including $250,001-$500,000 of Costco from Trust One (spouse)."
+   },
+   {
+    "date": "2026-10-07",
+    "event": "Costco reports September net sales up 13.0% to $30.02 billion."
+   },
+   {
+    "date": "2026-10-08",
+    "event": "Truist reiterates a Hold on Costco, citing valuation and slower membership growth."
+   },
+   {
+    "date": "2026-10-13",
+    "event": "Sessions sells $100,001-$250,000 of Costco from ET Invest; close was $954.63."
+   },
+   {
+    "date": "2026-10-27",
+    "event": "Periodic transaction report covering the October sales is filed."
+   },
+   {
+    "date": "2026-12-09",
+    "event": "The House passes a revised stock-purchase ban, 296-126, and sends it to the Senate. This is after the trade."
+   }
+  ]
+ },
+ "generated": "2026-12-23",
+ "id": "581e8e8e2417",
+ "model": "claude-sonnet-5-6",
+ "price_context": {
+  "close_on_trade_date": 954.63,
+  "latest_close": 1030.56,
+  "latest_date": "2026-12-21",
+  "pct_30d_before_trade": 5.5,
+  "pct_since_trade": 11.2
+ },
+ "searches": 8,
+ "trade": {
+  "asset": "Costco Wholesale Corporation - Common Stock",
+  "chamber": "House",
+  "committees": [
+   "House Committee on Financial Services",
+   "House Committee on Oversight and Government Reform"
+  ],
+  "filed": "2026-10-27",
+  "location": "TX-17",
+  "name": "Pete Sessions",
+  "party": "R",
+  "role": null,
+  "ticker": "COST",
+  "title": "Representative",
+  "trade_date": "2026-10-13",
+  "type": "Sale",
+  "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035563.pdf"
+ }
+}

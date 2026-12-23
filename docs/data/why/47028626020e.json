@@ -1,0 +1,157 @@
+{
+ "amounts": [
+  {
+   "amount": "$250,001 - $500,000",
+   "owner": "Spouse"
+  }
+ ],
+ "analysis": {
+  "caveats": "Amounts are ranges, so exact proceeds, gains and the share of the position sold are unknown. Cost basis is unavailable, so tax motives cannot be assessed. The account for the October 13 sale was unclear: one news report names a different account (ET INVEST), and the filing text I retrieved was garbled. The price data supplied is inconsistent: $920.65 to $1,030.56 is about +11.9%, not the stated +15.3%. The stock's later rise says nothing about what was known or intended at the time. The strong September sales report came after the sale, so selling ahead of it did not benefit from that news. Several sources are third-party aggregators. Nothing found here is evidence of wrongdoing.",
+  "committee_relevance": "Sessions sits on Financial Services and on Oversight, where he chairs the Government Operations Subcommittee. Neither has an obvious direct role over a warehouse retailer. Financial Services touches payments and consumer finance, which is at most an indirect connection (my inference). I found no Costco-specific hearing, bill or briefing tied to him, though I did not search committee calendars exhaustively. Costco's tariff-refund lawsuits are private court cases with no identified tie to these committees.",
+  "likely_reasons": [
+   {
+    "confidence": "high",
+    "evidence": "Report 20035563 shows roughly 31-32 sales and no purchases in October 2026 (trackers differ on the count). Many spouse sales are dated October 2, including Apple, Microsoft, Alphabet, Amazon, Walmart, Visa and Costco. Sales of Apple, AbbVie and Alphabet were also disclosed in September.",
+    "reason": "Broad reduction or liquidation of individual stock holdings"
+   },
+   {
+    "confidence": "low",
+    "evidence": "The breadth of the selling fits any of these. I found nothing showing which applies, how the proceeds were used, or whether an adviser manages the account.",
+    "reason": "Raising cash, estate or trust restructuring, or a shift into other investments (inference)"
+   },
+   {
+    "confidence": "low",
+    "evidence": "The Senate blocked a House-passed restriction on September 30, two days before the sale. That bill would not have forced divestment, and it had just failed, so it is at most a general backdrop.",
+    "reason": "Response to the debate over banning lawmakers' stock trading (speculation)"
+   },
+   {
+    "confidence": "low",
+    "evidence": "Costco traded at a high earnings multiple, several firms cut price targets after the September 24 results, and Roth had a Sell rating. The sales of many other stocks make a Costco-specific motive less likely.",
+    "reason": "Taking gains or trimming a richly valued stock (speculation)"
+   }
+  ],
+  "pattern": "One tracker counts 11 Costco trades by Sessions' household, 7 buys and 4 sales, including the two in October 2026. Older filings show small purchases of other stocks in Trust One in 2022, and sales from that trust in June 2025. Recent activity is overwhelmingly selling. Because Costco is one of many names sold, this does not look like a targeted call on the company.",
+  "sources": [
+   {
+    "title": "House Clerk Periodic Transaction Report 20035563",
+    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035563.pdf"
+   },
+   {
+    "title": "Disclosure Board: filing 20035563",
+    "url": "https://disclosureboard.com/filing/20035563/"
+   },
+   {
+    "title": "Yield Theory: Pete Sessions trades",
+    "url": "https://www.yieldtheory.app/politician-trades/pete-sessions"
+   },
+   {
+    "title": "AlphaScala: Pete Sessions trades",
+    "url": "https://alphascala.com/politicians/pete-sessions"
+   },
+   {
+    "title": "Pete Sessions trade history (Shikshan Nivesh)",
+    "url": "https://shikshannivesh.com/congress/pete-sessions"
+   },
+   {
+    "title": "Capitol Markets: Pete Sessions",
+    "url": "https://capitolmarkets.org/politicians/pete-sessions"
+   },
+   {
+    "title": "MarketBeat: Costco sale on October 13",
+    "url": "https://www.marketbeat.com/instant-alerts/congress-costco-wholesale-nasdaq-cost-stock-sale-disclosed-by-rep-pete-sessions-2026-10-29/"
+   },
+   {
+    "title": "Costco September 2026 sales release",
+    "url": "https://investor.costco.com/news/news-details/2026/Costco-Wholesale-Corporation-Reports-September-Sales-Results/default.aspx"
+   },
+   {
+    "title": "MarketsDaily: Costco results and analyst reactions",
+    "url": "https://themarketsdaily.net/p/fundamental-and-technicals-signals-align-for-costco-is-the-stock-finally-breaking-out"
+   },
+   {
+    "title": "Independent Center: status of the trading ban",
+    "url": "https://www.independentcenter.org/resources/congressional-stock-trading-ban-status"
+   },
+   {
+    "title": "Washington Post: House passes stock ban bill",
+    "url": "https://www.washingtonpost.com/politics/2026/12/09/house-passes-bill-banning-stock-trading-all-branches-government/"
+   },
+   {
+    "title": "The Full Record: Pete Sessions",
+    "url": "https://www.thefullrecord.org/people/pete-sessions"
+   }
+  ],
+  "summary": "The October 2 sale of $250,001-$500,000 in Costco from a spouse-owned trust was part of a broad wave of stock sales across many unrelated companies, so it most likely reflects a portfolio-wide decision and not a view on Costco. I found no public explanation from Sessions and no direct link between his committees and this trade.",
+  "timeline": [
+   {
+    "date": "2024-01-31",
+    "event": "Spouse bought $1,001-$15,000 of Costco, showing an earlier position in the stock."
+   },
+   {
+    "date": "2026-09-14",
+    "event": "Sessions reported sales of AbbVie and Alphabet."
+   },
+   {
+    "date": "2026-09-22",
+    "event": "Spouse sold $100,001-$250,000 of Apple."
+   },
+   {
+    "date": "2026-09-24",
+    "event": "Costco fiscal Q4 results beat expectations; several analysts then trimmed price targets."
+   },
+   {
+    "date": "2026-09-30",
+    "event": "Senate cloture vote on the Stop Insider Trading Act failed 53-47."
+   },
+   {
+    "date": "2026-10-02",
+    "event": "Spouse's Trust One sold $250,001-$500,000 of Costco (close $920.65), alongside many other sales."
+   },
+   {
+    "date": "2026-10-07",
+    "event": "Costco reported September net sales up 13%, a strong result released after this sale."
+   },
+   {
+    "date": "2026-10-13",
+    "event": "Second Costco sale of $100,001-$250,000, attributed to the member himself."
+   },
+   {
+    "date": "2026-10-27",
+    "event": "Periodic transaction report filed, 25 days after the October 2 trade and within the 45-day limit."
+   },
+   {
+    "date": "2026-12-09",
+    "event": "House passed a new version of the stock purchase ban 296-126; it went to the Senate."
+   }
+  ]
+ },
+ "generated": "2026-12-23",
+ "id": "47028626020e",
+ "model": "claude-sonnet-5-6",
+ "price_context": {
+  "close_on_trade_date": 920.65,
+  "latest_close": 1030.56,
+  "latest_date": "2026-12-21",
+  "pct_30d_before_trade": -0.8,
+  "pct_since_trade": 15.3
+ },
+ "searches": 8,
+ "trade": {
+  "asset": "Costco Wholesale Corporation - - Common Stock F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Trust One",
+  "chamber": "House",
+  "committees": [
+   "House Committee on Financial Services",
+   "House Committee on Oversight and Government Reform"
+  ],
+  "filed": "2026-10-27",
+  "location": "TX-17",
+  "name": "Pete Sessions",
+  "party": "R",
+  "role": null,
+  "ticker": "COST",
+  "title": "Representative",
+  "trade_date": "2026-10-02",
+  "type": "Sale",
+  "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035563.pdf"
+ }
+}

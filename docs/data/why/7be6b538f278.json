@@ -1,0 +1,164 @@
+{
+ "amounts": [
+  {
+   "amount": "$100,001 - $250,000",
+   "owner": "Joint"
+  }
+ ],
+ "analysis": {
+  "caveats": "Disclosures give only dollar ranges and can be filed up to 45 days after a trade. Cost basis, remaining holdings and the adviser's reasoning are unknown, so tax-driven selling cannot be assessed. The adviser statement predates these trades. Several trade details come from third-party aggregators, not the original House filings. The later 18% rise means the sale did not avoid a loss in hindsight, which by itself says nothing about intent. Nothing found indicates wrongdoing.",
+  "committee_relevance": "On the trade date Hern sat on House Ways and Means, including its Health Subcommittee. Marsh's Mercer unit consults on health and retirement, so there is a broad, indirect policy overlap. I found no hearing, bill, contract or briefing tied to Marsh around the trade, though I did not search committee calendars exhaustively.",
+  "likely_reasons": [
+   {
+    "confidence": "high",
+    "evidence": "28 stock sales were reported for August 5-24, followed by many more in September across unrelated sectors. Benzinga noted that most of his 2026 purchases were government securities. Marsh was sold six times between August 24 and September 23. The motive for the overall selloff is not documented.",
+    "reason": "Broad portfolio reduction or reallocation, not a view specific to Marsh"
+   },
+   {
+    "confidence": "medium",
+    "evidence": "In January 2026 his spokesperson told Forbes that a longtime adviser makes all the family trust's trades and Hern has no involvement. The statement concerned an earlier UnitedHealth sale, not this one. It is not a blind trust.",
+    "reason": "Decision made by the trust's financial adviser"
+   },
+   {
+    "confidence": "low",
+    "evidence": "Commercial insurance rates had been falling, brokers had sold off earlier in 2026 on AI disruption fears, and Aon fell sharply after announcing a debt-financed acquisition on August 31. Marsh was down about 7% over the 30 days before the trade. Nothing shows these drove the decision.",
+    "reason": "Adviser concern about Marsh or insurance brokers (inference)"
+   },
+   {
+    "confidence": "low",
+    "evidence": "Hern was a Senate candidate, and the House had passed a stock trading bill in July. That bill focused on limiting new purchases and stalled in the Senate on September 30. I found no statement tying the sales to either.",
+    "reason": "Repositioning around the Senate run or possible trading restrictions (speculation)"
+   }
+  ],
+  "pattern": "The six Marsh trades listed from August 24 to September 23 are all sales, totaling roughly $203,000 to $495,000 by disclosed ranges. The last is not marked partial, which may mean the position was closed (inference). Hern is one of Congress's more active traders. His December 2025 UnitedHealth sale drew scrutiny because of his health subcommittee seat, and he was reported to have violated STOCK Act disclosure rules in 2021. I did not establish when or at what price the Marsh shares were bought.",
+  "sources": [
+   {
+    "title": "MarketBeat: Marsh stock sale reported by Rep. Kevin Hern",
+    "url": "https://www.marketbeat.com/instant-alerts/congress-marsh-mclennan-companies-nyse-mrsh-stock-sale-reported-by-rep-kevin-hern-2026-09-29/"
+   },
+   {
+    "title": "YieldTheory: MRSH congressional trades",
+    "url": "https://www.yieldtheory.app/politician-trades/ticker/MRSH"
+   },
+   {
+    "title": "Forbes: Rep. Kevin Hern sold UnitedHealth stock",
+    "url": "https://www.forbes.com/sites/zacheverson/2026/01/27/kevin-hern-sold-unitedhealth-amid-congressional-stock-ban/"
+   },
+   {
+    "title": "Glasshouse: Congressional Trading Weekly, week ending September 6, 2026",
+    "url": "https://tryglasshouse.ai/research/congressional-trading-weekly-2026-09-06"
+   },
+   {
+    "title": "Benzinga: Hern stock sales in 2026",
+    "url": "https://www.benzinga.com/news/politics/26/09/61643565/republican-congressman-bearish-on-stocks-7-million-sold-in-2026-including-28-recent-moves"
+   },
+   {
+    "title": "Webull/Benzinga: Hern September sales",
+    "url": "https://www.webull.com/news/15838019647282176"
+   },
+   {
+    "title": "Tickeron: Aon slides on USI deal",
+    "url": "https://tickeron.com/blogs/aon-plc-aon-slides-23-4-on-17-billion-usi-deal-key-factors-to-consider-17339/"
+   },
+   {
+    "title": "Investing.com: Marsh Q3 2026 earnings call transcript",
+    "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-marsh--mclennan-posts-strong-q3-2026-growth-93CH-4952030"
+   },
+   {
+    "title": "Yahoo Finance: Marsh shares rise as Q3 beats forecasts",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/marsh-shares-rise-2-q3-140337500.html"
+   },
+   {
+    "title": "Capitol Markets: How Congress voted on the stock trading ban",
+    "url": "https://capitolmarkets.org/research/stock-trading-ban-vote"
+   },
+   {
+    "title": "KOSU: Kevin Hern sworn in as U.S. Senator",
+    "url": "https://www.kosu.org/politics/2026-12-01/kevin-hern-sworn-in-as-oklahomas-newest-u-s-senator"
+   },
+   {
+    "title": "Wikipedia: Kevin Hern",
+    "url": "https://en.wikipedia.org/wiki/Kevin_Hern"
+   }
+  ],
+  "summary": "The September 9 sale of $100,001-$250,000 in Marsh looks most like part of a wider, months-long selloff across many stocks in the Hern family trust, which his office has said a longtime adviser manages. No Marsh-specific trigger or committee link turned up in a limited search, and the stock later rose about 18%.",
+  "timeline": [
+   {
+    "date": "2026-07-22",
+    "event": "House passes H.R. 7008, the Stop Insider Trading Act"
+   },
+   {
+    "date": "2026-08-24",
+    "event": "First of the six listed Marsh sales ($1,001-$15,000)"
+   },
+   {
+    "date": "2026-08-31",
+    "event": "Aon announces about $17 billion USI acquisition; Aon shares drop about 9.5%"
+   },
+   {
+    "date": "2026-09-02",
+    "event": "Marsh partial sale ($1,001-$15,000)"
+   },
+   {
+    "date": "2026-09-09",
+    "event": "Marsh partial sale ($100,001-$250,000), the trade examined here; close $176.84"
+   },
+   {
+    "date": "2026-09-14",
+    "event": "Marsh partial sale ($1,001-$15,000), alongside other stock sales"
+   },
+   {
+    "date": "2026-09-17",
+    "event": "Marsh partial sale ($50,001-$100,000)"
+   },
+   {
+    "date": "2026-09-23",
+    "event": "Marsh sale ($50,001-$100,000), not marked partial"
+   },
+   {
+    "date": "2026-09-25",
+    "event": "Disclosure of the September 9 trade filed, 16 days after the trade"
+   },
+   {
+    "date": "2026-09-30",
+    "event": "Senate fails 53-47 to advance the stock trading bill"
+   },
+   {
+    "date": "2026-10-15",
+    "event": "Marsh reports Q3 results above estimates; shares rise about 2%"
+   },
+   {
+    "date": "2026-11-30",
+    "event": "Hern is sworn in to the Senate"
+   }
+  ]
+ },
+ "generated": "2026-12-23",
+ "id": "7be6b538f278",
+ "model": "claude-sonnet-5-6",
+ "price_context": {
+  "close_on_trade_date": 176.84,
+  "latest_close": 207.55,
+  "latest_date": "2026-12-21",
+  "pct_30d_before_trade": -7.3,
+  "pct_since_trade": 18.1
+ },
+ "searches": 8,
+ "trade": {
+  "asset": "Marsh Common Stock",
+  "chamber": "House",
+  "committees": [
+   "House Committee on Ways and Means"
+  ],
+  "filed": "2026-09-25",
+  "location": "OK",
+  "name": "Kevin Hern",
+  "party": "R",
+  "role": null,
+  "ticker": "MRSH",
+  "title": "Senator",
+  "trade_date": "2026-09-09",
+  "type": "Sale (partial)",
+  "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf"
+ }
+}

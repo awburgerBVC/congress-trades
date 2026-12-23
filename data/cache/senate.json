@@ -1,0 +1,7195 @@
+{
+ "014817f0-9809-457f-8ac5-048948608e02": {
+  "amendment": true,
+  "doc": "014817f0-9809-457f-8ac5-048948608e02",
+  "filed": "2026-08-05",
+  "first": "Thomas H",
+  "last": "Tuberville",
+  "office": "Tuberville, Tommy (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Bristol-Myers Squibb Company",
+    "owner": "Self",
+    "ticker": "BMY",
+    "trade_date": "2025-04-15",
+    "type": "Sale"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Paypal Holdings",
+    "owner": "Self",
+    "ticker": "PYPL",
+    "trade_date": "2025-04-15",
+    "type": "Sale"
+   },
+   {
+    "amount": "$50,001 - $100,000",
+    "asset": "iShares Broad USD Investment Grade Corporate Bond",
+    "owner": "Self",
+    "ticker": "USIG",
+    "trade_date": "2025-04-15",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "JP Morgan Chase & Company",
+    "owner": "Joint",
+    "ticker": "JPM",
+    "trade_date": "2025-04-15",
+    "type": "Sale"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Alphabet Cl A",
+    "owner": "Joint",
+    "ticker": "GOOGL",
+    "trade_date": "2025-04-15",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Amgen Inc",
+    "owner": "Joint",
+    "ticker": "AMGN",
+    "trade_date": "2025-04-15",
+    "type": "Sale"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Apple Inc",
+    "owner": "Joint",
+    "ticker": "AAPL",
+    "trade_date": "2025-04-15",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Archer Daniels Midland",
+    "owner": "Joint",
+    "ticker": "ADM",
+    "trade_date": "2025-04-15",
+    "type": "Sale"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "CSX Corp",
+    "owner": "Joint",
+    "ticker": "CSX",
+    "trade_date": "2025-04-15",
+    "type": "Sale"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Constellation Brands Inc",
+    "owner": "Joint",
+    "ticker": "STZ",
+    "trade_date": "2025-04-15",
+    "type": "Sale"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Duke Energy Corp",
+    "owner": "Joint",
+    "ticker": "DUK",
+    "trade_date": "2025-04-15",
+    "type": "Sale"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Goldman Sachs Group",
+    "owner": "Joint",
+    "ticker": "GS",
+    "trade_date": "2025-04-15",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Eli Lilly and Company",
+    "owner": "Joint",
+    "ticker": "LLY",
+    "trade_date": "2025-04-15",
+    "type": "Sale"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Mastercard Inc",
+    "owner": "Joint",
+    "ticker": "MA",
+    "trade_date": "2025-04-15",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Microsoft Corp",
+    "owner": "Joint",
+    "ticker": "MSFT",
+    "trade_date": "2025-04-15",
+    "type": "Sale"
+   }
+  ],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/014817f0-9809-457f-8ac5-048948608e02/",
+  "v": 2
+ },
+ "028aef33-dc0d-44a1-992f-aa35ee42685b": {
+  "amendment": false,
+  "doc": "028aef33-dc0d-44a1-992f-aa35ee42685b",
+  "filed": "2026-09-21",
+  "first": "A. Mitchell",
+  "last": "McConnell, Jr.",
+  "office": "McConnell, A. Mitchell Jr. (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Wells Fargo & Company Common Stock",
+    "owner": "Spouse",
+    "ticker": "WFC",
+    "trade_date": "2026-09-01",
+    "type": "Purchase"
+   }
+  ],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/028aef33-dc0d-44a1-992f-aa35ee42685b/",
+  "v": 2
+ },
+ "02b5fe88-e8e1-4ef3-b6b5-6a46b420fb3c": {
+  "amendment": false,
+  "doc": "02b5fe88-e8e1-4ef3-b6b5-6a46b420fb3c",
+  "filed": "2026-11-02",
+  "first": "Sheldon",
+  "last": "Whitehouse",
+  "office": "Whitehouse, Sheldon (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Microsoft Corporation - Common Stock",
+    "owner": "Spouse",
+    "ticker": "MSFT",
+    "trade_date": "2026-10-15",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Amgen Inc. - Common Stock",
+    "owner": "Spouse",
+    "ticker": "AMGN",
+    "trade_date": "2026-10-15",
+    "type": "Sale"
+   }
+  ],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/02b5fe88-e8e1-4ef3-b6b5-6a46b420fb3c/",
+  "v": 2
+ },
+ "047c4167-e0a9-44d4-a2bf-5477eb6b20ab": {
+  "amendment": false,
+  "doc": "047c4167-e0a9-44d4-a2bf-5477eb6b20ab",
+  "filed": "2026-08-14",
+  "first": "Mark R",
+  "last": "Warner",
+  "office": "Warner, Mark (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/047c4167-e0a9-44d4-a2bf-5477eb6b20ab/",
+  "v": 2
+ },
+ "0541be4f-4f96-4d84-8d6f-d349f218bb2a": {
+  "amendment": false,
+  "doc": "0541be4f-4f96-4d84-8d6f-d349f218bb2a",
+  "filed": "2026-10-07",
+  "first": "John",
+  "last": "Fetterman",
+  "office": "Fetterman, John (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/0541be4f-4f96-4d84-8d6f-d349f218bb2a/",
+  "v": 2
+ },
+ "0632f542-7ac2-46e4-bd9c-603e3673f0cd": {
+  "amendment": false,
+  "doc": "0632f542-7ac2-46e4-bd9c-603e3673f0cd",
+  "filed": "2026-09-11",
+  "first": "John",
+  "last": "Boozman",
+  "office": "Boozman, John (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Otis Worldwide Corporation Common Stock",
+    "owner": "Joint",
+    "ticker": "OTIS",
+    "trade_date": "2026-08-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Tradr 2X Long SPY Monthly ETF",
+    "owner": "Joint",
+    "ticker": "SPYM",
+    "trade_date": "2026-08-20",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "iShares Core S&P Small-Cap ETF",
+    "owner": "Joint",
+    "ticker": "IJR",
+    "trade_date": "2026-08-19",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Avantis U.S. Small Cap Value ETF",
+    "owner": "Joint",
+    "ticker": "AVUV",
+    "trade_date": "2026-08-19",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "First Solar, Inc. - Common Stock",
+    "owner": "Joint",
+    "ticker": "FSLR",
+    "trade_date": "2026-08-13",
+    "type": "Purchase"
+   }
+  ],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/0632f542-7ac2-46e4-bd9c-603e3673f0cd/",
+  "v": 2
+ },
+ "06b7b716-bdc0-4c47-a4aa-96624e1e702c": {
+  "amendment": false,
+  "doc": "06b7b716-bdc0-4c47-a4aa-96624e1e702c",
+  "filed": "2026-11-17",
+  "first": "John",
+  "last": "Boozman",
+  "office": "Boozman, John (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "iShares BB Rated Corporate Bond ETF",
+    "owner": "Joint",
+    "ticker": "HYBB",
+    "trade_date": "2026-10-21",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "iShares MBS ETF",
+    "owner": "Joint",
+    "ticker": "MBB",
+    "trade_date": "2026-10-21",
+    "type": "Purchase"
+   }
+  ],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/06b7b716-bdc0-4c47-a4aa-96624e1e702c/",
+  "v": 2
+ },
+ "0a25588d-a3f8-4ed6-971a-706097f78e3a": {
+  "amendment": true,
+  "doc": "0a25588d-a3f8-4ed6-971a-706097f78e3a",
+  "filed": "2026-08-05",
+  "first": "Thomas H",
+  "last": "Tuberville",
+  "office": "Tuberville, Tommy (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [
+   {
+    "amount": "$100,001 - $250,000",
+    "asset": "Intel Corp",
+    "owner": "Joint",
+    "ticker": "INTC",
+    "trade_date": "2024-05-13",
+    "type": "Sale"
+   },
+   {
+    "amount": "$100,001 - $250,000",
+    "asset": "Intel Corp",
+    "owner": "Joint",
+    "ticker": "INTC",
+    "trade_date": "2024-05-13",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$100,001 - $250,000",
+    "asset": "Cleveland-Cliffs Inc",
+    "owner": "Joint",
+    "ticker": "CLF",
+    "trade_date": "2024-05-13",
+    "type": "Sale"
+   },
+   {
+    "amount": "$100,001 - $250,000",
+    "asset": "Cleveland-Cliffs Inc",
+    "owner": "Joint",
+    "ticker": "CLF",
+    "trade_date": "2024-05-13",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$100,001 - $250,000",
+    "asset": "Paramount Global Cl B",
+    "owner": "Joint",
+    "ticker": "PARA",
+    "trade_date": "2024-05-10",
+    "type": "Sale"
+   },
+   {
+    "amount": "$100,001 - $250,000",
+    "asset": "Intel Corporation - Common Stock",
+    "owner": "Joint",
+    "ticker": "INTC",
+    "trade_date": "2024-05-10",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Cleveland-Cliffs Inc",
+    "owner": "Joint",
+    "ticker": "CLF",
+    "trade_date": "2024-05-10",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Cleveland-Cliffs Inc",
+    "owner": "Joint",
+    "ticker": "CLF",
+    "trade_date": "2024-05-10",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$50,001 - $100,000",
+    "asset": "Cleveland-Cliffs Inc",
+    "owner": "Joint",
+    "ticker": "CLF",
+    "trade_date": "2024-05-10",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$50,001 - $100,000",
+    "asset": "Cleveland-Cliffs Inc",
+    "owner": "Joint",
+    "ticker": "CLF",
+    "trade_date": "2024-05-10",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$100,001 - $250,000",
+    "asset": "Cleveland-Cliffs Inc",
+    "owner": "Joint",
+    "ticker": "CLF",
+    "trade_date": "2024-05-10",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$50,001 - $100,000",
+    "asset": "Intel Corporation - Common Stock",
+    "owner": "Joint",
+    "ticker": "INTC",
+    "trade_date": "2024-05-09",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Skyworks Solutions, Inc. - Common Stock",
+    "owner": "Joint",
+    "ticker": "SWKS",
+    "trade_date": "2024-05-08",
+    "type": "Sale"
+   },
+   {
+    "amount": "$100,001 - $250,000",
+    "asset": "Intel Corporation - Common Stock",
+    "owner": "Joint",
+    "ticker": "INTC",
+    "trade_date": "2024-05-08",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Gilead Sciences, Inc. - Common Stock",
+    "owner": "Joint",
+    "ticker": "GILD",
+    "trade_date": "2024-05-08",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Lattice Semiconductor Corporation - Common Stock",
+    "owner": "Joint",
+    "ticker": "LSCC",
+    "trade_date": "2024-05-07",
+    "type": "Sale"
+   },
+   {
+    "amount": "$100,001 - $250,000",
+    "asset": "Intel Corporation - Common Stock",
+    "owner": "Joint",
+    "ticker": "INTC",
+    "trade_date": "2024-05-07",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Fifth Third Bancorp - Common Stock",
+    "owner": "Joint",
+    "ticker": "FITB",
+    "trade_date": "2024-05-07",
+    "type": "Sale"
+   },
+   {
+    "amount": "$100,001 - $250,000",
+    "asset": "Barrick Gold Corp",
+    "owner": "Joint",
+    "ticker": "GOLD",
+    "trade_date": "2024-05-07",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Advanced Drainage Systems, Inc. Common Stock",
+    "owner": "Joint",
+    "ticker": "WMS",
+    "trade_date": "2024-05-07",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Waters Corporation Common Stock",
+    "owner": "Joint",
+    "ticker": "WAT",
+    "trade_date": "2024-05-03",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Visa Inc.",
+    "owner": "Joint",
+    "ticker": "V",
+    "trade_date": "2024-05-03",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Vertex Pharmaceuticals Incorporated - Common Stock",
+    "owner": "Joint",
+    "ticker": "VRTX",
+    "trade_date": "2024-05-03",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Verisk Analytics, Inc. - Common Stock",
+    "owner": "Joint",
+    "ticker": "VRSK",
+    "trade_date": "2024-05-03",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Ubiquiti Inc. Common Stock",
+    "owner": "Joint",
+    "ticker": "UI",
+    "trade_date": "2024-05-03",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Teradyne, Inc. - Common Stock",
+    "owner": "Joint",
+    "ticker": "TER",
+    "trade_date": "2024-05-03",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Te Connectivity Ltd",
+    "owner": "Joint",
+    "ticker": "TEL",
+    "trade_date": "2024-05-03",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Synopsys, Inc. - Common Stock",
+    "owner": "Joint",
+    "ticker": "SNPS",
+    "trade_date": "2024-05-03",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Solventum Corporation Common Stock",
+    "owner": "Joint",
+    "ticker": "SOLV",
+    "trade_date": "2024-05-03",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "ResMed Inc. Common Stock",
+    "owner": "Joint",
+    "ticker": "RMD",
+    "trade_date": "2024-05-03",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Relx Plc ADR",
+    "owner": "Joint",
+    "ticker": "RELX",
+    "trade_date": "2024-05-03",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Qualys, Inc. - Common Stock",
+    "owner": "Joint",
+    "ticker": "QLYS",
+    "trade_date": "2024-05-03",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Procter & Gamble Company (The) Common Stock",
+    "owner": "Joint",
+    "ticker": "PG",
+    "trade_date": "2024-05-03",
+    "type": "Sale"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Pfizer, Inc. Common Stock",
+    "owner": "Joint",
+    "ticker": "PFE",
+    "trade_date": "2024-05-03",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "PepsiCo, Inc. - Common Stock",
+    "owner": "Joint",
+    "ticker": "PEP",
+    "trade_date": "2024-05-03",
+    "type": "Sale"
+   },
+   {
+    "amount": "$100,001 - $250,000",
+    "asset": "PayPal Holdings, Inc. - Common Stock",
+    "owner": "Joint",
+    "ticker": "PYPL",
+    "trade_date": "2024-05-03",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Paychex, Inc. - Common Stock",
+    "owner": "Joint",
+    "ticker": "PAYX",
+    "trade_date": "2024-05-03",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Old Dominion Freight Line, Inc. - Common Stock",
+    "owner": "Joint",
+    "ticker": "ODFL",
+    "trade_date": "2024-05-03",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Nordson Corporation - Common Stock",
+    "owner": "Joint",
+    "ticker": "NDSN",
+    "trade_date": "2024-05-03",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "NXP Semiconductors N.V. - Common Stock",
+    "owner": "Joint",
+    "ticker": "NXPI",
+    "trade_date": "2024-05-03",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Netflix, Inc. - Common Stock",
+    "owner": "Joint",
+    "ticker": "NFLX",
+    "trade_date": "2024-05-03",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Motorola Solutions, Inc. Common Stock",
+    "owner": "Joint",
+    "ticker": "MSI",
+    "trade_date": "2024-05-03",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Moody's Corporation Common Stock",
+    "owner": "Joint",
+    "ticker": "MCO",
+    "trade_date": "2024-05-03",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Monolithic Power Systems, Inc. - Common Stock",
+    "owner": "Joint",
+    "ticker": "MPWR",
+    "trade_date": "2024-05-03",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Mastercard Incorporated Common Stock",
+    "owner": "Joint",
+    "ticker": "MA",
+    "trade_date": "2024-05-03",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "lululemon athletica inc. - Common Stock",
+    "owner": "Joint",
+    "ticker": "LULU",
+    "trade_date": "2024-05-03",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "KLA Corporation - Common Stock",
+    "owner": "Joint",
+    "ticker": "KLAC",
+    "trade_date": "2024-05-03",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Infosys Limited American Depositary Shares",
+    "owner": "Joint",
+    "ticker": "INFY",
+    "trade_date": "2024-05-03",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Illinois Tool Works Inc. Common Stock",
+    "owner": "Joint",
+    "ticker": "ITW",
+    "trade_date": "2024-05-03",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Humacyte, Inc. - Common Stock",
+    "owner": "Joint",
+    "ticker": "HUMA",
+    "trade_date": "2024-05-03",
+    "type": "Sale"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Humacyte, Inc. - Common Stock",
+    "owner": "Joint",
+    "ticker": "HUMA",
+    "trade_date": "2024-05-03",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "The Hershey Company Common Stock",
+    "owner": "Joint",
+    "ticker": "HSY",
+    "trade_date": "2024-05-03",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Jack Henry & Associates, Inc. - Common Stock",
+    "owner": "Joint",
+    "ticker": "JKHY",
+    "trade_date": "2024-05-03",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Graco Inc. Common Stock",
+    "owner": "Joint",
+    "ticker": "GGG",
+    "trade_date": "2024-05-03",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Garmin Ltd. - Common Stock",
+    "owner": "Joint",
+    "ticker": "GRMN",
+    "trade_date": "2024-05-03",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Gaming and Leisure Properties, Inc. - Common Stock",
+    "owner": "Joint",
+    "ticker": "GLPI",
+    "trade_date": "2024-05-03",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "FactSet Research Systems Inc. Common Stock",
+    "owner": "Joint",
+    "ticker": "FDS",
+    "trade_date": "2024-05-03",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Equity Lifestyle Properties, Inc. Common Stock",
+    "owner": "Joint",
+    "ticker": "ELS",
+    "trade_date": "2024-05-03",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Deckers Outdoor Corporation Common Stock",
+    "owner": "Joint",
+    "ticker": "DECK",
+    "trade_date": "2024-05-03",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Copart, Inc. - Common Stock",
+    "owner": "Joint",
+    "ticker": "CPRT",
+    "trade_date": "2024-05-03",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Commerce Bancshares, Inc. - Common Stock",
+    "owner": "Joint",
+    "ticker": "CBSH",
+    "trade_date": "2024-05-03",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Cintas Corporation - Common Stock",
+    "owner": "Joint",
+    "ticker": "CTAS",
+    "trade_date": "2024-05-03",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Cadence Design Systems, Inc. - Common Stock",
+    "owner": "Joint",
+    "ticker": "CDNS",
+    "trade_date": "2024-05-03",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Dow Inc. Common Stock",
+    "owner": "Joint",
+    "ticker": "DOW",
+    "trade_date": "2024-05-03",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Brown & Brown, Inc. Common Stock",
+    "owner": "Joint",
+    "ticker": "BRO",
+    "trade_date": "2024-05-03",
+    "type": "Sale"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "ASML Holding N.V. - New York Registry Shares",
+    "owner": "Joint",
+    "ticker": "ASML",
+    "trade_date": "2024-05-03",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Agilent Technologies, Inc. Common Stock",
+    "owner": "Joint",
+    "ticker": "A",
+    "trade_date": "2024-05-03",
+    "type": "Sale"
+   }
+  ],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+  "v": 2
+ },
+ "0a93a20c-2a0f-4979-80ca-cc2f61297527": {
+  "amendment": false,
+  "doc": "0a93a20c-2a0f-4979-80ca-cc2f61297527",
+  "filed": "2026-09-28",
+  "first": "James Conley",
+  "last": "Justice, II",
+  "office": "Justice II, James Conley (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/0a93a20c-2a0f-4979-80ca-cc2f61297527/",
+  "v": 2
+ },
+ "19fb5a84-b9f8-4847-841e-84c67a0edfe0": {
+  "amendment": false,
+  "doc": "19fb5a84-b9f8-4847-841e-84c67a0edfe0",
+  "filed": "2026-07-29",
+  "first": "David H",
+  "last": "McCormick",
+  "office": "McCormick, David H. (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/19fb5a84-b9f8-4847-841e-84c67a0edfe0/",
+  "v": 2
+ },
+ "1a5e6752-653a-4b11-82b6-efd51d466bb6": {
+  "amendment": true,
+  "doc": "1a5e6752-653a-4b11-82b6-efd51d466bb6",
+  "filed": "2026-08-05",
+  "first": "Thomas H",
+  "last": "Tuberville",
+  "office": "Tuberville, Tommy (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Pepsico Inc",
+    "owner": "Joint",
+    "ticker": "PEP",
+    "trade_date": "2025-10-07",
+    "type": "Sale"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Owens Corning Inc",
+    "owner": "Joint",
+    "ticker": "OC",
+    "trade_date": "2025-10-07",
+    "type": "Sale"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Microsoft Corp",
+    "owner": "Joint",
+    "ticker": "MSFT",
+    "trade_date": "2025-10-07",
+    "type": "Sale"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Apple Inc",
+    "owner": "Joint",
+    "ticker": "AAPL",
+    "trade_date": "2025-10-07",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Alphabet Inc. - Class A Common Stock",
+    "owner": "Joint",
+    "ticker": "GOOGL",
+    "trade_date": "2025-10-07",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Oracle Corporation Common Stock",
+    "owner": "Joint",
+    "ticker": "ORCL",
+    "trade_date": "2025-10-07",
+    "type": "Sale"
+   }
+  ],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/1a5e6752-653a-4b11-82b6-efd51d466bb6/",
+  "v": 2
+ },
+ "1d75cb4e-2c07-44bc-b985-ef13e1142388": {
+  "amendment": false,
+  "doc": "1d75cb4e-2c07-44bc-b985-ef13e1142388",
+  "filed": "2026-11-29",
+  "first": "John W",
+  "last": "Hickenlooper",
+  "office": "Hickenlooper, John (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [
+   {
+    "amount": "$100,001 - $250,000",
+    "asset": "Liberty Media Corporation - Series C Common Stock",
+    "owner": "Spouse",
+    "ticker": "FWONK",
+    "trade_date": "2026-11-09",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$50,001 - $100,000",
+    "asset": "SiriusXM Holdings Inc. - Common Stock",
+    "owner": "Spouse",
+    "ticker": "SIRI",
+    "trade_date": "2026-11-04",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$100,001 - $250,000",
+    "asset": "SiriusXM Holdings Inc. - Common Stock",
+    "owner": "Spouse",
+    "ticker": "SIRI",
+    "trade_date": "2026-10-29",
+    "type": "Sale"
+   }
+  ],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/1d75cb4e-2c07-44bc-b985-ef13e1142388/",
+  "v": 2
+ },
+ "21941188-c04d-4713-8e6f-d954918e93fd": {
+  "amendment": false,
+  "doc": "21941188-c04d-4713-8e6f-d954918e93fd",
+  "filed": "2026-11-17",
+  "first": "John",
+  "last": "Boozman",
+  "office": "Boozman, John (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "iShares CMBS ETF",
+    "owner": "Joint",
+    "ticker": "CMBS",
+    "trade_date": "2026-10-21",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "iShares 10-20 Year Treasury Bond ETF",
+    "owner": "Joint",
+    "ticker": "TLH",
+    "trade_date": "2026-10-21",
+    "type": "Sale (partial)"
+   }
+  ],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/21941188-c04d-4713-8e6f-d954918e93fd/",
+  "v": 2
+ },
+ "257795ae-e1b2-411d-b562-8fe4c2a4f2a1": {
+  "amendment": false,
+  "doc": "257795ae-e1b2-411d-b562-8fe4c2a4f2a1",
+  "filed": "2026-08-27",
+  "first": "David H",
+  "last": "McCormick",
+  "office": "McCormick, David H. (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/257795ae-e1b2-411d-b562-8fe4c2a4f2a1/",
+  "v": 2
+ },
+ "2758f09a-fda9-4fb4-a465-270173a8125d": {
+  "amendment": true,
+  "doc": "2758f09a-fda9-4fb4-a465-270173a8125d",
+  "filed": "2026-08-05",
+  "first": "Thomas H",
+  "last": "Tuberville",
+  "office": "Tuberville, Tommy (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Apple Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "AAPL",
+    "trade_date": "2024-08-26",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Medtronic plc. Ordinary Shares",
+    "owner": "Joint",
+    "ticker": "MDT",
+    "trade_date": "2024-08-26",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "CVS Health Corporation Common Stock",
+    "owner": "Joint",
+    "ticker": "CVS",
+    "trade_date": "2024-08-26",
+    "type": "Sale"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "United Parcel Service, Inc. Common Stock",
+    "owner": "Joint",
+    "ticker": "UPS",
+    "trade_date": "2024-08-26",
+    "type": "Sale"
+   }
+  ],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/2758f09a-fda9-4fb4-a465-270173a8125d/",
+  "v": 2
+ },
+ "28e465df-caf1-4a98-8ebc-605e1e1ba99b": {
+  "amendment": false,
+  "doc": "28e465df-caf1-4a98-8ebc-605e1e1ba99b",
+  "filed": "2026-08-17",
+  "first": "John",
+  "last": "Boozman",
+  "office": "Boozman, John (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Cboe Global Markets, Inc. Common Stock",
+    "owner": "Joint",
+    "ticker": "CBOE",
+    "trade_date": "2026-07-31",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "JP Morgan Chase & Co. Common Stock",
+    "owner": "Joint",
+    "ticker": "JPM",
+    "trade_date": "2026-07-23",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Home Depot, Inc. (The) Common Stock",
+    "owner": "Joint",
+    "ticker": "HD",
+    "trade_date": "2026-07-09",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "The Travelers Companies, Inc. Common Stock",
+    "owner": "Joint",
+    "ticker": "TRV",
+    "trade_date": "2026-07-02",
+    "type": "Sale"
+   }
+  ],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/28e465df-caf1-4a98-8ebc-605e1e1ba99b/",
+  "v": 2
+ },
+ "2b076d77-6bc1-4b67-8be9-8f45a787479f": {
+  "amendment": true,
+  "doc": "2b076d77-6bc1-4b67-8be9-8f45a787479f",
+  "filed": "2026-08-05",
+  "first": "Thomas H",
+  "last": "Tuberville",
+  "office": "Tuberville, Tommy (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Adobe Inc. - Common Stock",
+    "owner": "Joint",
+    "ticker": "ADBE",
+    "trade_date": "2024-10-29",
+    "type": "Sale"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Apple Inc. - Common Stock",
+    "owner": "Joint",
+    "ticker": "AAPL",
+    "trade_date": "2024-10-29",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Corteva, Inc. Common Stock",
+    "owner": "Joint",
+    "ticker": "CTVA",
+    "trade_date": "2024-10-29",
+    "type": "Sale"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Honeywell International Inc. - Common Stock",
+    "owner": "Joint",
+    "ticker": "HON",
+    "trade_date": "2024-10-29",
+    "type": "Sale"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Johnson & Johnson Common Stock",
+    "owner": "Joint",
+    "ticker": "JNJ",
+    "trade_date": "2024-10-29",
+    "type": "Sale"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Kimberly-Clark Corporation Common Stock",
+    "owner": "Joint",
+    "ticker": "KMB",
+    "trade_date": "2024-10-29",
+    "type": "Sale"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "McDonald's Corporation Common Stock",
+    "owner": "Joint",
+    "ticker": "MCD",
+    "trade_date": "2024-10-29",
+    "type": "Sale"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Microsoft Corporation - Common Stock",
+    "owner": "Joint",
+    "ticker": "MSFT",
+    "trade_date": "2024-10-29",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Owens Corning Inc Common Stock New",
+    "owner": "Joint",
+    "ticker": "OC",
+    "trade_date": "2024-10-29",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "The Travelers Companies, Inc. Common Stock",
+    "owner": "Joint",
+    "ticker": "TRV",
+    "trade_date": "2024-10-29",
+    "type": "Sale"
+   }
+  ],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/2b076d77-6bc1-4b67-8be9-8f45a787479f/",
+  "v": 2
+ },
+ "2c6aa6e3-1d8d-4ac5-a68a-f9b181eec9f1": {
+  "amendment": false,
+  "doc": "2c6aa6e3-1d8d-4ac5-a68a-f9b181eec9f1",
+  "filed": "2026-12-02",
+  "first": "David H",
+  "last": "McCormick",
+  "office": "McCormick, David H. (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/2c6aa6e3-1d8d-4ac5-a68a-f9b181eec9f1/",
+  "v": 2
+ },
+ "2dd4668b-3e6c-4dd1-b6bf-0e75e89cfe4b": {
+  "amendment": false,
+  "doc": "2dd4668b-3e6c-4dd1-b6bf-0e75e89cfe4b",
+  "filed": "2026-12-15",
+  "first": "Alan",
+  "last": "Armstrong",
+  "office": "Armstrong, Alan (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/2dd4668b-3e6c-4dd1-b6bf-0e75e89cfe4b/",
+  "v": 2
+ },
+ "2e076759-19df-458d-a3be-53610b8be5d0": {
+  "amendment": false,
+  "doc": "2e076759-19df-458d-a3be-53610b8be5d0",
+  "filed": "2026-06-16",
+  "first": "John",
+  "last": "Boozman",
+  "office": "Boozman, John (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Schwab U.S. TIPS ETF",
+    "owner": "Joint",
+    "ticker": "SCHP",
+    "trade_date": "2026-05-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Palantir Technologies Inc. - Class A Common Stock",
+    "owner": "Joint",
+    "ticker": "PLTR",
+    "trade_date": "2026-05-15",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Janus Henderson Mortgage-Backed Securities ETF",
+    "owner": "Joint",
+    "ticker": "JMBS",
+    "trade_date": "2026-05-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "iShares 7-10 Year Treasury Bond ETF",
+    "owner": "Joint",
+    "ticker": "IEF",
+    "trade_date": "2026-05-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "iShares 10-20 Year Treasury Bond ETF",
+    "owner": "Joint",
+    "ticker": "TLH",
+    "trade_date": "2026-05-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "iShares CMBS ETF",
+    "owner": "Joint",
+    "ticker": "CMBS",
+    "trade_date": "2026-05-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "iShares MBS ETF",
+    "owner": "Joint",
+    "ticker": "MBB",
+    "trade_date": "2026-05-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "iShares Agency Bond ETF",
+    "owner": "Joint",
+    "ticker": "AGZ",
+    "trade_date": "2026-05-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Goldman Sachs Access Treasury 0-1 Year ETF",
+    "owner": "Joint",
+    "ticker": "GBIL",
+    "trade_date": "2026-05-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Goldman Sachs Access Investment Grade Corporate Bond ETF",
+    "owner": "Joint",
+    "ticker": "GIGB",
+    "trade_date": "2026-05-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Goldman Sachs Access Investment Grade Corporate Bond ETF",
+    "owner": "Joint",
+    "ticker": "GIGB",
+    "trade_date": "2026-05-13",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "BondBloxx Bloomberg Five Year Target Duration US Treasury ETF",
+    "owner": "Joint",
+    "ticker": "XFIV",
+    "trade_date": "2026-05-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$50,001 - $100,000",
+    "asset": "BondBloxx Bloomberg Five Year Target Duration US Treasury ETF",
+    "owner": "Joint",
+    "ticker": "XFIV",
+    "trade_date": "2026-05-13",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "BondBloxx Bloomberg Two Year Target Duration US Treasury ETF",
+    "owner": "Joint",
+    "ticker": "XTWO",
+    "trade_date": "2026-05-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Albemarle Corporation Common Stock",
+    "owner": "Joint",
+    "ticker": "ALB",
+    "trade_date": "2026-05-15",
+    "type": "Purchase"
+   }
+  ],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/2e076759-19df-458d-a3be-53610b8be5d0/",
+  "v": 2
+ },
+ "328a9b36-1205-4117-bdc4-cd7c3ccbcbbc": {
+  "amendment": false,
+  "doc": "328a9b36-1205-4117-bdc4-cd7c3ccbcbbc",
+  "filed": "2026-08-07",
+  "first": "Gary C",
+  "last": "Peters",
+  "office": "Peters, Gary (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Realty Income Corporation Common Stock",
+    "owner": "Self",
+    "ticker": "O",
+    "trade_date": "2026-07-23",
+    "type": "Purchase"
+   }
+  ],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/328a9b36-1205-4117-bdc4-cd7c3ccbcbbc/",
+  "v": 2
+ },
+ "36b2e868-6789-43e3-91eb-ebe85aad5699": {
+  "amendment": false,
+  "doc": "36b2e868-6789-43e3-91eb-ebe85aad5699",
+  "filed": "2026-06-30",
+  "first": "A. Mitchell",
+  "last": "McConnell, Jr.",
+  "office": "McConnell, A. Mitchell Jr. (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Wells Fargo & Company Common Stock",
+    "owner": "Spouse",
+    "ticker": "WFC",
+    "trade_date": "2026-06-01",
+    "type": "Purchase"
+   }
+  ],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/36b2e868-6789-43e3-91eb-ebe85aad5699/",
+  "v": 2
+ },
+ "392ac3e5-07f6-4f8c-840f-84e9066ffb29": {
+  "amendment": false,
+  "doc": "392ac3e5-07f6-4f8c-840f-84e9066ffb29",
+  "filed": "2026-07-16",
+  "first": "Thomas H",
+  "last": "Tuberville",
+  "office": "Tuberville, Tommy (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Westinghouse Air Brake Technologies Corporation Common Stock",
+    "owner": "Self",
+    "ticker": "WAB",
+    "trade_date": "2026-06-09",
+    "type": "Sale"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "American Water Works Company, Inc. Common Stock",
+    "owner": "Joint",
+    "ticker": "AWK",
+    "trade_date": "2026-06-08",
+    "type": "Sale"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "CSX Corporation - Common Stock",
+    "owner": "Joint",
+    "ticker": "CSX",
+    "trade_date": "2026-06-08",
+    "type": "Sale"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Duke Energy Corporation (Holding Company) Common Stock",
+    "owner": "Joint",
+    "ticker": "DUK",
+    "trade_date": "2026-06-08",
+    "type": "Sale"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Lockheed Martin Corporation Common Stock",
+    "owner": "Joint",
+    "ticker": "LMT",
+    "trade_date": "2026-06-08",
+    "type": "Sale"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Mastercard Incorporated Common Stock",
+    "owner": "Joint",
+    "ticker": "MA",
+    "trade_date": "2026-06-08",
+    "type": "Sale"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "NextEra Energy, Inc. Common Stock",
+    "owner": "Joint",
+    "ticker": "NEE",
+    "trade_date": "2026-06-08",
+    "type": "Sale"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Pfizer, Inc. Common Stock",
+    "owner": "Joint",
+    "ticker": "PFE",
+    "trade_date": "2026-06-08",
+    "type": "Sale"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Procter & Gamble Company (The) Common Stock",
+    "owner": "Joint",
+    "ticker": "PG",
+    "trade_date": "2026-06-08",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Tractor Supply Company - Common Stock",
+    "owner": "Joint",
+    "ticker": "TSCO",
+    "trade_date": "2026-06-08",
+    "type": "Sale"
+   }
+  ],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/392ac3e5-07f6-4f8c-840f-84e9066ffb29/",
+  "v": 2
+ },
+ "3a4c5095-028a-4614-a692-836719da4e63": {
+  "amendment": false,
+  "doc": "3a4c5095-028a-4614-a692-836719da4e63",
+  "filed": "2026-07-17",
+  "first": "RICHARD",
+  "last": "BLUMENTHAL",
+  "office": "Senator",
+  "paper": true,
+  "readable": false,
+  "trades": [],
+  "url": "https://efdsearch.senate.gov/search/view/paper/3a4c5095-028a-4614-a692-836719da4e63/",
+  "v": 2
+ },
+ "3ab689df-21ae-44c5-85ac-1f5e4bc8464d": {
+  "amendment": false,
+  "doc": "3ab689df-21ae-44c5-85ac-1f5e4bc8464d",
+  "filed": "2026-10-29",
+  "first": "David H",
+  "last": "McCormick",
+  "office": "McCormick, David H. (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/3ab689df-21ae-44c5-85ac-1f5e4bc8464d/",
+  "v": 2
+ },
+ "40fbe259-f282-4982-a53f-1c7278d041cd": {
+  "amendment": false,
+  "doc": "40fbe259-f282-4982-a53f-1c7278d041cd",
+  "filed": "2026-07-02",
+  "first": "Gary C",
+  "last": "Peters",
+  "office": "Peters, Gary (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "AT&T Inc.",
+    "owner": "Self",
+    "ticker": "T",
+    "trade_date": "2026-06-29",
+    "type": "Purchase"
+   }
+  ],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/40fbe259-f282-4982-a53f-1c7278d041cd/",
+  "v": 2
+ },
+ "4184cc9a-78e0-45f3-84f7-642011e6ff98": {
+  "amendment": true,
+  "doc": "4184cc9a-78e0-45f3-84f7-642011e6ff98",
+  "filed": "2026-08-17",
+  "first": "John",
+  "last": "Boozman",
+  "office": "Boozman, John (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Aptiv PLC Ordinary Shares",
+    "owner": "Joint",
+    "ticker": "APTV",
+    "trade_date": "2026-07-09",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "PayPal Holdings, Inc. - Common Stock",
+    "owner": "Joint",
+    "ticker": "PYPL",
+    "trade_date": "2026-07-30",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Tradr 2X Long SPY Monthly ETF",
+    "owner": "Joint",
+    "ticker": "SPYM",
+    "trade_date": "2026-07-23",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Estee Lauder Companies, Inc. (The) Common Stock",
+    "owner": "Joint",
+    "ticker": "EL",
+    "trade_date": "2026-07-02",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Chevron Corporation Common Stock",
+    "owner": "Joint",
+    "ticker": "CVX",
+    "trade_date": "2026-07-02",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Tradr 2X Long SPY Monthly ETF",
+    "owner": "Joint",
+    "ticker": "SPYM",
+    "trade_date": "2026-07-02",
+    "type": "Purchase"
+   }
+  ],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/4184cc9a-78e0-45f3-84f7-642011e6ff98/",
+  "v": 2
+ },
+ "4a558db2-e492-4e8f-8a28-7b703a5c8e08": {
+  "amendment": false,
+  "doc": "4a558db2-e492-4e8f-8a28-7b703a5c8e08",
+  "filed": "2026-08-17",
+  "first": "John",
+  "last": "Boozman",
+  "office": "Boozman, John (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Aptiv PLC Ordinary Shares",
+    "owner": "Joint",
+    "ticker": "APTV",
+    "trade_date": "2026-07-09",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "PayPal Holdings, Inc. - Common Stock",
+    "owner": "Joint",
+    "ticker": "PYPL",
+    "trade_date": "2026-07-30",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Tradr 2X Long SPY Monthly ETF",
+    "owner": "Joint",
+    "ticker": "SPYM",
+    "trade_date": "2026-07-23",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Estee Lauder Companies, Inc. (The) Common Stock",
+    "owner": "Joint",
+    "ticker": "EL",
+    "trade_date": "2026-07-02",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Chevron Corporation Common Stock",
+    "owner": "Joint",
+    "ticker": "CVX",
+    "trade_date": "2026-07-02",
+    "type": "Purchase"
+   }
+  ],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/4a558db2-e492-4e8f-8a28-7b703a5c8e08/",
+  "v": 2
+ },
+ "4aa0094d-d9da-4a05-aa13-6d9f5d376105": {
+  "amendment": false,
+  "doc": "4aa0094d-d9da-4a05-aa13-6d9f5d376105",
+  "filed": "2026-06-02",
+  "first": "Sheldon",
+  "last": "Whitehouse",
+  "office": "Whitehouse, Sheldon (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Oracle Corporation Common Stock",
+    "owner": "Self",
+    "ticker": "ORCL",
+    "trade_date": "2026-05-07",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$100,001 - $250,000",
+    "asset": "NVIDIA Corporation - Common Stock",
+    "owner": "Self",
+    "ticker": "NVDA",
+    "trade_date": "2026-05-08",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$100,001 - $250,000",
+    "asset": "NVIDIA Corporation - Common Stock",
+    "owner": "Spouse",
+    "ticker": "NVDA",
+    "trade_date": "2026-05-08",
+    "type": "Sale (partial)"
+   }
+  ],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/4aa0094d-d9da-4a05-aa13-6d9f5d376105/",
+  "v": 2
+ },
+ "4b69867f-0376-4526-93f2-cd556b1155c9": {
+  "amendment": false,
+  "doc": "4b69867f-0376-4526-93f2-cd556b1155c9",
+  "filed": "2026-06-12",
+  "first": "John",
+  "last": "Fetterman",
+  "office": "Fetterman, John (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/4b69867f-0376-4526-93f2-cd556b1155c9/",
+  "v": 2
+ },
+ "4f4d76c6-52ab-4edb-884d-b6c43e7b1bbe": {
+  "amendment": false,
+  "doc": "4f4d76c6-52ab-4edb-884d-b6c43e7b1bbe",
+  "filed": "2026-07-06",
+  "first": "Shelley M",
+  "last": "Capito",
+  "office": "Capito, Shelley Moore (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/4f4d76c6-52ab-4edb-884d-b6c43e7b1bbe/",
+  "v": 2
+ },
+ "50c9381a-112f-41da-85d0-3ec7d3e1ef80": {
+  "amendment": false,
+  "doc": "50c9381a-112f-41da-85d0-3ec7d3e1ef80",
+  "filed": "2026-12-22",
+  "first": "John",
+  "last": "Boozman",
+  "office": "Boozman, John (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Tradr 2X Long SPY Monthly ETF",
+    "owner": "Joint",
+    "ticker": "SPYM",
+    "trade_date": "2026-11-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "NVIDIA Corporation - Common Stock",
+    "owner": "Joint",
+    "ticker": "NVDA",
+    "trade_date": "2026-11-19",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "iShares CMBS ETF",
+    "owner": "Joint",
+    "ticker": "CMBS",
+    "trade_date": "2026-11-10",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "NEW WORLD FUND INC - Class R-6",
+    "owner": "Joint",
+    "ticker": "RNWGX",
+    "trade_date": "2026-11-10",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Goldman Sachs Access Investment Grade Corporate Bond ETF",
+    "owner": "Joint",
+    "ticker": "GIGB",
+    "trade_date": "2026-11-10",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Janus Henderson Mortgage-Backed Securities ETF",
+    "owner": "Joint",
+    "ticker": "JMBS",
+    "trade_date": "2026-11-10",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Goldman Sachs ActiveBeta(R) Emerging Markets Equity ETF",
+    "owner": "Joint",
+    "ticker": "GEM",
+    "trade_date": "2026-11-10",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "iShares BB Rated Corporate Bond ETF",
+    "owner": "Joint",
+    "ticker": "HYBB",
+    "trade_date": "2026-11-10",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "CVS Health Corporation Common Stock",
+    "owner": "Joint",
+    "ticker": "CVS",
+    "trade_date": "2026-11-06",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Sysco Holdings Corporation Common Stock",
+    "owner": "Joint",
+    "ticker": "SYY",
+    "trade_date": "2026-11-06",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Capital One Financial Corporation Common Stock",
+    "owner": "Joint",
+    "ticker": "COF",
+    "trade_date": "2026-11-05",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Generac Holdlings Inc. Common Stock",
+    "owner": "Joint",
+    "ticker": "GNRC",
+    "trade_date": "2026-11-05",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Alibaba Group Holding Limited American Depositary Shares each representing eight Ordinary share",
+    "owner": "Joint",
+    "ticker": "BABA",
+    "trade_date": "2026-11-05",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Alphabet Inc. - Class A Common Stock",
+    "owner": "Joint",
+    "ticker": "GOOGL",
+    "trade_date": "2026-11-05",
+    "type": "Purchase"
+   }
+  ],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/50c9381a-112f-41da-85d0-3ec7d3e1ef80/",
+  "v": 2
+ },
+ "51455bcd-4966-4e77-b481-09897ada81ae": {
+  "amendment": true,
+  "doc": "51455bcd-4966-4e77-b481-09897ada81ae",
+  "filed": "2026-08-24",
+  "first": "John",
+  "last": "Boozman",
+  "office": "Boozman, John (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Vanguard FTSE Developed Markets ETF",
+    "owner": "Joint",
+    "ticker": "VEA",
+    "trade_date": "2025-11-21",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Vanguard Global ex-U.S. Real Estate ETF",
+    "owner": "Joint",
+    "ticker": "VNQI",
+    "trade_date": "2025-11-21",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Tortoise North Amer Pipeline Fund",
+    "owner": "Joint",
+    "ticker": "TPYP",
+    "trade_date": "2025-11-21",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Salesforce Inc",
+    "owner": "Joint",
+    "ticker": "CRM",
+    "trade_date": "2025-11-13",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "NEW WORLD FUND INC - Class R-6",
+    "owner": "Joint",
+    "ticker": "RNWGX",
+    "trade_date": "2025-11-20",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Eli Lilly and Company",
+    "owner": "Joint",
+    "ticker": "LLY",
+    "trade_date": "2025-11-21",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "iShares Core S&P 500 ETF",
+    "owner": "Joint",
+    "ticker": "IVV",
+    "trade_date": "2025-11-21",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "iShares Russell 2000 ETF",
+    "owner": "Joint",
+    "ticker": "IWM",
+    "trade_date": "2025-11-21",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "iShares MSCI EAFE ETF",
+    "owner": "Joint",
+    "ticker": "EFA",
+    "trade_date": "2025-11-20",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "iShares MSCI All Country Asia ex Japan ETF",
+    "owner": "Joint",
+    "ticker": "AAXJ",
+    "trade_date": "2025-11-06",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Goldman Sachs ActiveBeta Emerging Markets Equity E",
+    "owner": "Joint",
+    "ticker": "GEM",
+    "trade_date": "2025-11-20",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Fiserv Inc",
+    "owner": "Joint",
+    "ticker": "FISV",
+    "trade_date": "2025-11-21",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "First Trust Global Tactical Commodity Strategy Fun",
+    "owner": "Joint",
+    "ticker": "FTGC",
+    "trade_date": "2025-11-21",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "First Trust Exchange-Traded Fund VIII FT Energy In",
+    "owner": "Joint",
+    "ticker": "EIPI",
+    "trade_date": "2025-11-21",
+    "type": "Sale (partial)"
+   }
+  ],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/51455bcd-4966-4e77-b481-09897ada81ae/",
+  "v": 2
+ },
+ "5245bd7a-a8b7-4d3e-8fb1-f563322da8f8": {
+  "amendment": false,
+  "doc": "5245bd7a-a8b7-4d3e-8fb1-f563322da8f8",
+  "filed": "2026-05-28",
+  "first": "David H",
+  "last": "McCormick",
+  "office": "McCormick, David H. (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/5245bd7a-a8b7-4d3e-8fb1-f563322da8f8/",
+  "v": 2
+ },
+ "548cacbf-7cf2-42cb-9f23-71250938caae": {
+  "amendment": true,
+  "doc": "548cacbf-7cf2-42cb-9f23-71250938caae",
+  "filed": "2026-08-05",
+  "first": "Thomas H",
+  "last": "Tuberville",
+  "office": "Tuberville, Tommy (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Walgreens Boots Alliance, Inc. - Common Stock",
+    "owner": "Joint",
+    "ticker": "WBA",
+    "trade_date": "2024-03-21",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Paramount Global - Class B Common Stock",
+    "owner": "Joint",
+    "ticker": "PARA",
+    "trade_date": "2024-03-21",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Humacyte Inc",
+    "owner": "Joint",
+    "ticker": "HUMA",
+    "trade_date": "2024-03-21",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Humacyte, Inc. - Common Stock",
+    "owner": "Joint",
+    "ticker": "HUMA",
+    "trade_date": "2024-03-21",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Humacyte, Inc. - Common Stock",
+    "owner": "Joint",
+    "ticker": "HUMA",
+    "trade_date": "2024-03-21",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Apple Inc",
+    "owner": "Self",
+    "ticker": "AAPL",
+    "trade_date": "2024-03-12",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Accenture Plc",
+    "owner": "Joint",
+    "ticker": "ACN",
+    "trade_date": "2024-03-12",
+    "type": "Sale"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "CSX Corporation - Common Stock",
+    "owner": "Joint",
+    "ticker": "CSX",
+    "trade_date": "2024-03-12",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "JP Morgan Chase & Co. Common Stock",
+    "owner": "Joint",
+    "ticker": "JPM",
+    "trade_date": "2024-03-12",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Texas Instruments Incorporated - Common Stock",
+    "owner": "Joint",
+    "ticker": "TXN",
+    "trade_date": "2024-03-12",
+    "type": "Sale"
+   }
+  ],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/548cacbf-7cf2-42cb-9f23-71250938caae/",
+  "v": 2
+ },
+ "57cf1745-e3dd-4afd-8685-228153848631": {
+  "amendment": true,
+  "doc": "57cf1745-e3dd-4afd-8685-228153848631",
+  "filed": "2026-08-05",
+  "first": "Thomas H",
+  "last": "Tuberville",
+  "office": "Tuberville, Tommy (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "SPDR Select Sector Fund - Utilities",
+    "owner": "Self",
+    "ticker": "XLU",
+    "trade_date": "2025-12-17",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "SPDR Select Sector Fund - Consumer Staples",
+    "owner": "Self",
+    "ticker": "XLP",
+    "trade_date": "2025-12-17",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "SPDR Select Sector Fund - Health Care",
+    "owner": "Self",
+    "ticker": "XLV",
+    "trade_date": "2025-12-17",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$50,001 - $100,000",
+    "asset": "Apple Inc",
+    "owner": "Self",
+    "ticker": "AAPL",
+    "trade_date": "2025-12-17",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Alphabet Cl A",
+    "owner": "Self",
+    "ticker": "GOOGL",
+    "trade_date": "2025-12-17",
+    "type": "Sale (partial)"
+   }
+  ],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/57cf1745-e3dd-4afd-8685-228153848631/",
+  "v": 2
+ },
+ "59c6f909-ad10-429d-8a8c-df81b00cf5fd": {
+  "amendment": false,
+  "doc": "59c6f909-ad10-429d-8a8c-df81b00cf5fd",
+  "filed": "2026-06-07",
+  "first": "James",
+  "last": "Banks",
+  "office": "Banks, James E. (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Peloton Interactive, Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "PTON",
+    "trade_date": "2026-06-05",
+    "type": "Sale"
+   }
+  ],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/59c6f909-ad10-429d-8a8c-df81b00cf5fd/",
+  "v": 2
+ },
+ "5a76ceb6-2d1d-4430-8a17-6512bcb402be": {
+  "amendment": false,
+  "doc": "5a76ceb6-2d1d-4430-8a17-6512bcb402be",
+  "filed": "2026-08-28",
+  "first": "Christopher A",
+  "last": "Coons",
+  "office": "Coons, Chris (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/5a76ceb6-2d1d-4430-8a17-6512bcb402be/",
+  "v": 2
+ },
+ "5bd12135-e879-4644-b658-8b2732c1ea80": {
+  "amendment": false,
+  "doc": "5bd12135-e879-4644-b658-8b2732c1ea80",
+  "filed": "2026-12-09",
+  "first": "Rick",
+  "last": "Scott",
+  "office": "Scott, Rick (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/5bd12135-e879-4644-b658-8b2732c1ea80/",
+  "v": 2
+ },
+ "5d9b1b8e-2ae1-442b-860c-e79b8a701dc6": {
+  "amendment": false,
+  "doc": "5d9b1b8e-2ae1-442b-860c-e79b8a701dc6",
+  "filed": "2026-07-08",
+  "first": "Sheldon",
+  "last": "Whitehouse",
+  "office": "Whitehouse, Sheldon (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Apple Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "AAPL",
+    "trade_date": "2026-06-24",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Apple Inc. - Common Stock",
+    "owner": "Spouse",
+    "ticker": "AAPL",
+    "trade_date": "2026-06-24",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Crown Castle Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "CCI",
+    "trade_date": "2026-06-25",
+    "type": "Sale"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "NVIDIA Corporation - Common Stock",
+    "owner": "Self",
+    "ticker": "NVDA",
+    "trade_date": "2026-06-30",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Coherent Corp. Common Stock",
+    "owner": "Self",
+    "ticker": "COHR",
+    "trade_date": "2026-06-25",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Micron Technology, Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "MU",
+    "trade_date": "2026-06-25",
+    "type": "Purchase"
+   }
+  ],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/5d9b1b8e-2ae1-442b-860c-e79b8a701dc6/",
+  "v": 2
+ },
+ "5ecc9b5c-07c1-4ec1-bd4a-2db759eff299": {
+  "amendment": false,
+  "doc": "5ecc9b5c-07c1-4ec1-bd4a-2db759eff299",
+  "filed": "2026-08-08",
+  "first": "Ron L",
+  "last": "Wyden",
+  "office": "Wyden, Ron (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [
+   {
+    "amount": "$100,001 - $250,000",
+    "asset": "BERY - Berry Global Group, Inc. (Exchanged) Amcor plc Ordinary Shares (Received)",
+    "owner": "Spouse",
+    "ticker": "--",
+    "trade_date": "2025-04-30",
+    "type": "Exchange"
+   }
+  ],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/5ecc9b5c-07c1-4ec1-bd4a-2db759eff299/",
+  "v": 2
+ },
+ "60c01547-0cf9-46c6-9ce6-f0102f5941f6": {
+  "amendment": false,
+  "doc": "60c01547-0cf9-46c6-9ce6-f0102f5941f6",
+  "filed": "2026-08-04",
+  "first": "Shelley M",
+  "last": "Capito",
+  "office": "Capito, Shelley Moore (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Microsoft Corporation - Common Stock",
+    "owner": "Spouse",
+    "ticker": "MSFT",
+    "trade_date": "2026-07-21",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Apple Inc. - Common Stock",
+    "owner": "Spouse",
+    "ticker": "AAPL",
+    "trade_date": "2026-07-21",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Intel Corporation - Common Stock",
+    "owner": "Spouse",
+    "ticker": "INTC",
+    "trade_date": "2026-07-21",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Coca-Cola Company (The) Common Stock",
+    "owner": "Spouse",
+    "ticker": "KO",
+    "trade_date": "2026-07-21",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Cisco Systems, Inc. - Common Stock",
+    "owner": "Spouse",
+    "ticker": "CSCO",
+    "trade_date": "2026-07-21",
+    "type": "Sale (partial)"
+   }
+  ],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/60c01547-0cf9-46c6-9ce6-f0102f5941f6/",
+  "v": 2
+ },
+ "6298991b-e48f-4b11-9bbb-dfc94a7e1b32": {
+  "amendment": false,
+  "doc": "6298991b-e48f-4b11-9bbb-dfc94a7e1b32",
+  "filed": "2026-09-11",
+  "first": "John",
+  "last": "Boozman",
+  "office": "Boozman, John (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "iShares Core S&P 500 ETF",
+    "owner": "Joint",
+    "ticker": "IVV",
+    "trade_date": "2026-08-27",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Johnson & Johnson Common Stock",
+    "owner": "Joint",
+    "ticker": "JNJ",
+    "trade_date": "2026-08-20",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Westwood Quality SmallCap Fund - Westwood Quality SmallCap Fund Ultra Shares",
+    "owner": "Joint",
+    "ticker": "WWSYX",
+    "trade_date": "2026-08-19",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Constellation Energy Corporation - Common Stock When-Issued",
+    "owner": "Joint",
+    "ticker": "CEG",
+    "trade_date": "2026-08-13",
+    "type": "Sale (partial)"
+   }
+  ],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/6298991b-e48f-4b11-9bbb-dfc94a7e1b32/",
+  "v": 2
+ },
+ "66d86a8b-53af-49e8-b99d-95da7b3bdbe6": {
+  "amendment": false,
+  "doc": "66d86a8b-53af-49e8-b99d-95da7b3bdbe6",
+  "filed": "2026-12-07",
+  "first": "Thomas H",
+  "last": "Tuberville",
+  "office": "Tuberville, Tommy (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/66d86a8b-53af-49e8-b99d-95da7b3bdbe6/",
+  "v": 2
+ },
+ "6aa5ccb2-ff27-491a-9314-778b9ab37964": {
+  "amendment": false,
+  "doc": "6aa5ccb2-ff27-491a-9314-778b9ab37964",
+  "filed": "2026-10-22",
+  "first": "Alan",
+  "last": "Armstrong",
+  "office": "Armstrong, Alan (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/6aa5ccb2-ff27-491a-9314-778b9ab37964/",
+  "v": 2
+ },
+ "6bf3b6f7-9e1b-499a-bd5a-990292ce2e72": {
+  "amendment": false,
+  "doc": "6bf3b6f7-9e1b-499a-bd5a-990292ce2e72",
+  "filed": "2026-10-01",
+  "first": "Sheldon",
+  "last": "Whitehouse",
+  "office": "Whitehouse, Sheldon (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "JP Morgan Chase & Co. Common Stock",
+    "owner": "Spouse",
+    "ticker": "JPM",
+    "trade_date": "2026-09-04",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Analog Devices, Inc. - Common Stock",
+    "owner": "Spouse",
+    "ticker": "ADI",
+    "trade_date": "2026-09-04",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Visa Inc.",
+    "owner": "Spouse",
+    "ticker": "V",
+    "trade_date": "2026-09-04",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Visa Inc.",
+    "owner": "Self",
+    "ticker": "V",
+    "trade_date": "2026-09-04",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "JP Morgan Chase & Co. Common Stock",
+    "owner": "Self",
+    "ticker": "JPM",
+    "trade_date": "2026-09-04",
+    "type": "Sale (partial)"
+   }
+  ],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/6bf3b6f7-9e1b-499a-bd5a-990292ce2e72/",
+  "v": 2
+ },
+ "727b4eb6-d8c7-4792-aa5b-c651c2d72f9c": {
+  "amendment": true,
+  "doc": "727b4eb6-d8c7-4792-aa5b-c651c2d72f9c",
+  "filed": "2026-06-16",
+  "first": "John",
+  "last": "Boozman",
+  "office": "Boozman, John (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Vanguard Developed Markets Index Fund - ETF Shares",
+    "owner": "Joint",
+    "ticker": "VEA",
+    "trade_date": "2026-05-27",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Vanguard Global ex-U.S. Real Estate Index Fund - ETF Shares",
+    "owner": "Joint",
+    "ticker": "VNQI",
+    "trade_date": "2026-05-27",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Sprott Lithium Miners ETF",
+    "owner": "Joint",
+    "ticker": "LITP",
+    "trade_date": "2026-05-27",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "iShares Core S&P 500 ETF",
+    "owner": "Joint",
+    "ticker": "IVV",
+    "trade_date": "2026-05-27",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Schwab U.S. TIPS ETF",
+    "owner": "Joint",
+    "ticker": "SCHP",
+    "trade_date": "2026-05-13",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "NEW WORLD FUND INC - Class R-6",
+    "owner": "Joint",
+    "ticker": "RNWGX",
+    "trade_date": "2026-05-27",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Janus Henderson Mortgage-Backed Securities ETF",
+    "owner": "Joint",
+    "ticker": "JMBS",
+    "trade_date": "2026-05-13",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Tradr 2X Long SPY Monthly ETF",
+    "owner": "Joint",
+    "ticker": "SPYM",
+    "trade_date": "2026-05-27",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "iShares Russell 2000 ETF",
+    "owner": "Joint",
+    "ticker": "IWM",
+    "trade_date": "2026-05-27",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "iShares MSCI EAFE ETF",
+    "owner": "Joint",
+    "ticker": "EFA",
+    "trade_date": "2026-05-27",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "iShares CMBS ETF",
+    "owner": "Joint",
+    "ticker": "CMBS",
+    "trade_date": "2026-05-13",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$50,001 - $100,000",
+    "asset": "iShares 3-7 Year Treasury Bond ETF",
+    "owner": "Joint",
+    "ticker": "IEI",
+    "trade_date": "2026-05-13",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "iShares MBS ETF",
+    "owner": "Joint",
+    "ticker": "MBB",
+    "trade_date": "2026-05-13",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Goldman Sachs ActiveBeta(R) Emerging Markets Equity ETF",
+    "owner": "Joint",
+    "ticker": "GEM",
+    "trade_date": "2026-05-27",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "First Trust Global Tactical Commodity Strategy Fund",
+    "owner": "Joint",
+    "ticker": "FTGC",
+    "trade_date": "2026-05-27",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "FT Energy Income Partners Enhanced Income ETF",
+    "owner": "Joint",
+    "ticker": "EIPI",
+    "trade_date": "2026-05-27",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Ecolab Inc. Common Stock",
+    "owner": "Joint",
+    "ticker": "ECL",
+    "trade_date": "2026-05-15",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Accenture plc Class A Ordinary Shares (Ireland)",
+    "owner": "Joint",
+    "ticker": "ACN",
+    "trade_date": "2026-05-15",
+    "type": "Sale (partial)"
+   }
+  ],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/727b4eb6-d8c7-4792-aa5b-c651c2d72f9c/",
+  "v": 2
+ },
+ "79f071aa-f042-4d52-b525-8ebc5808d09c": {
+  "amendment": false,
+  "doc": "79f071aa-f042-4d52-b525-8ebc5808d09c",
+  "filed": "2026-12-04",
+  "first": "Timothy P",
+  "last": "Sheehy",
+  "office": "Sheehy, Tim (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/79f071aa-f042-4d52-b525-8ebc5808d09c/",
+  "v": 2
+ },
+ "7caf1b69-3678-4420-8812-a1476a1a6158": {
+  "amendment": false,
+  "doc": "7caf1b69-3678-4420-8812-a1476a1a6158",
+  "filed": "2026-06-25",
+  "first": "Jerry",
+  "last": "Moran,",
+  "office": "Moran, Jerry (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Berkshire Hathaway Inc. New Common Stock",
+    "owner": "Spouse",
+    "ticker": "BRK.B",
+    "trade_date": "2026-05-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Berkshire Hathaway Inc. New Common Stock",
+    "owner": "Spouse",
+    "ticker": "BRK.B",
+    "trade_date": "2026-05-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Berkshire Hathaway Inc. New Common Stock",
+    "owner": "Self",
+    "ticker": "BRK.B",
+    "trade_date": "2026-05-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Alphabet Inc. - Class C Capital Stock",
+    "owner": "Self",
+    "ticker": "GOOG",
+    "trade_date": "2026-05-27",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Berkshire Hathaway Inc. New Common Stock",
+    "owner": "Self",
+    "ticker": "BRK.B",
+    "trade_date": "2026-05-27",
+    "type": "Purchase"
+   }
+  ],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/7caf1b69-3678-4420-8812-a1476a1a6158/",
+  "v": 2
+ },
+ "7dfdae57-9401-4bf1-9059-85d1e5ee4a84": {
+  "amendment": false,
+  "doc": "7dfdae57-9401-4bf1-9059-85d1e5ee4a84",
+  "filed": "2026-10-21",
+  "first": "John",
+  "last": "Boozman",
+  "office": "Boozman, John (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Aptiv PLC Ordinary Shares",
+    "owner": "Joint",
+    "ticker": "APTV",
+    "trade_date": "2026-09-25",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Micron Technology, Inc. - Common Stock",
+    "owner": "Joint",
+    "ticker": "MU",
+    "trade_date": "2026-09-24",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "iShares 10-20 Year Treasury Bond ETF",
+    "owner": "Joint",
+    "ticker": "TLH",
+    "trade_date": "2026-09-21",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Vanguard Developed Markets Index Fund - ETF Shares",
+    "owner": "Joint",
+    "ticker": "VEA",
+    "trade_date": "2026-09-09",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Tradr 2X Long SPY Monthly ETF",
+    "owner": "Joint",
+    "ticker": "SPYM",
+    "trade_date": "2026-09-09",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "iShares MSCI EAFE ETF",
+    "owner": "Joint",
+    "ticker": "EFA",
+    "trade_date": "2026-09-09",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Micron Technology, Inc. - Common Stock",
+    "owner": "Joint",
+    "ticker": "MU",
+    "trade_date": "2026-09-09",
+    "type": "Sale (partial)"
+   }
+  ],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/7dfdae57-9401-4bf1-9059-85d1e5ee4a84/",
+  "v": 2
+ },
+ "8025fb1f-7af2-4781-8bfc-4e6baa319996": {
+  "amendment": false,
+  "doc": "8025fb1f-7af2-4781-8bfc-4e6baa319996",
+  "filed": "2026-12-15",
+  "first": "A. Mitchell",
+  "last": "McConnell, Jr.",
+  "office": "McConnell, A. Mitchell Jr. (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Wells Fargo & Company Common Stock",
+    "owner": "Spouse",
+    "ticker": "WFC",
+    "trade_date": "2026-12-01",
+    "type": "Purchase"
+   }
+  ],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/8025fb1f-7af2-4781-8bfc-4e6baa319996/",
+  "v": 2
+ },
+ "8f97b859-75e2-4739-8392-d375744aea97": {
+  "amendment": false,
+  "doc": "8f97b859-75e2-4739-8392-d375744aea97",
+  "filed": "2026-11-20",
+  "first": "Alan",
+  "last": "Armstrong",
+  "office": "Armstrong, Alan (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/8f97b859-75e2-4739-8392-d375744aea97/",
+  "v": 2
+ },
+ "9285785f-5c74-4160-b9cb-6a3d8d364f9f": {
+  "amendment": false,
+  "doc": "9285785f-5c74-4160-b9cb-6a3d8d364f9f",
+  "filed": "2026-12-22",
+  "first": "John",
+  "last": "Boozman",
+  "office": "Boozman, John (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Wells Fargo & Company Common Stock",
+    "owner": "Joint",
+    "ticker": "WFC",
+    "trade_date": "2026-11-27",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Eaton Corporation, PLC Ordinary Shares",
+    "owner": "Joint",
+    "ticker": "ETN",
+    "trade_date": "2026-11-27",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Devon Energy Corporation Common Stock",
+    "owner": "Joint",
+    "ticker": "DVN",
+    "trade_date": "2026-11-27",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Motorola Solutions, Inc. Common Stock",
+    "owner": "Joint",
+    "ticker": "MSI",
+    "trade_date": "2026-11-19",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Vanguard Developed Markets Index Fund - ETF Shares",
+    "owner": "Joint",
+    "ticker": "VEA",
+    "trade_date": "2026-11-10",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Tradr 2X Long SPY Monthly ETF",
+    "owner": "Joint",
+    "ticker": "SPYM",
+    "trade_date": "2026-11-10",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "iShares Core S&P 500 ETF",
+    "owner": "Joint",
+    "ticker": "IVV",
+    "trade_date": "2026-11-10",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Dean Mid Cap Value Fund",
+    "owner": "Joint",
+    "ticker": "DALCX",
+    "trade_date": "2026-11-10",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Microsoft Corporation - Common Stock",
+    "owner": "Joint",
+    "ticker": "MSFT",
+    "trade_date": "2026-11-10",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "State Street SPDR S&P MIDCAP 400 ETF Trust",
+    "owner": "Joint",
+    "ticker": "MDY",
+    "trade_date": "2026-11-10",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "iShares MSCI EAFE ETF",
+    "owner": "Joint",
+    "ticker": "EFA",
+    "trade_date": "2026-11-10",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "iShares Russell 2000 ETF",
+    "owner": "Joint",
+    "ticker": "IWM",
+    "trade_date": "2026-11-10",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Apple Inc. - Common Stock",
+    "owner": "Joint",
+    "ticker": "AAPL",
+    "trade_date": "2026-11-10",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "iShares Core S&P 500 ETF",
+    "owner": "Joint",
+    "ticker": "IVV",
+    "trade_date": "2026-11-06",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Costco Wholesale Corporation - Common Stock",
+    "owner": "Joint",
+    "ticker": "COST",
+    "trade_date": "2026-11-05",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "AbbVie Inc. Common Stock",
+    "owner": "Joint",
+    "ticker": "ABBV",
+    "trade_date": "2026-11-05",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Mastercard Incorporated Common Stock",
+    "owner": "Joint",
+    "ticker": "MA",
+    "trade_date": "2026-11-05",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Ecolab Inc. Common Stock",
+    "owner": "Joint",
+    "ticker": "ECL",
+    "trade_date": "2026-11-05",
+    "type": "Sale"
+   }
+  ],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/",
+  "v": 2
+ },
+ "929216d5-5dbd-429c-858c-1e9332924627": {
+  "amendment": false,
+  "doc": "929216d5-5dbd-429c-858c-1e9332924627",
+  "filed": "2026-08-31",
+  "first": "RICHARD",
+  "last": "BLUMENTHAL",
+  "office": "Senator",
+  "paper": true,
+  "readable": false,
+  "trades": [],
+  "url": "https://efdsearch.senate.gov/search/view/paper/929216d5-5dbd-429c-858c-1e9332924627/",
+  "v": 2
+ },
+ "94c5f7b9-cdbc-40b4-aeba-de920da58588": {
+  "amendment": false,
+  "doc": "94c5f7b9-cdbc-40b4-aeba-de920da58588",
+  "filed": "2026-10-21",
+  "first": "John",
+  "last": "Boozman",
+  "office": "Boozman, John (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Cisco Systems, Inc. - Common Stock",
+    "owner": "Joint",
+    "ticker": "CSCO",
+    "trade_date": "2026-09-24",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Realty Income Corporation Common Stock",
+    "owner": "Joint",
+    "ticker": "O",
+    "trade_date": "2026-09-24",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "BondBloxx Bloomberg Two Year Target Duration US Treasury ETF",
+    "owner": "Joint",
+    "ticker": "XTWO",
+    "trade_date": "2026-09-21",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Goldman Sachs Access Investment Grade Corporate Bond ETF",
+    "owner": "Joint",
+    "ticker": "GIGB",
+    "trade_date": "2026-09-09",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Janus Henderson Mortgage-Backed Securities ETF",
+    "owner": "Joint",
+    "ticker": "JMBS",
+    "trade_date": "2026-09-09",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "BondBloxx Bloomberg Five Year Target Duration US Treasury ETF",
+    "owner": "Joint",
+    "ticker": "XFIV",
+    "trade_date": "2026-09-09",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "iShares MBS ETF",
+    "owner": "Joint",
+    "ticker": "MBB",
+    "trade_date": "2026-09-09",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "iShares 7-10 Year Treasury Bond ETF",
+    "owner": "Joint",
+    "ticker": "IEF",
+    "trade_date": "2026-09-09",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "iShares 10-20 Year Treasury Bond ETF",
+    "owner": "Joint",
+    "ticker": "TLH",
+    "trade_date": "2026-09-09",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "iShares CMBS ETF",
+    "owner": "Joint",
+    "ticker": "CMBS",
+    "trade_date": "2026-09-09",
+    "type": "Purchase"
+   }
+  ],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/94c5f7b9-cdbc-40b4-aeba-de920da58588/",
+  "v": 2
+ },
+ "96d0794e-fb53-495f-9137-fff88d0885e6": {
+  "amendment": false,
+  "doc": "96d0794e-fb53-495f-9137-fff88d0885e6",
+  "filed": "2026-06-30",
+  "first": "John R",
+  "last": "Curtis",
+  "office": "Curtis, John R. (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/96d0794e-fb53-495f-9137-fff88d0885e6/",
+  "v": 2
+ },
+ "96db6e64-f7c3-4483-b0aa-af10ba2bdbbd": {
+  "amendment": false,
+  "doc": "96db6e64-f7c3-4483-b0aa-af10ba2bdbbd",
+  "filed": "2026-08-03",
+  "first": "Sheldon",
+  "last": "Whitehouse",
+  "office": "Whitehouse, Sheldon (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Lowe's Companies, Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "LOW",
+    "trade_date": "2026-07-20",
+    "type": "Sale (partial)"
+   }
+  ],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/96db6e64-f7c3-4483-b0aa-af10ba2bdbbd/",
+  "v": 2
+ },
+ "99dc7269-2f99-4c8b-8d0c-a3a91328af84": {
+  "amendment": false,
+  "doc": "99dc7269-2f99-4c8b-8d0c-a3a91328af84",
+  "filed": "2026-11-25",
+  "first": "Rand",
+  "last": "Paul",
+  "office": "Paul, Rand (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "NVIDIA Corporation - Common Stock",
+    "owner": "Self",
+    "ticker": "NVDA",
+    "trade_date": "2026-11-05",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "NVIDIA Corporation - Common Stock",
+    "owner": "Self",
+    "ticker": "NVDA",
+    "trade_date": "2026-11-07",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "NVIDIA Corporation - Common Stock",
+    "owner": "Self",
+    "ticker": "NVDA",
+    "trade_date": "2026-11-09",
+    "type": "Purchase"
+   }
+  ],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/99dc7269-2f99-4c8b-8d0c-a3a91328af84/",
+  "v": 2
+ },
+ "9c0b720d-7e27-4b02-8cf5-a85ba88c9543": {
+  "amendment": false,
+  "doc": "9c0b720d-7e27-4b02-8cf5-a85ba88c9543",
+  "filed": "2026-07-13",
+  "first": "John",
+  "last": "Boozman",
+  "office": "Boozman, John (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "iShares Expanded Tech-Software Sector ETF",
+    "owner": "Joint",
+    "ticker": "IGV",
+    "trade_date": "2026-06-25",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "abrdn Physical Palladium Shares ETF",
+    "owner": "Joint",
+    "ticker": "PALL",
+    "trade_date": "2026-06-25",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "UnitedHealth Group Incorporated Common Stock (DE)",
+    "owner": "Joint",
+    "ticker": "UNH",
+    "trade_date": "2026-06-04",
+    "type": "Purchase"
+   }
+  ],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/9c0b720d-7e27-4b02-8cf5-a85ba88c9543/",
+  "v": 2
+ },
+ "9d3510cc-b11b-4777-a8a8-f0a58e886290": {
+  "amendment": false,
+  "doc": "9d3510cc-b11b-4777-a8a8-f0a58e886290",
+  "filed": "2026-11-24",
+  "first": "Richard",
+  "last": "Blumenthal",
+  "office": "Blumenthal, Richard (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Starling Oncology, Inc. - Common Stock",
+    "owner": "Spouse",
+    "ticker": "STLN",
+    "trade_date": "2026-11-04",
+    "type": "Sale (partial)"
+   }
+  ],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/9d3510cc-b11b-4777-a8a8-f0a58e886290/",
+  "v": 2
+ },
+ "9e2ff733-aeac-4ce8-872c-3d6b7913da88": {
+  "amendment": false,
+  "doc": "9e2ff733-aeac-4ce8-872c-3d6b7913da88",
+  "filed": "2026-09-28",
+  "first": "Richard",
+  "last": "Blumenthal",
+  "office": "Blumenthal, Richard (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/9e2ff733-aeac-4ce8-872c-3d6b7913da88/",
+  "v": 2
+ },
+ "a0431e36-2161-4e97-b99a-74a966d7193a": {
+  "amendment": false,
+  "doc": "a0431e36-2161-4e97-b99a-74a966d7193a",
+  "filed": "2026-09-09",
+  "first": "John",
+  "last": "Fetterman",
+  "office": "Fetterman, John (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/a0431e36-2161-4e97-b99a-74a966d7193a/",
+  "v": 2
+ },
+ "a0d25e8f-fe54-4328-a7ea-504da008742b": {
+  "amendment": false,
+  "doc": "a0d25e8f-fe54-4328-a7ea-504da008742b",
+  "filed": "2026-06-08",
+  "first": "RICHARD",
+  "last": "BLUMENTHAL",
+  "office": "Senator",
+  "paper": true,
+  "readable": false,
+  "trades": [],
+  "url": "https://efdsearch.senate.gov/search/view/paper/a0d25e8f-fe54-4328-a7ea-504da008742b/",
+  "v": 2
+ },
+ "a5fdbba4-9c67-4002-b931-1cd910ce590d": {
+  "amendment": false,
+  "doc": "a5fdbba4-9c67-4002-b931-1cd910ce590d",
+  "filed": "2026-07-09",
+  "first": "John",
+  "last": "Fetterman",
+  "office": "Fetterman, John (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/a5fdbba4-9c67-4002-b931-1cd910ce590d/",
+  "v": 2
+ },
+ "a89c0c6b-4c12-4955-98f9-3a54ca52d8a3": {
+  "amendment": false,
+  "doc": "a89c0c6b-4c12-4955-98f9-3a54ca52d8a3",
+  "filed": "2026-11-04",
+  "first": "Shelley M",
+  "last": "Capito",
+  "office": "Capito, Shelley Moore (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Zoetis Inc. Class A Common Stock",
+    "owner": "Spouse",
+    "ticker": "ZTS",
+    "trade_date": "2026-10-21",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Microsoft Corporation - Common Stock",
+    "owner": "Spouse",
+    "ticker": "MSFT",
+    "trade_date": "2026-10-21",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Meta Platforms, Inc. - Class A Common Stock",
+    "owner": "Spouse",
+    "ticker": "META",
+    "trade_date": "2026-10-21",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Apple Inc. - Common Stock",
+    "owner": "Spouse",
+    "ticker": "AAPL",
+    "trade_date": "2026-10-21",
+    "type": "Sale (partial)"
+   }
+  ],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/a89c0c6b-4c12-4955-98f9-3a54ca52d8a3/",
+  "v": 2
+ },
+ "a9754ff5-901a-4877-b7be-a647bd361c52": {
+  "amendment": false,
+  "doc": "a9754ff5-901a-4877-b7be-a647bd361c52",
+  "filed": "2026-06-16",
+  "first": "John",
+  "last": "Boozman",
+  "office": "Boozman, John (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Vanguard Developed Markets Index Fund - ETF Shares",
+    "owner": "Joint",
+    "ticker": "VEA",
+    "trade_date": "2026-05-27",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Vanguard Global ex-U.S. Real Estate Index Fund - ETF Shares",
+    "owner": "Joint",
+    "ticker": "VNQI",
+    "trade_date": "2026-05-27",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Sprott Lithium Miners ETF",
+    "owner": "Joint",
+    "ticker": "LITP",
+    "trade_date": "2026-05-27",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "iShares Core S&P 500 ETF",
+    "owner": "Joint",
+    "ticker": "IVV",
+    "trade_date": "2026-05-27",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Schwab U.S. TIPS ETF",
+    "owner": "Joint",
+    "ticker": "SCHP",
+    "trade_date": "2026-05-13",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "NEW WORLD FUND INC - Class R-6",
+    "owner": "Joint",
+    "ticker": "RNWGX",
+    "trade_date": "2026-05-27",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Janus Henderson Mortgage-Backed Securities ETF",
+    "owner": "Joint",
+    "ticker": "JMBS",
+    "trade_date": "2026-05-13",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "iShares Russell 2000 ETF",
+    "owner": "Joint",
+    "ticker": "IWM",
+    "trade_date": "2026-05-27",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "iShares MSCI EAFE ETF",
+    "owner": "Joint",
+    "ticker": "EFA",
+    "trade_date": "2026-05-27",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "iShares CMBS ETF",
+    "owner": "Joint",
+    "ticker": "CMBS",
+    "trade_date": "2026-05-13",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$50,001 - $100,000",
+    "asset": "iShares 3-7 Year Treasury Bond ETF",
+    "owner": "Joint",
+    "ticker": "IEI",
+    "trade_date": "2026-05-13",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "iShares MBS ETF",
+    "owner": "Joint",
+    "ticker": "MBB",
+    "trade_date": "2026-05-13",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Goldman Sachs ActiveBeta(R) Emerging Markets Equity ETF",
+    "owner": "Joint",
+    "ticker": "GEM",
+    "trade_date": "2026-05-27",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "FT Energy Income Partners Enhanced Income ETF",
+    "owner": "Joint",
+    "ticker": "EIPI",
+    "trade_date": "2026-05-27",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Ecolab Inc. Common Stock",
+    "owner": "Joint",
+    "ticker": "ECL",
+    "trade_date": "2026-05-15",
+    "type": "Sale (partial)"
+   }
+  ],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/a9754ff5-901a-4877-b7be-a647bd361c52/",
+  "v": 2
+ },
+ "b999bc0e-3eb0-4ca9-ab07-8e8f2e04b41f": {
+  "amendment": false,
+  "doc": "b999bc0e-3eb0-4ca9-ab07-8e8f2e04b41f",
+  "filed": "2026-09-17",
+  "first": "Alan",
+  "last": "Armstrong",
+  "office": "Armstrong, Alan (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/b999bc0e-3eb0-4ca9-ab07-8e8f2e04b41f/",
+  "v": 2
+ },
+ "bccf83ce-dd72-4ab6-8564-b3bbb1d2ee55": {
+  "amendment": false,
+  "doc": "bccf83ce-dd72-4ab6-8564-b3bbb1d2ee55",
+  "filed": "2026-07-24",
+  "first": "Bernie",
+  "last": "Moreno",
+  "office": "Moreno, Bernardo (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/bccf83ce-dd72-4ab6-8564-b3bbb1d2ee55/",
+  "v": 2
+ },
+ "be9bb561-8290-4364-85b4-06a59ef0ec01": {
+  "amendment": false,
+  "doc": "be9bb561-8290-4364-85b4-06a59ef0ec01",
+  "filed": "2026-06-11",
+  "first": "Gary C",
+  "last": "Peters",
+  "office": "Peters, Gary (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "The Kraft Heinz Company - Common Stock",
+    "owner": "Self",
+    "ticker": "KHC",
+    "trade_date": "2026-05-21",
+    "type": "Purchase"
+   }
+  ],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/be9bb561-8290-4364-85b4-06a59ef0ec01/",
+  "v": 2
+ },
+ "c52854ed-a778-483a-883c-0ba2bba17877": {
+  "amendment": false,
+  "doc": "c52854ed-a778-483a-883c-0ba2bba17877",
+  "filed": "2026-07-13",
+  "first": "John",
+  "last": "Boozman",
+  "office": "Boozman, John (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Tortoise North American Pipeline Fund",
+    "owner": "Joint",
+    "ticker": "TPYP",
+    "trade_date": "2026-06-25",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "First Trust Global Tactical Commodity Strategy Fund",
+    "owner": "Joint",
+    "ticker": "FTGC",
+    "trade_date": "2026-06-25",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "iShares 7-10 Year Treasury Bond ETF",
+    "owner": "Joint",
+    "ticker": "IEF",
+    "trade_date": "2026-06-17",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Atmos Energy Corporation Common Stock",
+    "owner": "Joint",
+    "ticker": "ATO",
+    "trade_date": "2026-06-12",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Boston Scientific Corporation Common Stock",
+    "owner": "Joint",
+    "ticker": "BSX",
+    "trade_date": "2026-06-04",
+    "type": "Sale (partial)"
+   }
+  ],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/c52854ed-a778-483a-883c-0ba2bba17877/",
+  "v": 2
+ },
+ "c993b04b-6773-47e2-9b61-ab5dfe9e68b1": {
+  "amendment": false,
+  "doc": "c993b04b-6773-47e2-9b61-ab5dfe9e68b1",
+  "filed": "2026-08-10",
+  "first": "John",
+  "last": "Fetterman",
+  "office": "Fetterman, John (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/c993b04b-6773-47e2-9b61-ab5dfe9e68b1/",
+  "v": 2
+ },
+ "cce52b36-d00c-4710-a8ee-e84893fb4be1": {
+  "amendment": true,
+  "doc": "cce52b36-d00c-4710-a8ee-e84893fb4be1",
+  "filed": "2026-08-05",
+  "first": "Thomas H",
+  "last": "Tuberville",
+  "office": "Tuberville, Tommy (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Adobe Inc. - Common Stock",
+    "owner": "Joint",
+    "ticker": "ADBE",
+    "trade_date": "2024-10-29",
+    "type": "Sale"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Apple Inc. - Common Stock",
+    "owner": "Joint",
+    "ticker": "AAPL",
+    "trade_date": "2024-10-29",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Corteva, Inc. Common Stock",
+    "owner": "Joint",
+    "ticker": "CTVA",
+    "trade_date": "2024-10-29",
+    "type": "Sale"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Honeywell International Inc. - Common Stock",
+    "owner": "Joint",
+    "ticker": "HON",
+    "trade_date": "2024-10-29",
+    "type": "Sale"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Johnson & Johnson Common Stock",
+    "owner": "Joint",
+    "ticker": "JNJ",
+    "trade_date": "2024-10-29",
+    "type": "Sale"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Kimberly-Clark Corporation Common Stock",
+    "owner": "Joint",
+    "ticker": "KMB",
+    "trade_date": "2024-10-29",
+    "type": "Sale"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "McDonald's Corporation Common Stock",
+    "owner": "Joint",
+    "ticker": "MCD",
+    "trade_date": "2024-10-29",
+    "type": "Sale"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Microsoft Corporation - Common Stock",
+    "owner": "Joint",
+    "ticker": "MSFT",
+    "trade_date": "2024-10-29",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Owens Corning Inc Common Stock New",
+    "owner": "Joint",
+    "ticker": "OC",
+    "trade_date": "2024-10-29",
+    "type": "Sale"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "The Travelers Companies, Inc. Common Stock",
+    "owner": "Joint",
+    "ticker": "TRV",
+    "trade_date": "2024-10-29",
+    "type": "Sale"
+   }
+  ],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/cce52b36-d00c-4710-a8ee-e84893fb4be1/",
+  "v": 2
+ },
+ "cff197e2-b90b-4b53-b97d-eecf226a1980": {
+  "amendment": false,
+  "doc": "cff197e2-b90b-4b53-b97d-eecf226a1980",
+  "filed": "2026-07-21",
+  "first": "Jerry",
+  "last": "Moran,",
+  "office": "Moran, Jerry (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Alphabet Inc. - Class C Capital Stock",
+    "owner": "Self",
+    "ticker": "GOOG",
+    "trade_date": "2026-06-23",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Berkshire Hathaway Inc. New Common Stock",
+    "owner": "Self",
+    "ticker": "BRK.B",
+    "trade_date": "2026-06-23",
+    "type": "Purchase"
+   }
+  ],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/cff197e2-b90b-4b53-b97d-eecf226a1980/",
+  "v": 2
+ },
+ "d1afafd0-a78f-44ef-ae47-da99dfb01317": {
+  "amendment": true,
+  "doc": "d1afafd0-a78f-44ef-ae47-da99dfb01317",
+  "filed": "2026-08-05",
+  "first": "Thomas H",
+  "last": "Tuberville",
+  "office": "Tuberville, Tommy (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Tractor Supply Company",
+    "owner": "Joint",
+    "ticker": "TSCO",
+    "trade_date": "2025-01-10",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Carrier Global Corp",
+    "owner": "Joint",
+    "ticker": "CARR",
+    "trade_date": "2025-01-10",
+    "type": "Sale"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Texas Instruments Incorporated - Common Stock",
+    "owner": "Joint",
+    "ticker": "TXN",
+    "trade_date": "2025-01-10",
+    "type": "Sale"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Diageo Plc ADR",
+    "owner": "Joint",
+    "ticker": "DEO",
+    "trade_date": "2025-01-10",
+    "type": "Sale"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Microsoft Corp",
+    "owner": "Joint",
+    "ticker": "MSFT",
+    "trade_date": "2025-01-10",
+    "type": "Sale"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Apple Inc",
+    "owner": "Joint",
+    "ticker": "AAPL",
+    "trade_date": "2025-01-10",
+    "type": "Sale (partial)"
+   }
+  ],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/d1afafd0-a78f-44ef-ae47-da99dfb01317/",
+  "v": 2
+ },
+ "d20def77-73a7-44e0-8be0-b9b05492deed": {
+  "amendment": false,
+  "doc": "d20def77-73a7-44e0-8be0-b9b05492deed",
+  "filed": "2026-08-03",
+  "first": "Rick",
+  "last": "Scott",
+  "office": "Scott, Rick (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/d20def77-73a7-44e0-8be0-b9b05492deed/",
+  "v": 2
+ },
+ "e15641c6-d632-4b7a-82d1-45c242b1515a": {
+  "amendment": false,
+  "doc": "e15641c6-d632-4b7a-82d1-45c242b1515a",
+  "filed": "2026-08-13",
+  "first": "Timothy P",
+  "last": "Sheehy",
+  "office": "Sheehy, Tim (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/e15641c6-d632-4b7a-82d1-45c242b1515a/",
+  "v": 2
+ },
+ "e5144197-e49c-4f74-bec4-19f1f3124668": {
+  "amendment": false,
+  "doc": "e5144197-e49c-4f74-bec4-19f1f3124668",
+  "filed": "2026-09-09",
+  "first": "Cory A",
+  "last": "Booker",
+  "office": "Booker, Cory (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "NVIDIA Corporation - Common Stock",
+    "owner": "Spouse",
+    "ticker": "NVDA",
+    "trade_date": "2026-08-11",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Netflix, Inc. - Common Stock",
+    "owner": "Spouse",
+    "ticker": "NFLX",
+    "trade_date": "2026-08-11",
+    "type": "Sale"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "McDonald's Corporation Common Stock",
+    "owner": "Spouse",
+    "ticker": "MCD",
+    "trade_date": "2026-08-11",
+    "type": "Sale"
+   },
+   {
+    "amount": "$100,001 - $250,000",
+    "asset": "Amazon.com, Inc. - Common Stock",
+    "owner": "Spouse",
+    "ticker": "AMZN",
+    "trade_date": "2026-08-11",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Alnylam Pharmaceuticals, Inc. - Common Stock",
+    "owner": "Spouse",
+    "ticker": "ALNY",
+    "trade_date": "2026-08-11",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "JD.com, Inc. - American Depositary Shares",
+    "owner": "Spouse",
+    "ticker": "JD",
+    "trade_date": "2026-08-11",
+    "type": "Sale"
+   }
+  ],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/e5144197-e49c-4f74-bec4-19f1f3124668/",
+  "v": 2
+ },
+ "e67780bf-56e4-46f0-a81e-574a701dd539": {
+  "amendment": false,
+  "doc": "e67780bf-56e4-46f0-a81e-574a701dd539",
+  "filed": "2026-10-26",
+  "first": "Richard",
+  "last": "Blumenthal",
+  "office": "Blumenthal, Richard (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Starling Oncology, Inc. - Common Stock",
+    "owner": "Spouse",
+    "ticker": "STLN",
+    "trade_date": "2026-09-22",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Starling Oncology, Inc. - Common Stock",
+    "owner": "Spouse",
+    "ticker": "STLN",
+    "trade_date": "2026-09-18",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Starling Oncology, Inc. - Common Stock",
+    "owner": "Spouse",
+    "ticker": "STLN",
+    "trade_date": "2026-09-22",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Starling Oncology, Inc. - Common Stock",
+    "owner": "Spouse",
+    "ticker": "STLN",
+    "trade_date": "2026-09-18",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Starling Oncology, Inc. - Common Stock",
+    "owner": "Spouse",
+    "ticker": "STLN",
+    "trade_date": "2026-09-23",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Starling Oncology, Inc. - Common Stock",
+    "owner": "Spouse",
+    "ticker": "STLN",
+    "trade_date": "2026-09-22",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Starling Oncology, Inc. - Common Stock",
+    "owner": "Spouse",
+    "ticker": "STLN",
+    "trade_date": "2026-09-18",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Starling Oncology, Inc. - Common Stock",
+    "owner": "Spouse",
+    "ticker": "STLN",
+    "trade_date": "2026-09-22",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Starling Oncology, Inc. - Common Stock",
+    "owner": "Spouse",
+    "ticker": "STLN",
+    "trade_date": "2026-09-18",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Starling Oncology, Inc. - Common Stock",
+    "owner": "Spouse",
+    "ticker": "STLN",
+    "trade_date": "2026-09-23",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Starling Oncology, Inc. - Common Stock",
+    "owner": "Spouse",
+    "ticker": "STLN",
+    "trade_date": "2026-09-22",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Starling Oncology, Inc. - Common Stock",
+    "owner": "Spouse",
+    "ticker": "STLN",
+    "trade_date": "2026-09-18",
+    "type": "Sale (partial)"
+   }
+  ],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/e67780bf-56e4-46f0-a81e-574a701dd539/",
+  "v": 2
+ },
+ "e67c6e56-c81e-4e74-b960-849a460165e2": {
+  "amendment": false,
+  "doc": "e67c6e56-c81e-4e74-b960-849a460165e2",
+  "filed": "2026-09-14",
+  "first": "Angus S",
+  "last": "King, Jr.",
+  "office": "King, Angus (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/e67c6e56-c81e-4e74-b960-849a460165e2/",
+  "v": 2
+ },
+ "ec20cd93-6702-4a29-b3a6-983f4b17f365": {
+  "amendment": false,
+  "doc": "ec20cd93-6702-4a29-b3a6-983f4b17f365",
+  "filed": "2026-08-21",
+  "first": "RICHARD",
+  "last": "BLUMENTHAL",
+  "office": "Senator",
+  "paper": true,
+  "readable": false,
+  "trades": [],
+  "url": "https://efdsearch.senate.gov/search/view/paper/ec20cd93-6702-4a29-b3a6-983f4b17f365/",
+  "v": 2
+ },
+ "f0a05c3b-66e0-4287-a388-454e2b4c823d": {
+  "amendment": true,
+  "doc": "f0a05c3b-66e0-4287-a388-454e2b4c823d",
+  "filed": "2026-08-13",
+  "first": "Rick",
+  "last": "Scott",
+  "office": "Scott, Rick (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/f0a05c3b-66e0-4287-a388-454e2b4c823d/",
+  "v": 2
+ },
+ "f0f7eba0-ca09-4b80-a97b-64b6dafb835e": {
+  "amendment": false,
+  "doc": "f0f7eba0-ca09-4b80-a97b-64b6dafb835e",
+  "filed": "2026-11-20",
+  "first": "Rafael E",
+  "last": "Cruz",
+  "office": "Cruz, Ted (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [
+   {
+    "amount": "$250,001 - $500,000",
+    "asset": "Goldman Sachs Group, Inc. (The) Common Stock",
+    "owner": "Spouse",
+    "ticker": "GS",
+    "trade_date": "2026-11-11",
+    "type": "Sale (partial)"
+   }
+  ],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/f0f7eba0-ca09-4b80-a97b-64b6dafb835e/",
+  "v": 2
+ },
+ "f727289a-4d72-4c90-a3ea-63d5bcd23398": {
+  "amendment": true,
+  "doc": "f727289a-4d72-4c90-a3ea-63d5bcd23398",
+  "filed": "2026-08-20",
+  "first": "John",
+  "last": "Boozman",
+  "office": "Boozman, John (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Unitedhealth Group Inc",
+    "owner": "Joint",
+    "ticker": "UNH",
+    "trade_date": "2025-04-16",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Oracle Corp",
+    "owner": "Joint",
+    "ticker": "ORCL",
+    "trade_date": "2025-04-16",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Microsoft Corp",
+    "owner": "Joint",
+    "ticker": "MSFT",
+    "trade_date": "2025-04-22",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Microsoft Corp",
+    "owner": "Joint",
+    "ticker": "MSFT",
+    "trade_date": "2025-04-16",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Meta Platforms Inc",
+    "owner": "Joint",
+    "ticker": "META",
+    "trade_date": "2025-04-15",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "iShares iBoxx $ High Yield Corporate Bond ETF",
+    "owner": "Joint",
+    "ticker": "HYG",
+    "trade_date": "2025-04-09",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "COLGATE PALMOLIVE LTD.",
+    "owner": "Joint",
+    "ticker": "COLPAL",
+    "trade_date": "2025-04-08",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Cboe Global Markets, Inc. Common Stock",
+    "owner": "Joint",
+    "ticker": "CBOE",
+    "trade_date": "2025-04-08",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Broadcom Inc. - Common Stock",
+    "owner": "Joint",
+    "ticker": "AVGO",
+    "trade_date": "2025-04-08",
+    "type": "Purchase"
+   }
+  ],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/f727289a-4d72-4c90-a3ea-63d5bcd23398/",
+  "v": 2
+ },
+ "f8d003c0-ca1e-4c39-9d66-632d220180e1": {
+  "amendment": false,
+  "doc": "f8d003c0-ca1e-4c39-9d66-632d220180e1",
+  "filed": "2026-09-02",
+  "first": "Sheldon",
+  "last": "Whitehouse",
+  "office": "Whitehouse, Sheldon (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "NVIDIA Corporation - Common Stock",
+    "owner": "Self",
+    "ticker": "NVDA",
+    "trade_date": "2026-08-13",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "NVIDIA Corporation - Common Stock",
+    "owner": "Spouse",
+    "ticker": "NVDA",
+    "trade_date": "2026-08-13",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Lam Research Corporation - Common Stock",
+    "owner": "Spouse",
+    "ticker": "LRCX",
+    "trade_date": "2026-08-13",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Amgen Inc. - Common Stock",
+    "owner": "Spouse",
+    "ticker": "AMGN",
+    "trade_date": "2026-08-12",
+    "type": "Sale (partial)"
+   }
+  ],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/f8d003c0-ca1e-4c39-9d66-632d220180e1/",
+  "v": 2
+ },
+ "faa857d3-c22a-44c7-ad42-79020a0f256c": {
+  "amendment": true,
+  "doc": "faa857d3-c22a-44c7-ad42-79020a0f256c",
+  "filed": "2026-12-22",
+  "first": "John",
+  "last": "Boozman",
+  "office": "Boozman, John (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Tradr 2X Long SPY Monthly ETF",
+    "owner": "Joint",
+    "ticker": "SPYM",
+    "trade_date": "2026-11-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "NVIDIA Corporation - Common Stock",
+    "owner": "Joint",
+    "ticker": "NVDA",
+    "trade_date": "2026-11-19",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Tortoise North American Pipeline Fund",
+    "owner": "Joint",
+    "ticker": "TPYP",
+    "trade_date": "2026-11-10",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "iShares CMBS ETF",
+    "owner": "Joint",
+    "ticker": "CMBS",
+    "trade_date": "2026-11-10",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "NEW WORLD FUND INC - Class R-6",
+    "owner": "Joint",
+    "ticker": "RNWGX",
+    "trade_date": "2026-11-10",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Goldman Sachs Access Investment Grade Corporate Bond ETF",
+    "owner": "Joint",
+    "ticker": "GIGB",
+    "trade_date": "2026-11-10",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Janus Henderson Mortgage-Backed Securities ETF",
+    "owner": "Joint",
+    "ticker": "JMBS",
+    "trade_date": "2026-11-10",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Goldman Sachs ActiveBeta(R) Emerging Markets Equity ETF",
+    "owner": "Joint",
+    "ticker": "GEM",
+    "trade_date": "2026-11-10",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "iShares BB Rated Corporate Bond ETF",
+    "owner": "Joint",
+    "ticker": "HYBB",
+    "trade_date": "2026-11-10",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "CVS Health Corporation Common Stock",
+    "owner": "Joint",
+    "ticker": "CVS",
+    "trade_date": "2026-11-06",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Sysco Holdings Corporation Common Stock",
+    "owner": "Joint",
+    "ticker": "SYY",
+    "trade_date": "2026-11-06",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Capital One Financial Corporation Common Stock",
+    "owner": "Joint",
+    "ticker": "COF",
+    "trade_date": "2026-11-05",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Generac Holdlings Inc. Common Stock",
+    "owner": "Joint",
+    "ticker": "GNRC",
+    "trade_date": "2026-11-05",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Alibaba Group Holding Limited American Depositary Shares each representing eight Ordinary share",
+    "owner": "Joint",
+    "ticker": "BABA",
+    "trade_date": "2026-11-05",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Alphabet Inc. - Class A Common Stock",
+    "owner": "Joint",
+    "ticker": "GOOGL",
+    "trade_date": "2026-11-05",
+    "type": "Purchase"
+   }
+  ],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/faa857d3-c22a-44c7-ad42-79020a0f256c/",
+  "v": 2
+ },
+ "fda235b3-bad7-4637-8fa1-053f354d929c": {
+  "amendment": false,
+  "doc": "fda235b3-bad7-4637-8fa1-053f354d929c",
+  "filed": "2026-07-21",
+  "first": "Alan",
+  "last": "Armstrong",
+  "office": "Armstrong, Alan (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Universal Health Services, Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "UHS",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$5,000,001 - $25,000,000",
+    "asset": "Williams Companies, Inc. (The) Common Stock",
+    "owner": "Joint",
+    "ticker": "WMB",
+    "trade_date": "2026-06-24",
+    "type": "Sale (partial)"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "DaVita Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "DVA",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Datadog, Inc. - Class A Common Stock",
+    "owner": "Self",
+    "ticker": "DDOG",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$50,001 - $100,000",
+    "asset": "Cadence Design Systems, Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "CDNS",
+    "trade_date": "2026-03-27",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "BXP, Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "BXP",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Bunge Limited Common Shares",
+    "owner": "Self",
+    "ticker": "BG",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Brown & Brown, Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "BRO",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Broadridge Financial Solutions, Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "BR",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Novartis AG Common Stock",
+    "owner": "Self",
+    "ticker": "NVS",
+    "trade_date": "2026-03-31",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Banco Santander, S.A. Sponsored ADR (Spain)",
+    "owner": "Self",
+    "ticker": "SAN",
+    "trade_date": "2026-03-31",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "AstraZeneca PLC Ordinary Shares",
+    "owner": "Self",
+    "ticker": "AZN",
+    "trade_date": "2026-03-31",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "ASML Holding N.V. - New York Registry Shares",
+    "owner": "Self",
+    "ticker": "ASML",
+    "trade_date": "2026-03-31",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Welltower Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "WELL",
+    "trade_date": "2026-03-30",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "VeriSign, Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "VRSN",
+    "trade_date": "2026-03-30",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "UBS Group AG Registered Ordinary Shares",
+    "owner": "Self",
+    "ticker": "UBS",
+    "trade_date": "2026-03-30",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Uber Technologies, Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "UBER",
+    "trade_date": "2026-03-30",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Toyota Motor Corporation Common Stock",
+    "owner": "Self",
+    "ticker": "TM",
+    "trade_date": "2026-03-30",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Teva Pharmaceutical Industries Limited American Depositary Shares",
+    "owner": "Self",
+    "ticker": "TEVA",
+    "trade_date": "2026-03-30",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Tesla, Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "TSLA",
+    "trade_date": "2026-03-30",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Sumitomo Mitsui Financial Group Inc Unsponsored American Depositary Shares (Japan)",
+    "owner": "Self",
+    "ticker": "SMFG",
+    "trade_date": "2026-03-30",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "STMicroelectronics N.V. Common Stock",
+    "owner": "Self",
+    "ticker": "STM",
+    "trade_date": "2026-03-30",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Stellantis N.V. Common Shares",
+    "owner": "Self",
+    "ticker": "STLA",
+    "trade_date": "2026-03-30",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Spotify Technology S.A. Ordinary Shares",
+    "owner": "Self",
+    "ticker": "SPOT",
+    "trade_date": "2026-03-30",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Sony Group Corporation American Depositary Shares",
+    "owner": "Self",
+    "ticker": "SONY",
+    "trade_date": "2026-03-30",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Smith & Nephew SNATS, Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "SNN",
+    "trade_date": "2026-03-30",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Charles Schwab Corporation (The) Common Stock",
+    "owner": "Self",
+    "ticker": "SCHW",
+    "trade_date": "2026-03-30",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "SAP SE ADS",
+    "owner": "Self",
+    "ticker": "SAP",
+    "trade_date": "2026-03-30",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Sanofi - American Depositary Shares",
+    "owner": "Self",
+    "ticker": "SNY",
+    "trade_date": "2026-03-30",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Rio Tinto Plc Common Stock",
+    "owner": "Self",
+    "ticker": "RIO",
+    "trade_date": "2026-03-30",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Quest Diagnostics Incorporated Common Stock",
+    "owner": "Self",
+    "ticker": "DGX",
+    "trade_date": "2026-03-30",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Pearson, Plc Common Stock",
+    "owner": "Self",
+    "ticker": "PSO",
+    "trade_date": "2026-03-30",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "ORIX Corporation American Depositary Shares",
+    "owner": "Self",
+    "ticker": "IX",
+    "trade_date": "2026-03-30",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "O'Reilly Automotive, Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "ORLY",
+    "trade_date": "2026-03-30",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "NVIDIA Corporation - Common Stock",
+    "owner": "Self",
+    "ticker": "NVDA",
+    "trade_date": "2026-03-30",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Novo Nordisk A/S Common Stock",
+    "owner": "Self",
+    "ticker": "NVO",
+    "trade_date": "2026-03-30",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Novartis AG Common Stock",
+    "owner": "Self",
+    "ticker": "NVS",
+    "trade_date": "2026-03-30",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Nomura Holdings Inc ADR American Depositary Shares",
+    "owner": "Self",
+    "ticker": "NMR",
+    "trade_date": "2026-03-30",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Nokia Corporation Sponsored American Depositary Shares",
+    "owner": "Self",
+    "ticker": "NOK",
+    "trade_date": "2026-03-30",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Nebius Group N.V. - Class A Ordinary Shares",
+    "owner": "Self",
+    "ticker": "NBIS",
+    "trade_date": "2026-03-30",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "monday.com Ltd. - Ordinary Shares",
+    "owner": "Self",
+    "ticker": "MNDY",
+    "trade_date": "2026-03-30",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Mizuho Financial Group, Inc. Sponosred ADR (Japan)",
+    "owner": "Self",
+    "ticker": "MFG",
+    "trade_date": "2026-03-30",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Microsoft Corporation - Common Stock",
+    "owner": "Self",
+    "ticker": "MSFT",
+    "trade_date": "2026-03-30",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Logitech International S.A. - Registered Shares",
+    "owner": "Self",
+    "ticker": "LOGI",
+    "trade_date": "2026-03-30",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Lloyds Banking Group Plc American Depositary Shares",
+    "owner": "Self",
+    "ticker": "LYG",
+    "trade_date": "2026-03-30",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Kimberly-Clark Corporation - Common Stock",
+    "owner": "Self",
+    "ticker": "KMB",
+    "trade_date": "2026-03-30",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Johnson & Johnson Common Stock",
+    "owner": "Self",
+    "ticker": "JNJ",
+    "trade_date": "2026-03-30",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "AerCap Holdings N.V. Ordinary Shares",
+    "owner": "Self",
+    "ticker": "AER",
+    "trade_date": "2026-03-30",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "ING Group, N.V. Common Stock",
+    "owner": "Self",
+    "ticker": "ING",
+    "trade_date": "2026-03-30",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "ICL Group Ltd. Ordinary Shares",
+    "owner": "Self",
+    "ticker": "ICL",
+    "trade_date": "2026-03-30",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "HSBC Holdings, plc. Common Stock",
+    "owner": "Self",
+    "ticker": "HSBC",
+    "trade_date": "2026-03-30",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Honda Motor Company, Ltd. Common Stock",
+    "owner": "Self",
+    "ticker": "HMC",
+    "trade_date": "2026-03-30",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Zimmer Biomet Holdings, Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "ZBH",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Yum! Brands, Inc.",
+    "owner": "Self",
+    "ticker": "YUM",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Goldman Sachs Group, Inc. (The) Common Stock",
+    "owner": "Self",
+    "ticker": "GS",
+    "trade_date": "2026-03-30",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Wynn Resorts, Limited - Common Stock",
+    "owner": "Self",
+    "ticker": "WYNN",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Western Digital Corporation - Common Stock",
+    "owner": "Self",
+    "ticker": "WDC",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Workday, Inc. - Class A Common Stock",
+    "owner": "Self",
+    "ticker": "WDAY",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Genmab A/S - American Depositary Shares",
+    "owner": "Self",
+    "ticker": "GMAB",
+    "trade_date": "2026-03-30",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Welltower Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "WELL",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Wells Fargo & Company Common Stock",
+    "owner": "Self",
+    "ticker": "WFC",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Warner Bros. Discovery, Inc. - Series A Common Stock",
+    "owner": "Self",
+    "ticker": "WBD",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Walt Disney Company (The) Common Stock",
+    "owner": "Self",
+    "ticker": "DIS",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Walmart Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "WMT",
+    "trade_date": "2026-03-27",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Ferrari N.V. Common Shares",
+    "owner": "Self",
+    "ticker": "RACE",
+    "trade_date": "2026-03-30",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Westinghouse Air Brake Technologies Corporation Common Stock",
+    "owner": "Self",
+    "ticker": "WAB",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Visa Inc.",
+    "owner": "Self",
+    "ticker": "V",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "VICI Properties Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "VICI",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Electronic Arts Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "EA",
+    "trade_date": "2026-03-30",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Elbit Systems Ltd. - Ordinary Shares",
+    "owner": "Self",
+    "ticker": "ESLT",
+    "trade_date": "2026-03-30",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Diageo plc Common Stock",
+    "owner": "Self",
+    "ticker": "DEO",
+    "trade_date": "2026-03-30",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Deutsche Bank AG Common Stock",
+    "owner": "Self",
+    "ticker": "DB",
+    "trade_date": "2026-03-30",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Vertiv Holdings, LLC Class A Common Stock",
+    "owner": "Self",
+    "ticker": "VRT",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Vertex Pharmaceuticals Incorporated - Common Stock",
+    "owner": "Self",
+    "ticker": "VRTX",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Verizon Communications Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "VZ",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Verisk Analytics, Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "VRSK",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Ventas, Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "VTR",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "United Rentals, Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "URI",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "UnitedHealth Group Incorporated Common Stock (DE)",
+    "owner": "Self",
+    "ticker": "UNH",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "United Parcel Service, Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "UPS",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Union Pacific Corporation Common Stock",
+    "owner": "Self",
+    "ticker": "UNP",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "UDR, Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "UDR",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Truist Financial Corporation Common Stock",
+    "owner": "Self",
+    "ticker": "TFC",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "The Travelers Companies, Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "TRV",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Transdigm Group Incorporated Common Stock",
+    "owner": "Self",
+    "ticker": "TDG",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Trane Technologies plc",
+    "owner": "Self",
+    "ticker": "TT",
+    "trade_date": "2026-03-27",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Thermo Fisher Scientific Inc Common Stock",
+    "owner": "Self",
+    "ticker": "TMO",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "The Cooper Companies, Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "COO",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "The Cigna Group Common Stock",
+    "owner": "Self",
+    "ticker": "CI",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "The Campbell's Company - Common Stock",
+    "owner": "Self",
+    "ticker": "CPB",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Textron Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "TXT",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Texas Instruments Incorporated - Common Stock",
+    "owner": "Self",
+    "ticker": "TXN",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Tesla, Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "TSLA",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Teradyne, Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "TER",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$50,001 - $100,000",
+    "asset": "Teledyne Technologies Incorporated Common Stock",
+    "owner": "Self",
+    "ticker": "TDY",
+    "trade_date": "2026-03-27",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Tapestry, Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "TPR",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Take-Two Interactive Software, Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "TTWO",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "T-Mobile US, Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "TMUS",
+    "trade_date": "2026-03-27",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Synopsys, Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "SNPS",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Synchrony Financial Common Stock",
+    "owner": "Self",
+    "ticker": "SYF",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Stryker Corporation Common Stock",
+    "owner": "Self",
+    "ticker": "SYK",
+    "trade_date": "2026-03-27",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Steel Dynamics, Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "STLD",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Starbucks Corporation - Common Stock",
+    "owner": "Self",
+    "ticker": "SBUX",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Solventum Corporation Common Stock",
+    "owner": "Self",
+    "ticker": "SOLV",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Snap-On Incorporated Common Stock",
+    "owner": "Self",
+    "ticker": "SNA",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "The J.M. Smucker Company Common Stock",
+    "owner": "Self",
+    "ticker": "SJM",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Skyworks Solutions, Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "SWKS",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Simon Property Group, Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "SPG",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "ServiceNow, Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "NOW",
+    "trade_date": "2026-03-27",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Seagate Technology Holdings PLC - Ordinary Shares (Ireland)",
+    "owner": "Self",
+    "ticker": "STX",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Charles Schwab Corporation (The) Common Stock",
+    "owner": "Self",
+    "ticker": "SCHW",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Sandisk Corporation - Common Stock When-Issued",
+    "owner": "Self",
+    "ticker": "SNDK",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Salesforce, Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "CRM",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "S&P Global Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "SPGI",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "RTX Corporation Common Stock",
+    "owner": "Self",
+    "ticker": "RTX",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Royal Caribbean Cruises Ltd. Common Stock",
+    "owner": "Self",
+    "ticker": "RCL",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Robinhood Markets, Inc. - Class A Common Stock",
+    "owner": "Self",
+    "ticker": "HOOD",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "ResMed Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "RMD",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Republic Services, Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "RSG",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Regeneron Pharmaceuticals, Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "REGN",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Regency Centers Corporation - Common Stock",
+    "owner": "Self",
+    "ticker": "REG",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Realty Income Corporation Common Stock",
+    "owner": "Self",
+    "ticker": "O",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Quest Diagnostics Incorporated Common Stock",
+    "owner": "Self",
+    "ticker": "DGX",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Quanta Services, Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "PWR",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "QUALCOMM Incorporated - Common Stock",
+    "owner": "Self",
+    "ticker": "QCOM",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Qnity Electronics, Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "Q",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Public Storage Common Stock",
+    "owner": "Self",
+    "ticker": "PSA",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "PTC Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "PTC",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Prudential Financial, Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "PRU",
+    "trade_date": "2026-03-27",
+    "type": "Sale"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Progressive Corporation (The) Common Stock",
+    "owner": "Self",
+    "ticker": "PGR",
+    "trade_date": "2026-03-27",
+    "type": "Sale"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Procter & Gamble Company (The) Common Stock",
+    "owner": "Self",
+    "ticker": "PG",
+    "trade_date": "2026-03-27",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Principal Financial Group Inc - Common Stock",
+    "owner": "Self",
+    "ticker": "PFG",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Pool Corporation - Common Stock",
+    "owner": "Self",
+    "ticker": "POOL",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$50,001 - $100,000",
+    "asset": "PNC Financial Services Group, Inc. (The) Common Stock",
+    "owner": "Self",
+    "ticker": "PNC",
+    "trade_date": "2026-03-27",
+    "type": "Sale"
+   },
+   {
+    "amount": "$50,001 - $100,000",
+    "asset": "Phillips 66 Common Stock",
+    "owner": "Self",
+    "ticker": "PSX",
+    "trade_date": "2026-03-27",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Philip Morris International Inc Common Stock",
+    "owner": "Self",
+    "ticker": "PM",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "PepsiCo, Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "PEP",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "PayPal Holdings, Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "PYPL",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Paychex, Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "PAYX",
+    "trade_date": "2026-03-27",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Parker-Hannifin Corporation Common Stock",
+    "owner": "Self",
+    "ticker": "PH",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Palo Alto Networks, Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "PANW",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Coca-Cola Europacific Partners plc - Ordinary Shares",
+    "owner": "Self",
+    "ticker": "CCEP",
+    "trade_date": "2026-03-30",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Palantir Technologies Inc. - Class A Common Stock",
+    "owner": "Self",
+    "ticker": "PLTR",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Ciena Corporation Common Stock",
+    "owner": "Self",
+    "ticker": "CIEN",
+    "trade_date": "2026-03-30",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "PACCAR Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "PCAR",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Check Point Software Technologies Ltd. - Ordinary Shares",
+    "owner": "Self",
+    "ticker": "CHKP",
+    "trade_date": "2026-03-30",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Otis Worldwide Corporation Common Stock",
+    "owner": "Self",
+    "ticker": "OTIS",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Oracle Corporation Common Stock",
+    "owner": "Self",
+    "ticker": "ORCL",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Omnicom Group Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "OMC",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "O'Reilly Automotive, Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "ORLY",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "NXP Semiconductors N.V. - Common Stock",
+    "owner": "Self",
+    "ticker": "NXPI",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$50,001 - $100,000",
+    "asset": "NVIDIA Corporation - Common Stock",
+    "owner": "Self",
+    "ticker": "NVDA",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Nucor Corporation Common Stock",
+    "owner": "Self",
+    "ticker": "NUE",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Northrop Grumman Corporation Common Stock",
+    "owner": "Self",
+    "ticker": "NOC",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Norfolk Southern Corporation Common Stock",
+    "owner": "Self",
+    "ticker": "NSC",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Nike, Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "NKE",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "British American Tobacco Industries, p.l.c. Common Stock ADR",
+    "owner": "Self",
+    "ticker": "BTI",
+    "trade_date": "2026-03-30",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Banco Santander, S.A. Sponsored ADR (Spain)",
+    "owner": "Self",
+    "ticker": "SAN",
+    "trade_date": "2026-03-30",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Banco Bilbao Vizcaya Argentaria S.A. Common Stock",
+    "owner": "Self",
+    "ticker": "BBVA",
+    "trade_date": "2026-03-30",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$50,001 - $100,000",
+    "asset": "NextEra Energy, Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "NEE",
+    "trade_date": "2026-03-27",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Newmont Corporation",
+    "owner": "Self",
+    "ticker": "NEM",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Netflix, Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "NFLX",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$50,001 - $100,000",
+    "asset": "Nasdaq, Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "NDAQ",
+    "trade_date": "2026-03-27",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "MSCI Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "MSCI",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Motorola Solutions, Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "MSI",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Mosaic Company (The) Common Stock",
+    "owner": "Self",
+    "ticker": "MOS",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "AstraZeneca PLC Ordinary Shares",
+    "owner": "Self",
+    "ticker": "AZN",
+    "trade_date": "2026-03-30",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Morgan Stanley Common Stock",
+    "owner": "Self",
+    "ticker": "MS",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Mondelez International, Inc. - Class A Common Stock",
+    "owner": "Self",
+    "ticker": "MDLZ",
+    "trade_date": "2026-03-27",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Molson Coors Beverage Company Class B Common Stock",
+    "owner": "Self",
+    "ticker": "TAP",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Mid-America Apartment Communities, Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "MAA",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$50,001 - $100,000",
+    "asset": "ASML Holding N.V. - New York Registry Shares",
+    "owner": "Self",
+    "ticker": "ASML",
+    "trade_date": "2026-03-30",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Microsoft Corporation - Common Stock",
+    "owner": "Self",
+    "ticker": "MSFT",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Micron Technology, Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "MU",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Microchip Technology Incorporated - Common Stock",
+    "owner": "Self",
+    "ticker": "MCHP",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "argenx SE - American Depositary Shares",
+    "owner": "Self",
+    "ticker": "ARGX",
+    "trade_date": "2026-03-30",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "MGM Resorts International Common Stock",
+    "owner": "Self",
+    "ticker": "MGM",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Arcelor Mittal NY Registry Shares NEW",
+    "owner": "Self",
+    "ticker": "MT",
+    "trade_date": "2026-03-30",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "MetLife, Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "MET",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Apple Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "AAPL",
+    "trade_date": "2026-03-30",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Meta Platforms, Inc. - Class A Common Stock",
+    "owner": "Self",
+    "ticker": "META",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Merck & Company, Inc. Common Stock (new)",
+    "owner": "Self",
+    "ticker": "MRK",
+    "trade_date": "2026-03-27",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Medtronic plc. Ordinary Shares",
+    "owner": "Self",
+    "ticker": "MDT",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Anheuser-Busch Inbev SA Sponsored ADR (Belgium)",
+    "owner": "Self",
+    "ticker": "BUD",
+    "trade_date": "2026-03-30",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "McKesson Corporation Common Stock",
+    "owner": "Self",
+    "ticker": "MCK",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "McDonald's Corporation Common Stock",
+    "owner": "Self",
+    "ticker": "MCD",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Mastercard Incorporated Common Stock",
+    "owner": "Self",
+    "ticker": "MA",
+    "trade_date": "2026-03-27",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Marsh Common Stock",
+    "owner": "Self",
+    "ticker": "MRSH",
+    "trade_date": "2026-03-27",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Marriott International - Class A Common Stock",
+    "owner": "Self",
+    "ticker": "MAR",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "LyondellBasell Industries NV Ordinary Shares Class A (Netherlands)",
+    "owner": "Self",
+    "ticker": "LYB",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Alphabet Inc. - Class C Capital Stock",
+    "owner": "Self",
+    "ticker": "GOOG",
+    "trade_date": "2026-03-30",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Lumentum Holdings Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "LITE",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Lowe's Companies, Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "LOW",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Lockheed Martin Corporation Common Stock",
+    "owner": "Self",
+    "ticker": "LMT",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Live Nation Entertainment, Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "LYV",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Alcon Inc. Ordinary Shares",
+    "owner": "Self",
+    "ticker": "ALC",
+    "trade_date": "2026-03-30",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Linde plc - Ordinary Shares",
+    "owner": "Self",
+    "ticker": "LIN",
+    "trade_date": "2026-03-27",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Eli Lilly and Company Common Stock",
+    "owner": "Self",
+    "ticker": "LLY",
+    "trade_date": "2026-03-27",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Lennar Corporation Class A Common Stock",
+    "owner": "Self",
+    "ticker": "LEN",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Leidos Holdings, Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "LDOS",
+    "trade_date": "2026-03-27",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Lam Research Corporation - Common Stock",
+    "owner": "Self",
+    "ticker": "LRCX",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Labcorp Holdings Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "LH",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "L3Harris Technologies, Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "LHX",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "The Kraft Heinz Company - Common Stock",
+    "owner": "Self",
+    "ticker": "KHC",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "KLA Corporation - Common Stock",
+    "owner": "Self",
+    "ticker": "KLAC",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "KKR & Co. Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "KKR",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Kinder Morgan, Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "KMI",
+    "trade_date": "2026-03-27",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Kimco Realty Corporation (HC) Common Stock",
+    "owner": "Self",
+    "ticker": "KIM",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "KeyCorp Common Stock",
+    "owner": "Self",
+    "ticker": "KEY",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Keurig Dr Pepper Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "KDP",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Kenvue Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "KVUE",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "JP Morgan Chase & Co. Common Stock",
+    "owner": "Self",
+    "ticker": "JPM",
+    "trade_date": "2026-03-27",
+    "type": "Sale"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Johnson & Johnson Common Stock",
+    "owner": "Self",
+    "ticker": "JNJ",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Invitation Homes Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "INVH",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Intuitive Surgical, Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "ISRG",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Intuit Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "INTU",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "International Business Machines Corporation Common Stock",
+    "owner": "Self",
+    "ticker": "IBM",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Intercontinental Exchange Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "ICE",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Intel Corporation - Common Stock",
+    "owner": "Self",
+    "ticker": "INTC",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Huntington Bancshares Incorporated - Common Stock",
+    "owner": "Self",
+    "ticker": "HBAN",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Humana Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "HUM",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Hubbell Inc Common Stock",
+    "owner": "Self",
+    "ticker": "HUBB",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "HP Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "HPQ",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Howmet Aerospace Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "HWM",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Honeywell International Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "HON",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Home Depot, Inc. (The) Common Stock",
+    "owner": "Self",
+    "ticker": "HD",
+    "trade_date": "2026-03-27",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Hilton Worldwide Holdings Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "HLT",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Hewlett Packard Enterprise Company Common Stock",
+    "owner": "Self",
+    "ticker": "HPE",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "The Hershey Company Common Stock",
+    "owner": "Self",
+    "ticker": "HSY",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Healthpeak Properties, Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "DOC",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "HCA Healthcare, Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "HCA",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Hasbro, Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "HAS",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "The Hartford Insurance Group, Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "HIG",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Goldman Sachs Group, Inc. (The) Common Stock",
+    "owner": "Self",
+    "ticker": "GS",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "GoDaddy Inc. Class A Common Stock",
+    "owner": "Self",
+    "ticker": "GDDY",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Globe Life Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "GL",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Global Payments Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "GPN",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Gilead Sciences, Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "GILD",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Genuine Parts Company Common Stock",
+    "owner": "Self",
+    "ticker": "GPC",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "General Mills, Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "GIS",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "General Dynamics Corporation Common Stock",
+    "owner": "Self",
+    "ticker": "GD",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "General Motors Company Common Stock",
+    "owner": "Self",
+    "ticker": "GM",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Gen Digital Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "GEN",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "GE Vernova Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "GEV",
+    "trade_date": "2026-03-27",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "GE HealthCare Technologies Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "GEHC",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "GE Aerospace Common Stock",
+    "owner": "Self",
+    "ticker": "GE",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Arthur J. Gallagher & Co. Common Stock",
+    "owner": "Self",
+    "ticker": "AJG",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Freeport-McMoRan, Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "FCX",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Franklin Resources, Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "BEN",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Fox Corporation - Class A Common Stock",
+    "owner": "Self",
+    "ticker": "FOXA",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Fortive Corporation Common Stock",
+    "owner": "Self",
+    "ticker": "FTV",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Fortinet, Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "FTNT",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Ford Motor Company Common Stock",
+    "owner": "Self",
+    "ticker": "F",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Fiserv, Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "FISV",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "First Solar, Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "FSLR",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Fidelity National Information Services, Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "FIS",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "FedEx Corporation Common Stock",
+    "owner": "Self",
+    "ticker": "FDX",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Federal Realty Investment Trust Common Stock",
+    "owner": "Self",
+    "ticker": "FRT",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Fair Isaac Corporation Common Stock",
+    "owner": "Self",
+    "ticker": "FICO",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "F5, Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "FFIV",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Exxon Mobil Corporation Common Stock",
+    "owner": "Self",
+    "ticker": "XOM",
+    "trade_date": "2026-03-27",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Expeditors International of Washington, Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "EXPD",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Expedia Group, Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "EXPE",
+    "trade_date": "2026-03-27",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Everest Group, Ltd. Common Stock",
+    "owner": "Self",
+    "ticker": "EG",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Essex Property Trust, Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "ESS",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Emerson Electric Company Common Stock",
+    "owner": "Self",
+    "ticker": "EMR",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "EMCOR Group, Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "EME",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Elevance Health, Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "ELV",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Electronic Arts Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "EA",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Edwards Lifesciences Corporation Common Stock",
+    "owner": "Self",
+    "ticker": "EW",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "eBay Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "EBAY",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Eaton Corporation, PLC Ordinary Shares",
+    "owner": "Self",
+    "ticker": "ETN",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Duke Energy Corporation (Holding Company) Common Stock",
+    "owner": "Self",
+    "ticker": "DUK",
+    "trade_date": "2026-03-27",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Dow Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "DOW",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Dover Corporation Common Stock",
+    "owner": "Self",
+    "ticker": "DOV",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "DoorDash, Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "DASH",
+    "trade_date": "2026-03-27",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Domino's Pizza Inc - Common Stock",
+    "owner": "Self",
+    "ticker": "DPZ",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Digital Realty Trust, Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "DLR",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Dell Technologies Inc. Class C Common Stock",
+    "owner": "Self",
+    "ticker": "DELL",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Deere & Company Common Stock",
+    "owner": "Self",
+    "ticker": "DE",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Darden Restaurants, Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "DRI",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Danaher Corporation Common Stock",
+    "owner": "Self",
+    "ticker": "DHR",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "CVS Health Corporation Common Stock",
+    "owner": "Self",
+    "ticker": "CVS",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "CSX Corporation - Common Stock",
+    "owner": "Self",
+    "ticker": "CSX",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Crown Castle Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "CCI",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "CrowdStrike Holdings, Inc. - Class A Common Stock",
+    "owner": "Self",
+    "ticker": "CRWD",
+    "trade_date": "2026-03-27",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Costco Wholesale Corporation - Common Stock",
+    "owner": "Self",
+    "ticker": "COST",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Corteva, Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "CTVA",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$100,001 - $250,000",
+    "asset": "Corning Incorporated Common Stock",
+    "owner": "Self",
+    "ticker": "GLW",
+    "trade_date": "2026-03-27",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Copart, Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "CPRT",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Constellation Brands, Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "STZ",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "ConAgra Brands, Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "CAG",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Comfort Systems USA, Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "FIX",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Comcast Corporation - Class A Common Stock",
+    "owner": "Self",
+    "ticker": "CMCSA",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Coinbase Global, Inc. - Class A Common Stock",
+    "owner": "Self",
+    "ticker": "COIN",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Cognizant Technology Solutions Corporation - Class A Common Stock",
+    "owner": "Self",
+    "ticker": "CTSH",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Coca-Cola Company (The) Common Stock",
+    "owner": "Self",
+    "ticker": "KO",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "CME Group Inc. - Class A Common Stock",
+    "owner": "Self",
+    "ticker": "CME",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Citigroup, Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "C",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Cisco Systems, Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "CSCO",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Ciena Corporation Common Stock",
+    "owner": "Self",
+    "ticker": "CIEN",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Chubb Limited Common Stock",
+    "owner": "Self",
+    "ticker": "CB",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Chevron Corporation Common Stock",
+    "owner": "Self",
+    "ticker": "CVX",
+    "trade_date": "2026-03-27",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Charter Communications, Inc. - Class A Common Stock",
+    "owner": "Self",
+    "ticker": "CHTR",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "CF Industries Holdings, Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "CF",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Cencora, Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "COR",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Cboe Global Markets, Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "CBOE",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Carnival Corporation Ltd. Common Shares",
+    "owner": "Self",
+    "ticker": "CCL",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Cardinal Health, Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "CAH",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Capital One Financial Corporation Common Stock",
+    "owner": "Self",
+    "ticker": "COF",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Camden Property Trust Common Stock",
+    "owner": "Self",
+    "ticker": "CPT",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Broadcom Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "AVGO",
+    "trade_date": "2026-03-27",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Bristol-Myers Squibb Company Common Stock",
+    "owner": "Self",
+    "ticker": "BMY",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Boston Scientific Corporation Common Stock",
+    "owner": "Self",
+    "ticker": "BSX",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Booking Holdings Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "BKNG",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Boeing Company (The) Common Stock",
+    "owner": "Self",
+    "ticker": "BA",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Blackstone Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "BX",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Biogen Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "BIIB",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Best Buy Co., Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "BBY",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$50,001 - $100,000",
+    "asset": "Berkshire Hathaway Inc. New Common Stock",
+    "owner": "Self",
+    "ticker": "BRK.B",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Becton, Dickinson and Company Common Stock",
+    "owner": "Self",
+    "ticker": "BDX",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Bank of America Corporation Common Stock",
+    "owner": "Self",
+    "ticker": "BAC",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Axon Enterprise, Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "AXON",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "AvalonBay Communities, Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "AVB",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "AutoZone, Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "AZO",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Automatic Data Processing, Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "ADP",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Autodesk, Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "ADSK",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "AT&T Inc.",
+    "owner": "Self",
+    "ticker": "T",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Arista Networks, Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "ANET",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Arch Capital Group Ltd. - Common Stock",
+    "owner": "Self",
+    "ticker": "ACGL",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Applovin Corporation - Class A Common Stock",
+    "owner": "Self",
+    "ticker": "APP",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Applied Materials, Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "AMAT",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$250,001 - $500,000",
+    "asset": "Apple Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "AAPL",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Apollo Global Management, Inc. (New) Common Stock",
+    "owner": "Self",
+    "ticker": "APO",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Aon plc Class A Ordinary Shares (Ireland)",
+    "owner": "Self",
+    "ticker": "AON",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Analog Devices, Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "ADI",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Amphenol Corporation Common Stock",
+    "owner": "Self",
+    "ticker": "APH",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Amgen Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "AMGN",
+    "trade_date": "2026-03-27",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "AMETEK, Inc.",
+    "owner": "Self",
+    "ticker": "AME",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Ameriprise Financial, Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "AMP",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "American Tower Corporation (REIT) Common Stock",
+    "owner": "Self",
+    "ticker": "AMT",
+    "trade_date": "2026-03-27",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "American International Group, Inc. New Common Stock",
+    "owner": "Self",
+    "ticker": "AIG",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "American Express Company Common Stock",
+    "owner": "Self",
+    "ticker": "AXP",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Amcor plc Ordinary Shares",
+    "owner": "Self",
+    "ticker": "AMCR",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Amazon.com, Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "AMZN",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Altria Group, Inc.",
+    "owner": "Self",
+    "ticker": "MO",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$50,001 - $100,000",
+    "asset": "Alphabet Inc. - Class C Capital Stock",
+    "owner": "Self",
+    "ticker": "GOOG",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Allstate Corporation (The) Common Stock",
+    "owner": "Self",
+    "ticker": "ALL",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Akamai Technologies, Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "AKAM",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Airbnb, Inc. - Class A Common Stock",
+    "owner": "Self",
+    "ticker": "ABNB",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Air Products and Chemicals, Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "APD",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "AFLAC Incorporated Common Stock",
+    "owner": "Self",
+    "ticker": "AFL",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "AECOM Common Stock",
+    "owner": "Self",
+    "ticker": "ACM",
+    "trade_date": "2026-03-27",
+    "type": "Sale"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Advanced Micro Devices, Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "AMD",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Adobe Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "ADBE",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Accenture plc Class A Ordinary Shares (Ireland)",
+    "owner": "Self",
+    "ticker": "ACN",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "AbbVie Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "ABBV",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Abbott Laboratories Common Stock",
+    "owner": "Self",
+    "ticker": "ABT",
+    "trade_date": "2026-03-27",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "3M Company Common Stock",
+    "owner": "Self",
+    "ticker": "MMM",
+    "trade_date": "2026-03-27",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Solstice Advanced Materials Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "SOLS",
+    "trade_date": "2026-03-24",
+    "type": "Sale"
+   },
+   {
+    "amount": "$50,001 - $100,000",
+    "asset": "Pfizer, Inc. Common Stock",
+    "owner": "Self",
+    "ticker": "PFE",
+    "trade_date": "2026-03-24",
+    "type": "Sale"
+   },
+   {
+    "amount": "$50,001 - $100,000",
+    "asset": "Honeywell International Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "HON",
+    "trade_date": "2026-03-24",
+    "type": "Sale"
+   },
+   {
+    "amount": "$50,001 - $100,000",
+    "asset": "Home Depot, Inc. (The) Common Stock",
+    "owner": "Self",
+    "ticker": "HD",
+    "trade_date": "2026-03-24",
+    "type": "Sale"
+   },
+   {
+    "amount": "$50,001 - $100,000",
+    "asset": "Ferrari N.V. Common Shares",
+    "owner": "Self",
+    "ticker": "RACE",
+    "trade_date": "2026-03-24",
+    "type": "Sale"
+   },
+   {
+    "amount": "$50,001 - $100,000",
+    "asset": "FedEx Corporation Common Stock",
+    "owner": "Self",
+    "ticker": "FDX",
+    "trade_date": "2026-03-24",
+    "type": "Sale"
+   },
+   {
+    "amount": "$50,001 - $100,000",
+    "asset": "Devon Energy Corporation Common Stock",
+    "owner": "Self",
+    "ticker": "DVN",
+    "trade_date": "2026-03-24",
+    "type": "Sale"
+   }
+  ],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/fda235b3-bad7-4637-8fa1-053f354d929c/",
+  "v": 2
+ },
+ "ff0b0573-2809-40ae-8197-4b26648e9027": {
+  "amendment": false,
+  "doc": "ff0b0573-2809-40ae-8197-4b26648e9027",
+  "filed": "2026-06-26",
+  "first": "David H",
+  "last": "McCormick",
+  "office": "McCormick, David H. (Senator)",
+  "paper": false,
+  "readable": true,
+  "trades": [],
+  "url": "https://efdsearch.senate.gov/search/view/ptr/ff0b0573-2809-40ae-8197-4b26648e9027/",
+  "v": 2
+ }
+}

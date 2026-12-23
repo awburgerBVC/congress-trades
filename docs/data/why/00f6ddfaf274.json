@@ -1,0 +1,178 @@
+{
+ "amounts": [
+  {
+   "amount": "$100,001 - $250,000",
+   "owner": "Self"
+  }
+ ],
+ "analysis": {
+  "caveats": "Disclosures give only dollar ranges, so share count, proceeds, cost basis and the fraction of the position sold are unknown. Reports can be filed up to 45 days late, and this one was filed at the 45-day mark. I relied on news and tracker summaries and did not directly review the House Clerk PDFs. The annual holding value reflects the 2025 reporting period, not the position on Nov. 6. The stock is about 4% above the trade-date close as of Dec. 21, although it traded lower for part of November. Price moves after a sale do not show what the seller knew or intended.",
+  "committee_relevance": "Limited and indirect. The House Judiciary Committee has jurisdiction over antitrust, which matters for Amazon in general, and Foreign Affairs can touch on technology and trade policy. The FTC case is a public court proceeding, not a committee matter. I did not establish his subcommittee assignments or find any Amazon-specific hearing or briefing near the trade date, and my search of committee activity was not exhaustive. The January 6 subcommittee has no evident link to Amazon.",
+  "likely_reasons": [
+   {
+    "confidence": "medium",
+    "evidence": "Documented: in May 2025 his spokesperson said all his trades are managed by a third-party advisor and he is not involved. The sales were in Morgan Stanley accounts. Limit: the statement predates this trade, and I did not verify the account's discretionary terms.",
+    "reason": "Trade made by an outside financial advisor, not chosen by the member"
+   },
+   {
+    "confidence": "medium",
+    "evidence": "Documented: a third-party summary of the 2025 annual disclosure (filed Aug. 2026) lists AMZN at $250K-$500K in Morgan Stanley Active Assets (2), and it appears among the largest listed assets. Inference: a $100K-$250K partial sale would be a meaningful trim that lowers concentration risk. The exact fraction sold is unknown.",
+    "reason": "Reducing a concentrated single-stock position"
+   },
+   {
+    "confidence": "medium",
+    "evidence": "Documented: the report lists 37 transactions on Nov. 6, 20, 25 and 27. Nov. 6 included buys of GOOG, AXP, BRK.B, HCA and MNST, and sales of AVGO, AMAT, CRM, UNH, LUMN and HONA. Most were small, so the large Amazon sale stands out in size.",
+    "reason": "Part of a broader rebalancing"
+   },
+   {
+    "confidence": "low",
+    "evidence": "Documented: AMZN rose 6.1% on Nov. 4, and there was public concern about heavy AI capital spending and negative free cash flow. Speculation: the advisor may have sold into strength. Buying Alphabet, another heavy AI spender, the same day weakens a pure AI-risk explanation. Tax motives or personal cash needs cannot be assessed without cost basis or other information.",
+    "reason": "Taking gains or reducing AI-spending risk after a rally (speculative)"
+   }
+  ],
+  "pattern": "Earlier AMZN activity I found consists of small purchases ($1,001-$15,000 each) in July 2024, November 2024 and April 2025. Trackers differ in what they capture. This is the first large AMZN sale I found. The small purchases do not appear to account for the $250K-$500K holding, and I don't know how it was acquired. His filings show frequent, diversified trading across many stocks, often in small amounts and across several accounts.",
+  "sources": [
+   {
+    "title": "Investing.com: Jared Moskowitz reports Amazon stock sale of $100,001-$250,000",
+    "url": "https://www.investing.com/news/company-news/jared-moskowitz-reports-amazon-stock-sale-of-100001250000-93CH-5100999"
+   },
+   {
+    "title": "Investing.com UK: same report with other Nov. 6 transactions",
+    "url": "https://uk.investing.com/news/stock-market-news/jared-moskowitz-reports-amazon-stock-sale-of-100001250000-93CH-5049491"
+   },
+   {
+    "title": "Broward.us: Moskowitz was buying and selling stocks (spokesperson statement)",
+    "url": "https://broward.us/2025/05/27/as-markets-gyrated-due-to-trump-tariff-moves-congressman-jared-moskowitz-was-buying-and-selling-stocks/"
+   },
+   {
+    "title": "WhoFundsMyRep: Jared Moskowitz net worth (2025 annual disclosure)",
+    "url": "https://whofundsmyrep.com/rep/jared-moskowitz/net-worth"
+   },
+   {
+    "title": "Capitol Trades: AMZN purchase on 2024-11-08",
+    "url": "https://www.capitoltrades.com/trades/20003780057"
+   },
+   {
+    "title": "MarketBeat: Moskowitz AMZN purchase, Nov. 2024",
+    "url": "https://www.marketbeat.com/instant-alerts/amazoncom-nasdaqamzn-stock-acquired-rep-jared-moskowitz-2024-12-10/"
+   },
+   {
+    "title": "AlphaYou: Moskowitz AMZN trades",
+    "url": "https://alphayou.net/politicians/jared-moskowitz/amzn"
+   },
+   {
+    "title": "PromtFinance: Amazon rises 6.1% on Nov. 4",
+    "url": "https://www.promtfinance.com/news/amzn-amazon-com-rises-6-1-as-sector-wide-gains-and-post-election-optimism-l-20261104/"
+   },
+   {
+    "title": "Gotrade: Amazon falls 2.2% as tech stocks slide (Nov. 5)",
+    "url": "https://www.heygotrade.com/en/news/amazon-amzn-stock-news-november-6-2026/"
+   },
+   {
+    "title": "Atlas.ML: NASDAQ market wrap, Nov. 6, 2026",
+    "url": "https://encyclopediaofstocks.substack.com/p/nasdaq-market-wrap-november-6-2026"
+   },
+   {
+    "title": "Timothy Sykes: Amazon AWS and AI momentum (Q3 figures)",
+    "url": "https://www.timothysykes.com/news/amazoncom-inc-amzn-news-2026_11_05/"
+   },
+   {
+    "title": "DefenseWorld: Amazon shares sold by Rep. Moskowitz (Q3 report date)",
+    "url": "https://www.defenseworld.net/2026/12/23/amazon-com-nasdaqamzn-shares-sold-by-rep-jared-moskowitz-2.html"
+   },
+   {
+    "title": "Gotrade: Amazon falls after Anthropic IPO debut",
+    "url": "https://www.heygotrade.com/en/news/amazon-amzn-stock-news-november-20-2026/"
+   },
+   {
+    "title": "TradingKey: Amazon after Bernstein cloud warning",
+    "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262323357-amazon-stock-holds-235-98-bernstein-cloud-warning-247-46-caps-rebound-november-26-2026-tradingkey"
+   },
+   {
+    "title": "TopDisputes: FTC v. Amazon status and timeline",
+    "url": "https://topdisputes.com/disputes/ftc-v-amazon"
+   }
+  ],
+  "summary": "On Nov. 6, 2026, Rep. Moskowitz reported a $100,001-$250,000 partial sale of Amazon, plus a second $1,001-$15,000 partial sale. The most plausible explanation is that an outside advisor trimmed an unusually large position during a broader set of portfolio trades. This is an inference, and I found no evidence linking the sale to his committee work or to non-public information.",
+  "timeline": [
+   {
+    "date": "2024-11-08",
+    "event": "Small AMZN purchase ($1K-$15K) reported for a child, with a MarketBeat report also showing a purchase in Active Assets (1)"
+   },
+   {
+    "date": "2025-04-07",
+    "event": "AMZN purchase of $1,001-$15,000 (Self)"
+   },
+   {
+    "date": "2025-05-27",
+    "event": "Published report quotes his spokesperson saying an outside advisor manages all his trades"
+   },
+   {
+    "date": "2026-08-13",
+    "event": "2025 annual disclosure filed; lists AMZN at $250K-$500K in Active Assets (2)"
+   },
+   {
+    "date": "2026-10-09",
+    "event": "Judge denies Amazon's request to delay the FTC antitrust trial, set for March 29, 2027"
+   },
+   {
+    "date": "2026-10-29",
+    "event": "Amazon reports Q3 results, with AWS growth of about 39% and heavy capital spending"
+   },
+   {
+    "date": "2026-11-04",
+    "event": "AMZN rises 6.1% to $266.03"
+   },
+   {
+    "date": "2026-11-05",
+    "event": "AMZN falls 2.2% in a broad tech selloff; Uber Eats deal for Prime members announced"
+   },
+   {
+    "date": "2026-11-06",
+    "event": "Two partial AMZN sales reported; stock closes at $259.30"
+   },
+   {
+    "date": "2026-11-19",
+    "event": "AMZN falls 3.9% on the day Anthropic, in which Amazon holds a stake, debuts on Nasdaq"
+   },
+   {
+    "date": "2026-11-25",
+    "event": "AMZN falls 3.1% to $244.43 after a Bernstein note on slowing cloud usage"
+   },
+   {
+    "date": "2026-12-21",
+    "event": "Periodic transaction report signed and filed, 45 days after the trade"
+   }
+  ]
+ },
+ "generated": "2026-12-23",
+ "id": "00f6ddfaf274",
+ "model": "claude-sonnet-5-6",
+ "price_context": {
+  "close_on_trade_date": 259.3,
+  "latest_close": 269.62,
+  "latest_date": "2026-12-21",
+  "pct_30d_before_trade": -0.2,
+  "pct_since_trade": 4.0
+ },
+ "searches": 8,
+ "trade": {
+  "asset": "Amazon.com, Inc. - Common Stock",
+  "chamber": "House",
+  "committees": [
+   "House Committee on Foreign Affairs",
+   "House Committee on the Judiciary",
+   "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+  ],
+  "filed": "2026-12-21",
+  "location": "FL-23",
+  "name": "Jared Moskowitz",
+  "party": "D",
+  "role": null,
+  "ticker": "AMZN",
+  "title": "Representative",
+  "trade_date": "2026-11-06",
+  "type": "Sale (partial)",
+  "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf"
+ }
+}

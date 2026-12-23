@@ -1,0 +1,169 @@
+{
+ "amounts": [
+  {
+   "amount": "$100,001 - $250,000",
+   "owner": "Child"
+  }
+ ],
+ "analysis": {
+  "caveats": "Disclosures give only dollar ranges, so share count, cost basis, gain or loss, and whether the position was fully closed are not certain. Reports can be filed up to 45 days late, and this one was filed in 15. The filing does not identify the child, account manager or reason for the sale. I did not find a statement from her office. Much of the trade history comes from third-party trackers that differ in their totals, and I did not read the full official PDF. Tax-loss selling, a tuition or other cash need, and a transfer to diversified funds cannot be ruled out or confirmed. Nothing found indicates wrongdoing.",
+  "committee_relevance": "Indirect at most. She sits on House Science, Space, and Technology and House Agriculture. From general background not verified in this research, the Science committee oversees NIST, which has a role in CHIPS semiconductor programs, and Entegris has been a CHIPS funding recipient. I found no hearing, briefing or action near August 25 that ties to this sale. One tracker matched the date to an August 26 bulk-power executive order, but labeled it only a broad sector match. That is not evidence of any connection.",
+  "likely_reasons": [
+   {
+    "confidence": "high",
+    "evidence": "Filing 20035408 shows same-day sales across industrials, business services, health care, consumer, materials and semiconductors, including BRO, EME, HUBB, ITT, NDAQ, PAYX, STE, WAB and ENTG. The account had been making small purchases in some names days earlier, then sold much larger amounts on August 25. Trackers I checked showed no later trades, though they may be incomplete or out of date.",
+    "reason": "Account-wide liquidation or restructuring (inference)"
+   },
+   {
+    "confidence": "medium",
+    "evidence": "A Substack post by what appears to be a political opponent's side quotes her disclosures as saying a third party has discretion to trade on her behalf. It does not specifically address this child's account or the August 25 sales. The many small, frequent trades also fit active management, but the periodic report does not say who chose them.",
+    "reason": "A third-party manager made the decision, not the member or child (plausible, not confirmed for this trade)"
+   },
+   {
+    "confidence": "low",
+    "evidence": "Maryland Bay News reports she cosponsored a bill barring members, spouses and dependent children from owning or trading individual stocks, and her trading had drawn criticism. I found nothing linking the August 25 sales to either.",
+    "reason": "Moving out of individual stocks because of ethics or political scrutiny (speculation)"
+   },
+   {
+    "confidence": "low",
+    "evidence": "ENTG fell from $163.09 on August 17 to $143.66 on August 21, and semiconductor stocks had a weak week. This does not explain the simultaneous sales in many unrelated sectors.",
+    "reason": "Reaction to semiconductor weakness or Entegris valuation (unlikely as the main driver)"
+   }
+  ],
+  "pattern": "ENTG has been traded repeatedly. One tracker counts 10 purchases and 5 sales, including a $1,001-$15,000 sale in February 2026 and small buys in May and July. The August 25 sale is far larger than those individual trades. More broadly, the member reports frequent, mostly small trades in dependent-child and joint accounts. Her 2024 annual disclosure also shows trusts for dependent children.",
+  "sources": [
+   {
+    "title": "House Periodic Transaction Report 20035408",
+    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035408.pdf"
+   },
+   {
+    "title": "Disclosure Board: 78 trades in one report",
+    "url": "https://disclosureboard.com/filing/20035408/"
+   },
+   {
+    "title": "The Distributed: April McClain Delaney trades",
+    "url": "https://thedistributed.co/politicians/april-mcclain-delaney"
+   },
+   {
+    "title": "BusinessQuant: April McClain Delaney trades",
+    "url": "https://businessquant.com/congress-trades/politicians/april-mcclain-delaney-m001232"
+   },
+   {
+    "title": "Shikshan Nivesh: April McClain Delaney trades",
+    "url": "https://shikshannivesh.com/congress/april-mcclain-delaney"
+   },
+   {
+    "title": "MarketBeat: February 2026 ENTG sale",
+    "url": "https://www.marketbeat.com/instant-alerts/rep-april-mcclain-delaney-sells-entegris-inc-nasdaqentg-stock-2026-03-12/"
+   },
+   {
+    "title": "MarketBeat: May 2026 ENTG purchase",
+    "url": "https://www.marketbeat.com/instant-alerts/entegris-nasdaqentg-stock-acquired-rep-april-mcclain-delaney-2026-06-09/"
+   },
+   {
+    "title": "2024 Financial Disclosure Report",
+    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2024/10066122.pdf"
+   },
+   {
+    "title": "Maryland Bay News: Delaney family account trading",
+    "url": "https://mdbaynews.com/2026/09/12/april-mcclain-delaney-dependent-child-stock-trades-congress-ban/"
+   },
+   {
+    "title": "Substack (ethanformd): The Delaney Family Business",
+    "url": "https://ethanformd.substack.com/p/what-i-found-when-i-started-doing?triedRedirect=true"
+   },
+   {
+    "title": "Simply Wall St: Entegris Q2 2026 results",
+    "url": "https://simplywall.st/stocks/us/semiconductors/nasdaq-entg/entegris/news/why-entegris-entg-is-back-in-the-spotlight"
+   },
+   {
+    "title": "MarketBeat: ENTG price history",
+    "url": "https://www.marketbeat.com/stocks/NASDAQ/ENTG/chart/"
+   },
+   {
+    "title": "First Merchants: Weekly Investment Perspective, August 25, 2026",
+    "url": "https://www.firstmerchants.com/resources/learn/blogs/blog-detail/weekly-investment-perspectives/2026/08/25/weekly-investment-perspective-august-25--2026"
+   },
+   {
+    "title": "Aktie: Chip sector rebounds August 25",
+    "url": "https://aktie.com/en/articles/semiconductor-stocks-break-losing-streak-why-chip-sector-rebounds-after-7-days-of-losses-cmta1omv"
+   },
+   {
+    "title": "AlphaStreet: Entegris drops 7.2% amid sector selling",
+    "url": "https://news.alphastreet.com/entegris-drops-7-2-amid-sector-wide-selling/"
+   },
+   {
+    "title": "Signal8: April McClain Delaney",
+    "url": "https://signal8.ai/politicians/april-delaney"
+   }
+  ],
+  "summary": "This sale, from a dependent child's account, was one of roughly 30 sales across unrelated companies on August 25, 2026, many in the same $100,001-$250,000 range. The most likely explanation is an account-level decision, such as a liquidation, manager or strategy change, or cash need, though no public statement confirms which. I found nothing showing it was driven by Entegris news or committee information.",
+  "timeline": [
+   {
+    "date": "2026-05-08",
+    "event": "Small ENTG purchase ($1,001-$15,000) disclosed by the member."
+   },
+   {
+    "date": "2026-07-30",
+    "event": "Another small ENTG purchase ($1,001-$15,000)."
+   },
+   {
+    "date": "2026-08-04",
+    "event": "Entegris reported Q2 results, with sales of $883.2 million and updated guidance."
+   },
+   {
+    "date": "2026-08-17",
+    "event": "ENTG closed at $163.09."
+   },
+   {
+    "date": "2026-08-21",
+    "event": "ENTG closed at $143.66 after a week of weakness in chip stocks."
+   },
+   {
+    "date": "2026-08-25",
+    "event": "Child's account sold ENTG ($100,001-$250,000; close $138.87) along with many other holdings. Chip stocks broadly rebounded that day."
+   },
+   {
+    "date": "2026-08-28",
+    "event": "ENTG fell 7.2% to $134.84 in a sector-wide selloff with no company-specific catalyst reported."
+   },
+   {
+    "date": "2026-09-09",
+    "event": "Periodic Transaction Report 20035408 signed and filed, 15 days after the sale and within the 45-day limit."
+   },
+   {
+    "date": "2026-12-21",
+    "event": "ENTG at $156.83, about 13% above the trade-date close, so the sale missed that gain."
+   }
+  ]
+ },
+ "generated": "2026-12-23",
+ "id": "c1cc86a5917a",
+ "model": "claude-sonnet-5-6",
+ "price_context": {
+  "close_on_trade_date": 138.87,
+  "latest_close": 156.83,
+  "latest_date": "2026-12-21",
+  "pct_30d_before_trade": 7.6,
+  "pct_since_trade": 13.0
+ },
+ "searches": 8,
+ "trade": {
+  "asset": "Entegris, Inc. - Common Stock - F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New",
+  "chamber": "House",
+  "committees": [
+   "House Committee on Agriculture",
+   "House Committee on Science, Space, and Technology"
+  ],
+  "filed": "2026-09-09",
+  "location": "MD-6",
+  "name": "April McClain Delaney",
+  "party": "D",
+  "role": null,
+  "ticker": "ENTG",
+  "title": "Representative",
+  "trade_date": "2026-08-25",
+  "type": "Sale",
+  "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035408.pdf"
+ }
+}

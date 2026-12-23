@@ -1,0 +1,157 @@
+{
+ "amounts": [
+  {
+   "amount": "$100,001 - $250,000",
+   "owner": "Spouse"
+  }
+ ],
+ "analysis": {
+  "caveats": "Only dollar ranges are disclosed, so share count, cost basis, gain and the fraction of the position sold are unknown. This report was filed the same day as the trade, so the usual lag of up to 45 days did not apply. The account label for the September 22 sale and several pattern figures come from third-party trackers, and I did not open the September 22 filing itself. Trackers differ on total trade counts. Spouse ownership does not show who made the decision. The stock was 0.7% above the trade-date close as of December 21, so the sale has neither avoided a meaningful loss nor missed a meaningful gain on that measure. Nothing found indicates wrongdoing.",
+  "committee_relevance": "Sessions sits on Financial Services, whose work could in principle touch Apple's payments and financial products, and on Oversight, which has broad jurisdiction. I found no Apple-specific hearing, briefing, contract or bill tied to either committee around the trade date. My searches on this were limited, so that does not establish there was none.",
+  "likely_reasons": [
+   {
+    "confidence": "medium",
+    "evidence": "Trackers show his 2026 disclosures are all sales. On October 2 the spouse's Trust One sold Apple, Microsoft, Alphabet, Amazon, Walmart, Visa and others, and further sales in his own and spousal holdings followed later in October. The September 22 Apple sale came from a different account (IRA One per one tracker), so linking it to the later selling is an inference.",
+    "reason": "Part of a broader reduction of individual stock holdings (inference)"
+   },
+   {
+    "confidence": "medium",
+    "evidence": "Apple set an intraday record near $345 on September 22 and closed at $339.75, up 9.8% over the prior 30 days, shortly after the iPhone 18 and foldable iPhone launch. The timing fits, but nothing shows price was the trigger. Because the account is reported as an IRA, tax-loss selling is an unlikely motive.",
+    "reason": "Taking gains or trimming a large position into strength (inference)"
+   },
+   {
+    "confidence": "low",
+    "evidence": "The House passed a bill on July 22 that would bar new stock purchases and require 7-14 days' notice before sales. A Senate cloture vote failed on September 30. The bill would not have forced anyone to sell, and Sessions has publicly called a ban silly. I found nothing connecting his trades to it.",
+    "reason": "Repositioning ahead of possible congressional trading restrictions (speculation)"
+   },
+   {
+    "confidence": "low",
+    "evidence": "These are common explanations for broad sales across spousal IRA and trust accounts. I found no evidence for any specific one, or on whether the accounts are professionally managed.",
+    "reason": "Liquidity need, estate or trust planning, or an adviser's reallocation (speculation)"
+   }
+  ],
+  "pattern": "Earlier filings show Apple in the household's holdings, including a 25-share purchase in February 2022 ($1,001-$15,000) and a $360 spouse purchase in February 2024. One tracker counts 3 purchases and 39 sales across 2025-2026 filings. Its Apple entries for that period are the two sales on September 22 and October 2, 2026. The 2026 activity is heavily weighted to selling across many sectors, so the Apple sales do not look like a company-specific call.",
+  "sources": [
+   {
+    "title": "Disclosure Board: House PTR 20035499 (Sep 22 AAPL sale)",
+    "url": "https://disclosureboard.com/filing/20035499/"
+   },
+   {
+    "title": "House Clerk: Periodic Transaction Report 20035563",
+    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035563.pdf"
+   },
+   {
+    "title": "Capitol Markets: Pete Sessions tracker",
+    "url": "https://capitolmarkets.org/politicians/pete-sessions"
+   },
+   {
+    "title": "YieldTheory: Pete Sessions stock trades",
+    "url": "https://www.yieldtheory.app/politician-trades/pete-sessions"
+   },
+   {
+    "title": "HeyGoTrade: Apple stock record high as iPhone 18 cycle begins",
+    "url": "https://www.heygotrade.com/en/market-outlook/apple-stock/"
+   },
+   {
+    "title": "CNBC: Apple event 2026 live updates",
+    "url": "https://www.cnbc.com/2026/09/09/apple-event-today-live-updates.html"
+   },
+   {
+    "title": "Benzinga: Sessions calls stock trading ban silly",
+    "url": "https://www.benzinga.com/news/politics/26/11/63658174/republican-congressman-who-has-made-14-million-in-trades-says-ban-on-stock-trading-silly"
+   },
+   {
+    "title": "Rep. Steil: House passes congressional stock trading ban",
+    "url": "https://steil.house.gov/media/press-releases/house-passes-steil-s-congressional-stock-trading-ban"
+   },
+   {
+    "title": "Independent Center: Status of the stock trading ban",
+    "url": "https://www.independentcenter.org/resources/congressional-stock-trading-ban-status"
+   },
+   {
+    "title": "NBC News: House passes broader stock purchase ban",
+    "url": "https://www.nbcnews.com/politics/congress/house-passes-bill-ban-stock-purchases-lawmakers-president-president-su-rcna613818"
+   },
+   {
+    "title": "Pelosi Tracker: Sessions annual report filed 2023",
+    "url": "https://pelositracker.app/filings/b95a15e395ab68f88e4a641ce5b9e6fcc3f446b24309ce574de3825e0e646acf"
+   },
+   {
+    "title": "ShikshanNivesh: Pete Sessions stock trades",
+    "url": "https://shikshannivesh.com/congress/pete-sessions"
+   }
+  ],
+  "summary": "Sessions reported a $100,001-$250,000 sale of Apple from his spouse's account on September 22, 2026, the day the stock hit a record high, followed by a $250,001-$500,000 sale on October 2 alongside many other stocks. The most plausible reading is profit-taking or a broader move out of individual stocks, but the actual reason has not been disclosed in anything I found.",
+  "timeline": [
+   {
+    "date": "2026-07-22",
+    "event": "House passes the first version of the Stop Insider Trading Act, 232-198."
+   },
+   {
+    "date": "2026-09-01",
+    "event": "John Ternus succeeds Tim Cook as Apple CEO."
+   },
+   {
+    "date": "2026-09-09",
+    "event": "Apple unveils the iPhone 18 Pro models and the foldable iPhone Duo."
+   },
+   {
+    "date": "2026-09-14",
+    "event": "Sessions reports small AbbVie and Alphabet sales ($15,001-$50,000 each)."
+   },
+   {
+    "date": "2026-09-18",
+    "event": "iPhone 18 Pro models go on sale."
+   },
+   {
+    "date": "2026-09-22",
+    "event": "Apple hits a record intraday high near $345. The spouse sale of $100,001-$250,000 is made and disclosed the same day."
+   },
+   {
+    "date": "2026-09-30",
+    "event": "Senate cloture vote on the stock trading bill fails, 53-47."
+   },
+   {
+    "date": "2026-10-02",
+    "event": "Spouse's Trust One sells $250,001-$500,000 of Apple along with many other stocks."
+   },
+   {
+    "date": "2026-10-27",
+    "event": "The October 2 sales are disclosed."
+   },
+   {
+    "date": "2026-12-09",
+    "event": "House passes a broader version of the stock purchase ban, 296-126."
+   }
+  ]
+ },
+ "generated": "2026-12-23",
+ "id": "b8d5bf37eadc",
+ "model": "claude-sonnet-5-6",
+ "price_context": {
+  "close_on_trade_date": 339.75,
+  "latest_close": 342.01,
+  "latest_date": "2026-12-21",
+  "pct_30d_before_trade": 9.8,
+  "pct_since_trade": 0.7
+ },
+ "searches": 8,
+ "trade": {
+  "asset": "Apple Inc. - Common Stock",
+  "chamber": "House",
+  "committees": [
+   "House Committee on Financial Services",
+   "House Committee on Oversight and Government Reform"
+  ],
+  "filed": "2026-09-22",
+  "location": "TX-17",
+  "name": "Pete Sessions",
+  "party": "R",
+  "role": null,
+  "ticker": "AAPL",
+  "title": "Representative",
+  "trade_date": "2026-09-22",
+  "type": "Sale",
+  "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035499.pdf"
+ }
+}

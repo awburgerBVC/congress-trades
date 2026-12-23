@@ -1,0 +1,155 @@
+{
+ "amounts": [
+  {
+   "amount": "$100,001 - $250,000",
+   "owner": "Spouse"
+  }
+ ],
+ "analysis": {
+  "caveats": "Amounts are broad ranges, and share count, execution price and remaining holdings are unknown from what I reviewed. I did not examine the original filing, any Form 4 or 10b5-1 plan for the spouse, or Liberty's trading-window policy. Her current title rests on secondary sources. Trade histories come partly from third-party trackers that conflict in places. A spouse's role at the company can raise conflict-of-interest questions, but nothing found here is evidence that the trade used non-public information or was improper.",
+  "committee_relevance": "Limited and indirect. Senate Commerce handles media and sports-broadcasting issues, including 2026 work on college sports media rights and sports betting integrity. I found no committee action, contract or briefing specifically about Formula One or this sale, though my search was not exhaustive. The clearer connection to the company is the spouse's job, not the senator's committee work.",
+  "likely_reasons": [
+   {
+    "confidence": "medium",
+    "evidence": "The filing lists the spouse as owner and the sale as partial. She has worked at Liberty Media since 2010. Trackers show repeated earlier FWONK sales, and SIRI sales on Oct 29 and Nov 4, 2026. That these shares came from compensation is an inference.",
+    "reason": "Routine diversification or liquidity from employer-linked equity held by the spouse"
+   },
+   {
+    "confidence": "medium",
+    "evidence": "Q3 results came out Nov 5 and the sale was Nov 9. Director Chase Carey also sold FWONK on Nov 10-12. Several earlier spouse trades (May 2025, and less closely March and December 2025) also followed earnings releases. I did not find Liberty's window dates or any pre-arranged trading plan, so this is inference.",
+    "reason": "Timing set by a post-earnings insider trading window"
+   },
+   {
+    "confidence": "low",
+    "evidence": "The stock rose 14.9% in the 30 days before the trade, helped by the Nov 5 earnings and Malone share-exchange news. It was up a further 2.9% as of Dec 21, so the sale did not avoid a decline over that period. No source states this motive.",
+    "reason": "Taking gains after a rally"
+   },
+   {
+    "confidence": "low",
+    "evidence": "The senator's office has said a manager makes trading decisions for his trust without his input. It is not established that the spouse's Liberty shares are covered, and the trust has not been certified as a qualified blind trust.",
+    "reason": "Discretionary decision by a trust manager"
+   }
+  ],
+  "pattern": "Liberty-related trades by the spouse go back to at least 2021 and are mostly sales. Benzinga counts this as the seventh Liberty Media trade in two years: six sales and one purchase. Related activity includes SIRI sales in 2026 and a $500,001-$1,000,000 Liberty Broadband sale in May 2025 that was disclosed nearly a year late. Some 2021 trades were also filed late. This FWONK filing was on time.",
+  "sources": [
+   {
+    "title": "Benzinga: Sen. John Hickenlooper Trims Liberty Media Holdings Again",
+    "url": "https://www.benzinga.com/news/politics/26/11/63711853/sen-john-hickenlooper-trims-liberty-media-holdings-again-selling-up-to-250000-of-fwonk"
+   },
+   {
+    "title": "Formula One Group Q3 2026 earnings call transcript",
+    "url": "https://stockanalysis.com/stocks/fwonk/transcripts/726471-q3-2026/"
+   },
+   {
+    "title": "Liberty Media Q3 2026 10-Q summary",
+    "url": "https://www.analystlens.com/stocks/fwonk/10q/fy2026-q3"
+   },
+   {
+    "title": "Zacks/Yahoo: FWONK Q3 earnings miss estimates",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/liberty-media-corporation-liberty-formula-000015826.html"
+   },
+   {
+    "title": "Defense World: Director Chase Carey sales",
+    "url": "https://www.defenseworld.net/2026/11/15/insider-selling-liberty-media-corporation-liberty-formula-one-series-c-nasdaqfwonk-director-sells-15125636-34-in-stock.html"
+   },
+   {
+    "title": "The American Prospect: Three More Senators Violated the STOCK Act",
+    "url": "https://prospect.org/power/three-more-senators-violated-the-stock-act/"
+   },
+   {
+    "title": "Colorado Sun: Hickenlooper and Gonzales on the issues",
+    "url": "https://coloradosun.com/2026/06/01/john-hickenlooper-julie-gonzales-us-senate-colorado-primary-issue-guide/"
+   },
+   {
+    "title": "CNN: Senators' stock trades overlapped with committee work",
+    "url": "https://www.cnn.com/2026/02/09/politics/senator-stock-trading-congress"
+   },
+   {
+    "title": "Washington Sun: Two senators' late STOCK Act disclosures",
+    "url": "https://www.washingtonsun.com/congress/senators-hickenlooper-rounds-stock-trading-act-violations-palantir-transparency-law"
+   },
+   {
+    "title": "AI Stock Wire: John Hickenlooper disclosure record",
+    "url": "https://aistockwire.com/capitol/john-hickenlooper"
+   },
+   {
+    "title": "CRS: College Sports Media Rights",
+    "url": "https://www.congress.gov/crs-product/R49359"
+   },
+   {
+    "title": "Senate Commerce: sports betting integrity hearing",
+    "url": "https://www.commerce.senate.gov/press/rep/release/commerce-committee-announces-upcoming-hearing-on-sports-betting/"
+   }
+  ],
+  "summary": "The senator's wife, a Liberty Media executive as of the latest references found, sold part of her Formula One tracking stock a few days after the Q3 report and after a sharp price rise. This most likely reflects routine diversification of employer-linked stock in a post-earnings trading window, though no stated reason for this sale was found.",
+  "timeline": [
+   {
+    "date": "2025-05-09",
+    "event": "Spouse FWONK transaction shortly after Q1 season. Trackers disagree on whether one of the entries was a purchase or a sale."
+   },
+   {
+    "date": "2025-12-10",
+    "event": "Spouse partial FWONK sales, reported in two ranges totaling $65,002-$150,000."
+   },
+   {
+    "date": "2026-10-29",
+    "event": "Spouse sale of SIRI, $100,001-$250,000."
+   },
+   {
+    "date": "2026-11-04",
+    "event": "Spouse partial SIRI sale, $50,001-$100,000. Liberty's share exchange with John Malone was completed the same day, according to a filing summary."
+   },
+   {
+    "date": "2026-11-05",
+    "event": "Liberty reported Q3 results and announced the Malone exchange. F1 revenue rose year over year, but EPS of $0.43 missed consensus."
+   },
+   {
+    "date": "2026-11-09",
+    "event": "Spouse partial FWONK sale, $100,001-$250,000. Close was $108.01."
+   },
+   {
+    "date": "2026-11-10",
+    "event": "TD Cowen raised its price target from $118 to $125. Director Chase Carey also began a series of reported sales running through Nov 12."
+   },
+   {
+    "date": "2026-11-29",
+    "event": "Trade disclosed, 20 days after the transaction and within the 45-day limit."
+   },
+   {
+    "date": "2026-12-21",
+    "event": "Latest close supplied: $111.09, up 2.9% from the trade date."
+   }
+  ]
+ },
+ "generated": "2026-12-23",
+ "id": "c45e225bb2e5",
+ "model": "claude-sonnet-5-6",
+ "price_context": {
+  "close_on_trade_date": 108.01,
+  "latest_close": 111.09,
+  "latest_date": "2026-12-21",
+  "pct_30d_before_trade": 14.9,
+  "pct_since_trade": 2.9
+ },
+ "searches": 7,
+ "trade": {
+  "asset": "Liberty Media Corporation - Series C Common Stock",
+  "chamber": "Senate",
+  "committees": [
+   "Senate Committee on Commerce, Science, and Transportation",
+   "Senate Committee on Energy and Natural Resources",
+   "Senate Committee on Health, Education, Labor, and Pensions",
+   "Senate Committee on Small Business and Entrepreneurship"
+  ],
+  "filed": "2026-11-29",
+  "location": "CO",
+  "name": "John W. Hickenlooper",
+  "party": "D",
+  "role": null,
+  "ticker": "FWONK",
+  "title": "Senator",
+  "trade_date": "2026-11-09",
+  "type": "Sale (partial)",
+  "url": "https://efdsearch.senate.gov/search/view/ptr/1d75cb4e-2c07-44bc-b985-ef13e1142388/"
+ }
+}

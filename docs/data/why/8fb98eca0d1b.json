@@ -1,0 +1,181 @@
+{
+ "amounts": [
+  {
+   "amount": "$100,001 - $250,000",
+   "owner": "Joint"
+  }
+ ],
+ "analysis": {
+  "caveats": "Disclosures give only dollar ranges and can be filed up to 45 days after a trade. I relied largely on news reports and third-party trackers, not the original filing. The supplied list of other trades omits a September 2 joint sale and the August 31 IRA sale that trackers report. I could not confirm who directed this trade, his remaining holdings, cost basis or tax motives. The 12% price decline after the trade is hindsight and says nothing about what was known at the time. Nothing found here indicates wrongdoing.",
+  "committee_relevance": "Ways and Means writes tax law, which can affect oil and gas producers in general. I found no hearing, bill, briefing or contract in that committee tied specifically to Devon around the trade date, but I did not run a dedicated search of the committee's calendar.",
+  "likely_reasons": [
+   {
+    "confidence": "high",
+    "evidence": "Documented: Benzinga, citing Quiver data, reported $7.06M of sales against $1.11M of buys in 2026 as of early September, with most purchases being government securities. Other names, including Chubb, CSX and Danaher, show trades on August 31. Devon sales continued on September 2, 4, 14 and 23. Inference: this looks like a shift out of individual stocks.",
+    "reason": "Part of a broad portfolio selldown rather than a Devon-specific call"
+   },
+   {
+    "confidence": "medium",
+    "evidence": "Documented: Devon and Coterra merged on May 7, 2026, and Hern reported exchange entries in both on May 8. One aggregator counts Devon among his most traded stocks, with 24 buys and 8 sales through October 2026. Inference: diversifying after the merger is plausible. I did not establish his total holding or cost basis.",
+    "reason": "Trimming a large position, enlarged or complicated by the Coterra merger"
+   },
+   {
+    "confidence": "low",
+    "evidence": "A spokesperson told Forbes in January 2026 that a longtime adviser handled the family trust's trades and Hern had no role (as relayed by a Substack article; I did not see the Forbes original). The statement concerned a UnitedHealth sale in the trust. It may not apply to this joint-account sale or the IRA.",
+    "reason": "Routine decision by a financial adviser"
+   },
+   {
+    "confidence": "low",
+    "evidence": "Documented: DVN rose 7.5% in the 30 days before the trade (supplied data), and oil jumped on August 31 after renewed U.S.-Iran hostilities. Speculation: price strength may have made it a convenient time to sell. Continued selling over the following weeks suggests a program more than a single-day timing call.",
+    "reason": "Taking gains into oil-driven strength"
+   },
+   {
+    "confidence": "low",
+    "evidence": "At the trade date Hern was a House member running for the Senate. The House passed a stock-purchase ban on July 22, 2026, which later failed a Senate procedural vote. That bill did not require divestment, and I found no statement from Hern linking his sales to either matter.",
+    "reason": "Repositioning ahead of the Senate move or possible trading restrictions (speculative)"
+   }
+  ],
+  "pattern": "Hern is a very active trader and Devon is one of his most frequent names. Trackers show many earlier purchases and some sales, including a $250,001-$500,000 joint sale dated December 31, 2024. The August-September 2026 run of sales is a clear move toward reducing the position. Trackers differ on total trade counts. Separately, press reports and Wikipedia note that he has filed some past disclosures late.",
+  "sources": [
+   {
+    "title": "Defense World: Rep. Kevin Hern sells shares of Devon Energy",
+    "url": "https://www.defenseworld.net/2026/09/29/rep-kevin-hern-sells-shares-of-devon-energy-corporation-nysedvn.html"
+   },
+   {
+    "title": "YieldTheory: Kevin Hern stock trades",
+    "url": "https://www.yieldtheory.app/politician-trades/kevin-hern"
+   },
+   {
+    "title": "Shikshan Nivesh: Kevin Hern stock trades",
+    "url": "https://shikshannivesh.com/congress/kevin-hern"
+   },
+   {
+    "title": "GuruFocus: Kevin Hern trading summary",
+    "url": "https://www.gurufocus.com/politician/36/kevin-hern"
+   },
+   {
+    "title": "Benzinga: $7 million+ sold in 2026",
+    "url": "https://www.benzinga.com/news/politics/26/09/61643565/republican-congressman-bearish-on-stocks-7-million-sold-in-2026-including-28-recent-moves"
+   },
+   {
+    "title": "American Investigator: Kevin Hern is set to join the Senate",
+    "url": "https://americaninvestigator.substack.com/p/kevin-hern-is-set-to-join-the-senate"
+   },
+   {
+    "title": "American Investigator: The House passed a stock-trading ban",
+    "url": "https://americaninvestigator.substack.com/p/the-house-passed-a-stock-trading"
+   },
+   {
+    "title": "AllAboutLawyer: House stock trading ban bill timeline",
+    "url": "https://allaboutlawyer.com/house-stock-trading-ban-bill/"
+   },
+   {
+    "title": "Devon 10-Q for the quarter ended June 30, 2026",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001090012/000119312526334340/dvn-20260630.htm"
+   },
+   {
+    "title": "Yahoo Finance: Devon posts $1.9 billion Q2 profit",
+    "url": "https://finance.yahoo.com/energy/articles/devon-posts-1-9-billion-020800281.html"
+   },
+   {
+    "title": "CNBC: Stock market news for Aug. 31, 2026",
+    "url": "https://www.cnbc.com/2026/08/30/stock-market-today-live-updates.html"
+   },
+   {
+    "title": "Vista P: Daily market summary, Aug. 31, 2026",
+    "url": "https://vistapglobal.com/daily-market-summary-aug-31-2026-stocks-retreat-as-oil-spike-and-rate-fears-pressure-risk-assets-cvx-lpl-modd-mu-nvda-smwb-soc-tsla-ulta-vix/"
+   },
+   {
+    "title": "Devon 8-K exhibit: Eagle Ford sale",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001090012/000119312526417944/d141547dex991.htm"
+   },
+   {
+    "title": "Wikipedia: Kevin Hern",
+    "url": "https://en.wikipedia.org/wiki/Kevin_Hern"
+   }
+  ],
+  "summary": "The August 31 sale appears to be one step in a multi-week reduction of Hern's Devon position, during a much broader run of stock sales in 2026. Portfolio de-risking or repositioning, possibly handled by an adviser, is the most likely explanation, but no public statement I found explains this particular trade.",
+  "timeline": [
+   {
+    "date": "2026-02-02",
+    "event": "Devon and Coterra announce an all-stock merger."
+   },
+   {
+    "date": "2026-05-07",
+    "event": "Merger closes."
+   },
+   {
+    "date": "2026-05-08",
+    "event": "Hern reports exchange transactions in Coterra and Devon."
+   },
+   {
+    "date": "2026-07-22",
+    "event": "House passes an earlier version of the Stop Insider Trading Act."
+   },
+   {
+    "date": "2026-08-04",
+    "event": "Devon reports Q2 net earnings of $1.9B, the first quarter including Coterra, and says it is reviewing its asset portfolio."
+   },
+   {
+    "date": "2026-08-31",
+    "event": "Oil jumps on U.S.-Iran hostilities. Hern sells DVN: $100,001-$250,000 (joint), plus a separate $15,001-$50,000 sale from his traditional IRA."
+   },
+   {
+    "date": "2026-09-02",
+    "event": "Further joint DVN sale of $100,001-$250,000."
+   },
+   {
+    "date": "2026-09-04",
+    "event": "Further joint DVN sale of $100,001-$250,000."
+   },
+   {
+    "date": "2026-09-14",
+    "event": "Joint DVN sale of $15,001-$50,000. Devon's CEO is reported to have bought 3,913 shares the same day."
+   },
+   {
+    "date": "2026-09-23",
+    "event": "Two more joint DVN sales ($50,001-$100,000 and $15,001-$50,000). One tracker labels the larger a full sale."
+   },
+   {
+    "date": "2026-09-25",
+    "event": "The August 31 sale is disclosed, within the 45-day limit."
+   },
+   {
+    "date": "2026-10-08",
+    "event": "Devon announces a $4.2B sale of its Eagle Ford assets and plans to accelerate buybacks."
+   },
+   {
+    "date": "2026-11-03",
+    "event": "Hern wins the Oklahoma Senate election."
+   }
+  ]
+ },
+ "generated": "2026-12-23",
+ "id": "8fb98eca0d1b",
+ "model": "claude-sonnet-5-6",
+ "price_context": {
+  "close_on_trade_date": 48.51,
+  "latest_close": 42.06,
+  "latest_date": "2026-12-21",
+  "pct_30d_before_trade": 7.5,
+  "pct_since_trade": -12.0
+ },
+ "searches": 8,
+ "trade": {
+  "asset": "Devon Energy Corporation Common Stock",
+  "chamber": "House",
+  "committees": [
+   "House Committee on Ways and Means"
+  ],
+  "filed": "2026-09-25",
+  "location": "OK",
+  "name": "Kevin Hern",
+  "party": "R",
+  "role": null,
+  "ticker": "DVN",
+  "title": "Senator",
+  "trade_date": "2026-08-31",
+  "type": "Sale (partial)",
+  "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf"
+ }
+}

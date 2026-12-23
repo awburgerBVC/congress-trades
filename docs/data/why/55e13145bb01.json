@@ -1,0 +1,140 @@
+{
+ "amounts": [
+  {
+   "amount": "$250,001 - $500,000",
+   "owner": "Spouse"
+  }
+ ],
+ "analysis": {
+  "caveats": "I did not find Karen Sessions' ethics agreement, any certificate of divestiture, or a public explanation from the household. The divestiture explanation rests on timing, the statute and the pattern of sales. Trade details come from secondary trackers and news summaries of House filings, not my own reading of the original PDFs. Amounts are ranges, so exact size and any gain are unknown. This sale was disclosed 25 days after the trade, within the 45-day limit. The 2.6% rise in Apple since the sale does not suggest the seller avoided a loss. Nothing found indicates wrongdoing.",
+  "committee_relevance": "I found no link between this sale and Rep. Sessions' work on Financial Services or Oversight, though I did not search committee calendars for Apple-related activity. The relevant government connection appears to be his wife's regulatory post, not his committee seats.",
+  "likely_reasons": [
+   {
+    "confidence": "high",
+    "evidence": "Karen Sessions was confirmed on August 7, 2026 and sworn in on August 19. 15 U.S.C. 2053(c) bars a commissioner from owning stock of substantial value in a company that sells or makes consumer products, and Apple is one. Her nominee disclosure lists Apple. Both Apple sales (September 22 and October 2) were in the spouse's name. Many OGE ethics agreements allow 90 days after confirmation to divest, which here would be about November 5, but I have not confirmed her deadline.",
+    "reason": "Divestiture tied to the spouse's CPSC appointment (inference)"
+   },
+   {
+    "confidence": "high",
+    "evidence": "On October 2 the spouse also sold Costco, Microsoft, Amazon, Alphabet, Walmart, McDonald's, Starbucks, Tesla, TJX and others. More sales followed through late October, including some in the member's own name. Some of these may go beyond what CPSC rules require.",
+    "reason": "Part of a wider portfolio cleanup, not a view on Apple"
+   },
+   {
+    "confidence": "low",
+    "evidence": "Apple hit a record near $345 on September 22 and faced late-October earnings. Some coverage noted a rich valuation and questions about iPhone demand. The breadth of the selling makes this a weak explanation, and nothing shows it motivated the trade.",
+    "reason": "Taking gains or reducing risk with Apple near record highs"
+   }
+  ],
+  "pattern": "A tracker shows a tiny ($360) spouse purchase of Apple in February 2024, then the two 2026 sales. The September 22 and October 2 Apple sales together total $350,002 to $750,000. Earlier spouse activity included small NVIDIA and Microsoft purchases in 2024 and some sales in 2025. The broad wave of selling in fall 2026 stands out from that history. Secondary sources suggest the two Apple sales came from different accounts (an IRA, then a trust). I found nothing establishing whether these accounts are professionally managed.",
+  "sources": [
+   {
+    "title": "CPSC: Commissioner Karen Sessions biography",
+    "url": "https://www.cpsc.gov/About-CPSC/Commissioner/Karen-Sessions"
+   },
+   {
+    "title": "Congress.gov: PN806-7 nomination of Karen Sessions",
+    "url": "https://www.congress.gov/nomination/119th-congress/806/7"
+   },
+   {
+    "title": "15 U.S.C. 2053 (govinfo)",
+    "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title15/pdf/USCODE-2023-title15-chap47-sec2053.pdf"
+   },
+   {
+    "title": "ProPublica: Karen Sessions financial disclosure",
+    "url": "https://projects.propublica.org/trump-team-financial-disclosures/appointees/sessions-karen/"
+   },
+   {
+    "title": "OGE ethics agreement of fellow CPSC nominee Brien Lorenze",
+    "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/964D3333E7E9114B85258E11002DE23A/$FILE/Lorenze,%20Brien%20A.%20%20finalEA.pdf"
+   },
+   {
+    "title": "Yield Theory: Pete Sessions stock trades",
+    "url": "https://www.yieldtheory.app/politician-trades/pete-sessions"
+   },
+   {
+    "title": "Shikshan Nivesh: Pete Sessions stock trades",
+    "url": "https://shikshannivesh.com/congress/pete-sessions"
+   },
+   {
+    "title": "MarketBeat: Apple stock sale disclosed by Rep. Pete Sessions",
+    "url": "https://www.marketbeat.com/instant-alerts/congress-apple-nasdaq-aapl-stock-sale-disclosed-by-rep-pete-sessions-2026-10-29/"
+   },
+   {
+    "title": "Capitol Markets: Pete Sessions stock tracker",
+    "url": "https://capitolmarkets.org/politicians/pete-sessions"
+   },
+   {
+    "title": "HeyGoTrade: Apple record high as iPhone 18 cycle begins",
+    "url": "https://www.heygotrade.com/en/market-outlook/apple-stock/"
+   },
+   {
+    "title": "HeyGoTrade: Apple stock news, October 14, 2026",
+    "url": "https://www.heygotrade.com/en/news/apple-aapl-stock-news-october-14-2026/"
+   }
+  ],
+  "summary": "The October 2 Apple sale was most likely a required or precautionary divestiture after Rep. Sessions' wife, Karen Sessions, joined the Consumer Product Safety Commission, which restricts commissioners from owning stock in consumer-product companies. It came with a broad same-day selloff of other holdings, so it does not look like an Apple-specific call, though I found no document that states the reason.",
+  "timeline": [
+   {
+    "date": "2026-02-11",
+    "event": "Karen Sessions nominated to the CPSC"
+   },
+   {
+    "date": "2026-08-07",
+    "event": "Senate confirms her"
+   },
+   {
+    "date": "2026-08-19",
+    "event": "She is sworn in"
+   },
+   {
+    "date": "2026-09-09",
+    "event": "Apple holds its first launch event under CEO John Ternus"
+   },
+   {
+    "date": "2026-09-22",
+    "event": "Spouse sells $100,001-$250,000 of Apple, disclosed the same day; Apple also touches a record near $345"
+   },
+   {
+    "date": "2026-10-02",
+    "event": "Spouse sells $250,001-$500,000 of Apple along with many other stocks; Apple closes at $333.69"
+   },
+   {
+    "date": "2026-10-13",
+    "event": "Apple announces smart home products and sets an intraday high of $348.15"
+   },
+   {
+    "date": "2026-10-27",
+    "event": "The October 2 sale is disclosed; further sales are dated through this period"
+   }
+  ]
+ },
+ "generated": "2026-12-23",
+ "id": "55e13145bb01",
+ "model": "claude-sonnet-5-6",
+ "price_context": {
+  "close_on_trade_date": 333.69,
+  "latest_close": 342.01,
+  "latest_date": "2026-12-21",
+  "pct_30d_before_trade": 2.7,
+  "pct_since_trade": 2.6
+ },
+ "searches": 8,
+ "trade": {
+  "asset": "Apple Inc. - Common Stock",
+  "chamber": "House",
+  "committees": [
+   "House Committee on Financial Services",
+   "House Committee on Oversight and Government Reform"
+  ],
+  "filed": "2026-10-27",
+  "location": "TX-17",
+  "name": "Pete Sessions",
+  "party": "R",
+  "role": null,
+  "ticker": "AAPL",
+  "title": "Representative",
+  "trade_date": "2026-10-02",
+  "type": "Sale",
+  "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035563.pdf"
+ }
+}

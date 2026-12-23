@@ -1,0 +1,160 @@
+{
+ "amounts": [
+  {
+   "amount": "$100,001 - $250,000",
+   "owner": "Joint"
+  }
+ ],
+ "analysis": {
+  "caveats": "Disclosures give only dollar ranges, so share count, remaining position, cost basis and gain or loss are unknown. Filings can arrive up to 45 days after a trade, although this one took about 8. Tax-loss selling cannot be ruled in or out without cost basis. The sale came a day before Rockwell's Investor Day, a publicly staged company event, and the stock's later moves do not show anything about intent. A Substack analysis says Hern's $5.05 million campaign loan was reported repaid before the election. I did not verify that, and found no evidence linking this sale to campaign or personal cash needs. Nothing here is evidence of wrongdoing.",
+  "committee_relevance": "On the trade date Hern sat on House Ways and Means, which covers tax and trade, including tariffs. Both can affect an industrial company like Rockwell, whose recent results reflected tariff refund items. This is a general jurisdictional link. I found no specific committee action, briefing or hearing tied to Rockwell around the trade, though I did not search the committee calendar specifically. The committee listed is a House assignment that predates his move to the Senate.",
+  "likely_reasons": [
+   {
+    "confidence": "medium",
+    "evidence": "The filing places the Rockwell sales in the Hern Family Revocable Trust. In January 2026 a spokesperson told Forbes (as relayed by a secondary source) that a longtime adviser handles that trust's trades and Hern has no role. His office gave NOTUS a similar statement. Neither statement was about this Rockwell sale.",
+    "reason": "A financial adviser managing the family trust made the trade as part of ongoing portfolio management"
+   },
+   {
+    "confidence": "medium",
+    "evidence": "Between November 9 and 17 the filing shows sales of ASML, Intel, Eaton, Phillips 66, Cummins, Seagate, Accelleron and Rockwell across the trust, foundation and IRA, plus a municipal bond purchase. Rockwell had also been partly sold in September.",
+    "reason": "Broader rebalancing or reduction of industrial and technology exposure (inference)"
+   },
+   {
+    "confidence": "medium",
+    "evidence": "Partial sales on September 2, 14 and 17, then November 16 and 17. Benzinga reports that his Rockwell trades over the past two years were all partial sales. The target position size and cost basis are unknown.",
+    "reason": "Gradually winding down a sizeable Rockwell position (inference)"
+   },
+   {
+    "confidence": "low",
+    "evidence": "Rockwell missed revenue estimates on November 5 while beating on earnings. On November 16 it fell about 4.4% amid an AI-led selloff. Same-day timing does not show this drove the decision.",
+    "reason": "Reaction to market weakness or to Rockwell's recent results (speculative)"
+   }
+  ],
+  "pattern": "Hern trades very frequently: one tracker lists 933 disclosed transactions since late 2018. Before this sale he had disclosed four Rockwell sales in September. The November 24 filing adds three Rockwell sales totaling roughly $200,000-$450,000. Your data lists only one November 17 sale, but the House filing shows two. Wikipedia says Hern once worked at Rockwell International, Rockwell Automation's corporate predecessor, but I found nothing showing how or when these shares were acquired. Wikipedia also reports a 2021 STOCK Act disclosure violation, and NOTUS reporting identified some apparently late filings since 2025, which his office disputed. This Rockwell filing was prompt.",
+  "sources": [
+   {
+    "title": "House Periodic Transaction Report 20036875",
+    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036875.pdf"
+   },
+   {
+    "title": "Investing.com: Rockwell Automation sales by Kevin Hern disclosed in filing",
+    "url": "https://ca.investing.com/news/stock-market-news/rockwell-automation-sales-by-kevin-hern-disclosed-in-filing-93CH-4981389"
+   },
+   {
+    "title": "Benzinga: Rep. Kevin Hern Trims Rockwell Automation Holdings Again",
+    "url": "https://www.benzinga.com/news/politics/26/11/63700960/rep-kevin-hern-trims-rockwell-automation-holdings-again-selling-up-to-250000-of-rok"
+   },
+   {
+    "title": "American Investigator: Kevin Hern is set to join the Senate",
+    "url": "https://americaninvestigator.substack.com/p/kevin-hern-is-set-to-join-the-senate"
+   },
+   {
+    "title": "Washington Sun / NOTUS: Hern tardy stock disclosures, office disputes",
+    "url": "https://www.washingtonsun.com/money/kevin-hern-oklahoma-stock-act-trading-congress"
+   },
+   {
+    "title": "Benzinga: Rockwell Automation fiscal Q4 results and 2027 outlook",
+    "url": "https://www.benzinga.com/markets/earnings/26/11/62920302/rockwell-automation-issues-fiscal-2027-outlook"
+   },
+   {
+    "title": "Amaltash: ROK price history",
+    "url": "https://amaltash.com/market/rok"
+   },
+   {
+    "title": "Yahoo Finance: Stock Market Today, Nov. 16",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nov-16-222502139.html"
+   },
+   {
+    "title": "Ad-hoc-news: Rockwell lifts long-term margin goal at Investor Day",
+    "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/rockwell-automation-stock-company-lifts-long-term-margin-goal/70547290"
+   },
+   {
+    "title": "Rockwell 8-K summary, Nov. 5, 2026",
+    "url": "https://www.analystlens.com/stocks/rok/8k/2026-11-05"
+   },
+   {
+    "title": "KOSU: Hern to take oath Nov. 30",
+    "url": "https://www.kosu.org/politics/2026-11-11/hern-to-take-oath-nov-30-to-become-oklahomas-next-us-senator"
+   },
+   {
+    "title": "Wikipedia: Kevin Hern",
+    "url": "https://en.wikipedia.org/wiki/Kevin_Hern"
+   },
+   {
+    "title": "Signal8: Kevin Hern trading activity",
+    "url": "https://signal8.ai/politicians/kevin-hern"
+   },
+   {
+    "title": "Substack: Hern's $5.05 million campaign loan",
+    "url": "https://wlangdon.substack.com/p/kevin-hern-loaned-his-senate-campaign"
+   }
+  ],
+  "summary": "The November 16 sale of Rockwell stock ($100,001-$250,000, from a joint family trust) looks most like adviser-driven portfolio trimming: it continued a run of partial sales since September and came alongside sales of several other stocks. It also fell on a sharp market-wide down day, but I found nothing showing what prompted it or linking it to non-public congressional information.",
+  "timeline": [
+   {
+    "date": "2026-09-02",
+    "event": "Partial Rockwell sales begin in the recent series ($15,001-$50,000), followed by others on September 14 and 17"
+   },
+   {
+    "date": "2026-11-03",
+    "event": "Hern wins the Oklahoma U.S. Senate election"
+   },
+   {
+    "date": "2026-11-05",
+    "event": "Rockwell reports fiscal Q4: adjusted EPS of $3.88 beats the $3.69 estimate, revenue of $2.33B misses the $2.41B consensus, and fiscal 2027 guidance is issued. The stock drops on the news"
+   },
+   {
+    "date": "2026-11-09",
+    "event": "A cluster of sales in other stocks begins, including Intel and ASML"
+   },
+   {
+    "date": "2026-11-16",
+    "event": "Hern's joint trust sells $100,001-$250,000 of Rockwell. The stock closes at $384.90, down about 4.4%, in a broad selloff. Cummins is sold the same day"
+   },
+   {
+    "date": "2026-11-17",
+    "event": "Further Rockwell sales. The filing shows two lots of $50,001-$100,000. Rockwell's Investor Day runs November 17-18, with higher margin targets and the AGILOX acquisition"
+   },
+   {
+    "date": "2026-11-24",
+    "event": "Periodic transaction report signed and filed, about 8 days after the trade"
+   },
+   {
+    "date": "2026-11-30",
+    "event": "Hern is sworn in as a U.S. Senator"
+   },
+   {
+    "date": "2026-12-21",
+    "event": "Rockwell's latest close is $398.02, 3.4% above the trade-date close"
+   }
+  ]
+ },
+ "generated": "2026-12-23",
+ "id": "8261fc31f25e",
+ "model": "claude-sonnet-5-6",
+ "price_context": {
+  "close_on_trade_date": 384.9,
+  "latest_close": 398.02,
+  "latest_date": "2026-12-21",
+  "pct_30d_before_trade": -9.4,
+  "pct_since_trade": 3.4
+ },
+ "searches": 8,
+ "trade": {
+  "asset": "Rockwell Automation, Inc. Common Stock",
+  "chamber": "House",
+  "committees": [
+   "House Committee on Ways and Means"
+  ],
+  "filed": "2026-11-24",
+  "location": "OK",
+  "name": "Kevin Hern",
+  "party": "R",
+  "role": null,
+  "ticker": "ROK",
+  "title": "Senator",
+  "trade_date": "2026-11-16",
+  "type": "Sale (partial)",
+  "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036875.pdf"
+ }
+}

@@ -1,0 +1,155 @@
+{
+ "amounts": [
+  {
+   "amount": "$250,001 - $500,000",
+   "owner": "Spouse"
+  }
+ ],
+ "analysis": {
+  "caveats": "Disclosures give only dollar ranges and can be filed up to 45 days late; this one was filed after 9 days. Exact share count, price, remaining holding, use of proceeds, trading window dates and any pre-arranged plan or professional management are unknown. The history relies largely on third-party trackers and news reports, not on the original Senate filings, and may be incomplete. The supplied -10.9% differs slightly from a simple comparison of the two closing prices (about -11.4%), possibly because of a dividend adjustment. The later price drop is not evidence of foreknowledge or wrongdoing.",
+  "committee_relevance": "Limited. None of the four listed committees is the main Senate overseer of banks, which is the Banking Committee. Commerce covers technology and AI, and Goldman has AI-related financing and underwriting business, so there is an indirect sector link. I found no specific hearing, bill or briefing connected to this sale, though I did not search committee calendars in detail.",
+  "likely_reasons": [
+   {
+    "confidence": "high",
+    "evidence": "Documented: Heidi Cruz has been a Goldman managing director since 2012. The 2025 annual disclosure lists her Goldman stock at $1M-$5M, one of the couple's largest assets. The trade is a partial sale by the spouse, and earlier partial sales appear in 2016, 2019, 2024 and 2025. Inference: the shares came at least partly from equity compensation and are being reduced over time.",
+    "reason": "Diversifying a concentrated, employer-linked holding"
+   },
+   {
+    "confidence": "medium",
+    "evidence": "Goldman RSU agreements refer to firm-designated Window Periods for employee trading. Q3 earnings came out on 2026-10-13, and the spouse also sold on 2025-11-11. Inference: Nov 11 probably fell in an open window. I did not find the actual 2026 window dates or any pre-set trading plan.",
+    "reason": "Timing set by an employee trading window and possibly an annual year-end routine"
+   },
+   {
+    "confidence": "low",
+    "evidence": "Speculative. A sale of $250,001-$500,000 could fund expenses, taxes, debt or reinvestment. The 2025 disclosure reportedly includes a mortgage and a Goldman capital commitment, but nothing ties the proceeds to either.",
+    "reason": "Household liquidity, tax or financial planning"
+   },
+   {
+    "confidence": "low",
+    "evidence": "Speculative. A hot October CPI report on Nov 10 led Goldman economists to forecast more rate hikes, and Goldman publicly warned that day of possible further equity selling. All of this was public, and the recurring sales pattern explains the trade without it.",
+    "reason": "A market view on bank stocks or rates"
+   }
+  ],
+  "pattern": "The disclosures I found show occasional sales of GS, attributed to the spouse for at least the 2024-2026 trades: February 2016, May 2019, April 2024, November 2025 and November 2026. All are partial sales. This one is in the same size band as April 2024, the largest band among them. The stock rose substantially after the April 2024 sale and modestly after the November 2025 sale according to one tracker, so the record does not show consistently well-timed exits.",
+  "sources": [
+   {
+    "title": "Heidi Cruz - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Heidi_Cruz"
+   },
+   {
+    "title": "MarketBeat: Goldman Sachs stock sold by Sen. Ted Cruz",
+    "url": "https://www.marketbeat.com/instant-alerts/congress-the-goldman-sachs-group-nyse-gs-stock-sold-by-sen-ted-cruz-2026-11-25/"
+   },
+   {
+    "title": "Benzinga: Ted Cruz sells up to $250K in Goldman Sachs stock (2025)",
+    "url": "https://www.benzinga.com/news/politics/25/11/48839629/ted-cruz-sells-up-to-250k-in-goldman-sachs-stock-at-all-time-highs-heres-why-the-trade-was-rare"
+   },
+   {
+    "title": "GuruFocus: Senator Ted Cruz trading history",
+    "url": "https://www.gurufocus.com/politician/72/ted-cruz"
+   },
+   {
+    "title": "Capitol Markets: Ted Cruz stock tracker",
+    "url": "https://capitolmarkets.org/politicians/ted-cruz"
+   },
+   {
+    "title": "WhoFundsMyRep: Ted Cruz net worth (2025 filing)",
+    "url": "https://whofundsmyrep.com/rep/ted-cruz/net-worth"
+   },
+   {
+    "title": "Justia: Goldman Sachs RSU Award Agreement",
+    "url": "https://contracts.justia.com/companies/goldman-sachs-588/contract/271345/"
+   },
+   {
+    "title": "Goldman Sachs Q3 2026 results",
+    "url": "https://www.goldmansachs.com/pressroom/press-releases/2026/2026-10-13-q3-results"
+   },
+   {
+    "title": "YX Insights: Goldman Q3 2026 earnings and stock reaction",
+    "url": "https://www.yxinsights.com/p/goldman-sachs-gs-stock-q3-2026-earnings"
+   },
+   {
+    "title": "TheStreet Pro: Stock Market Today, November 11, 2026",
+    "url": "https://pro.thestreet.com/stock-market-today/2026-11-11"
+   },
+   {
+    "title": "KuCoin: Goldman warns of potential US stock sell-off",
+    "url": "https://www.kucoin.com/news/flash/goldman-sachs-warns-of-45-billion-potential-sell-off-in-u-s-stocks-over-next-month"
+   },
+   {
+    "title": "CEO Economy: US bank stocks' worst week since April 2025",
+    "url": "https://ceoeconomy.com/article/bank-stocks-worst-week-since-april-2025"
+   },
+   {
+    "title": "Trefis: Why did Goldman Sachs stock fall?",
+    "url": "https://www.trefis.com/stock/gs/articles/627828/why-is-goldman-sachs-stock-falling/2026-11-23"
+   }
+  ],
+  "summary": "This looks most like a periodic trim of Goldman stock that Senator Cruz's wife likely holds through her job as a Goldman managing director. The stock fell soon afterward, but I found nothing linking the sale to Senator Cruz's committee work or to non-public information.",
+  "timeline": [
+   {
+    "date": "2024-04-15",
+    "event": "Spouse partial sale of GS, $250,001-$500,000."
+   },
+   {
+    "date": "2025-11-11",
+    "event": "Spouse partial sale of GS, $100,001-$250,000."
+   },
+   {
+    "date": "2026-08-13",
+    "event": "2025 annual disclosure filed, showing spouse's GS stock at $1M-$5M."
+   },
+   {
+    "date": "2026-10-13",
+    "event": "Goldman reported Q3 EPS of $17.01, well above consensus. The stock closed about 0.2% lower."
+   },
+   {
+    "date": "2026-11-10",
+    "event": "Hot October CPI report. Goldman separately warned of further potential selling in US equities."
+   },
+   {
+    "date": "2026-11-11",
+    "event": "Reported spouse partial sale of $250,001-$500,000. GS closed at $926.81."
+   },
+   {
+    "date": "2026-11-20",
+    "event": "Sale filed. GS fell 6.7% that day and more than 13% on the week, amid an AI-stock selloff, a vendor cyber incident affecting JPMorgan, Visa and Mastercard, and rate-hike fears."
+   },
+   {
+    "date": "2026-12-21",
+    "event": "Latest close given: $820.70, down 10.9% since the trade on the supplied calculation."
+   }
+  ]
+ },
+ "generated": "2026-12-23",
+ "id": "ee8b4604cf1b",
+ "model": "claude-sonnet-5-6",
+ "price_context": {
+  "close_on_trade_date": 926.81,
+  "latest_close": 820.7,
+  "latest_date": "2026-12-21",
+  "pct_30d_before_trade": 3.7,
+  "pct_since_trade": -10.9
+ },
+ "searches": 8,
+ "trade": {
+  "asset": "Goldman Sachs Group, Inc. (The) Common Stock",
+  "chamber": "Senate",
+  "committees": [
+   "Senate Committee on Commerce, Science, and Transportation",
+   "Senate Committee on Foreign Relations",
+   "Senate Committee on Rules and Administration",
+   "Senate Committee on the Judiciary"
+  ],
+  "filed": "2026-11-20",
+  "location": "TX",
+  "name": "Ted Cruz",
+  "party": "R",
+  "role": null,
+  "ticker": "GS",
+  "title": "Senator",
+  "trade_date": "2026-11-11",
+  "type": "Sale (partial)",
+  "url": "https://efdsearch.senate.gov/search/view/ptr/f0f7eba0-ca09-4b80-a97b-64b6dafb835e/"
+ }
+}

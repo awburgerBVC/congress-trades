@@ -1,0 +1,145 @@
+{
+ "amounts": [
+  {
+   "amount": "$250,001 - $500,000",
+   "owner": "Child"
+  }
+ ],
+ "analysis": {
+  "caveats": "Disclosures give only dollar ranges and can be filed up to 45 days late; this one took 15 days. Share count, price, cost basis and tax effects are unknown. A Benzinga headline reported an ITT sale of about $2.96M-$7.43M, which conflicts with the $250,001-$500,000 line in the filing data and may reflect an aggregation error. Some trackers also attribute the trades to John Delaney, the member's spouse, although the owner is coded as a dependent child. Much of the detail comes from third-party aggregators. I did not find a statement from her office, which does not mean none exists, and I did not fully check for later filings showing where the proceeds went. Nothing found indicates wrongdoing.",
+  "committee_relevance": "I found no direct link. She sits on the Agriculture Committee and the Science, Space, and Technology Committee. ITT is a diversified industrial manufacturer, and I found no hearing, bill, contract or briefing from either committee tied to ITT around the trade. I did not run a dedicated search of committee calendars or federal contracts, so this is not a complete check.",
+  "likely_reasons": [
+   {
+    "confidence": "high",
+    "evidence": "31 of the 78 rows in filing 20035408 are sales dated August 25, across many unrelated sectors. A third-party aggregator labels these as full sales, which I did not verify against the filing text.",
+    "reason": "Account-wide liquidation or strategy change"
+   },
+   {
+    "confidence": "low",
+    "evidence": "The account shows frequent, often small trades in a few dozen names, then a same-day block of sales. This resembles managed-account activity, but I found nothing confirming who directs the account.",
+    "reason": "A manager or adviser executed the trade as part of running a multi-stock portfolio (inference)"
+   },
+   {
+    "confidence": "low",
+    "evidence": "The member cosponsors a bill that would bar members and dependent children from owning individual stocks, and voted against a different trading bill on July 22. A local outlet reported campaign texts attacking her trading record, but I don't know whether they predate the sale. No statement links any of this to the liquidation.",
+    "reason": "Reducing exposure to criticism over individual stock trading (speculation)"
+   },
+   {
+    "confidence": "low",
+    "evidence": "ITT jumped after August 6 results and was up 5.2% over the 30 days before the trade. The many simultaneous sales, including other stocks, make an ITT-specific motive less likely.",
+    "reason": "Taking gains or raising cash after ITT's earnings rally (weak as a standalone explanation)"
+   }
+  ],
+  "pattern": "No other ITT trades by the member's household were disclosed in the prior 180 days. One tracker listed ITT among the larger estimated holdings, which suggests an existing position, though I did not find its purchase history. The dependent-child account trades often, with a tilt toward industrials. The stock has risen since the sale, so in hindsight the timing did not avoid a loss.",
+  "sources": [
+   {
+    "title": "House Clerk Periodic Transaction Report 20035408",
+    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035408.pdf"
+   },
+   {
+    "title": "Disclosure Board: filing 20035408 line items",
+    "url": "https://disclosureboard.com/filing/20035408/"
+   },
+   {
+    "title": "The Stochastic Parrot: Delaney child account audit",
+    "url": "https://thestochasticparrot.com/audits/delaney-child-account"
+   },
+   {
+    "title": "StockTools: April McClain Delaney trades",
+    "url": "https://stocktools.ai/congress/april-mcclain-delaney"
+   },
+   {
+    "title": "Maryland Bay News: Delaney's family account and trading crackdown vote",
+    "url": "https://mdbaynews.com/2026/09/12/april-mcclain-delaney-dependent-child-stock-trades-congress-ban/"
+   },
+   {
+    "title": "Congressional Trader: 62 dependent-child transactions",
+    "url": "https://congressionaltrader.com/blog/april-mcclain-delaney-dependent-child-stock-trades-august-2026"
+   },
+   {
+    "title": "StockStory: ITT Q2 CY2026 results",
+    "url": "https://stockstory.org/us/stocks/nyse/itt/news/earnings/itt-nyseitt-delivers-impressive-q2-cy2026"
+   },
+   {
+    "title": "Alphastreet: ITT surges on EPS beat",
+    "url": "https://news.alphastreet.com/itt-surges-12-3-on-eps-beat/"
+   },
+   {
+    "title": "AlphAI: ITT news and insider trades",
+    "url": "https://alphai.io/stock/ITT"
+   },
+   {
+    "title": "Business Quant: April McClain Delaney trades",
+    "url": "https://businessquant.com/congress-trades/politicians/april-mcclain-delaney-m001232"
+   },
+   {
+    "title": "FinancialContent: ITT news, including the Benzinga summary",
+    "url": "https://www.financialcontent.com/quote/NY:ITT/news"
+   }
+  ],
+  "summary": "A dependent child's account, not Rep. McClain Delaney personally, sold $250,001-$500,000 of ITT on August 25, 2026, the same day it sold many other stocks. This points to an account-wide liquidation or restructuring rather than an ITT-specific decision, though the reason has not been publicly explained in anything I found.",
+  "timeline": [
+   {
+    "date": "2026-07-22",
+    "event": "House passed H.R. 7008, the Stop Insider Trading Act; McClain Delaney voted no"
+   },
+   {
+    "date": "2026-08-03",
+    "event": "An earlier report was filed listing 62 dependent-child transactions from July"
+   },
+   {
+    "date": "2026-08-06",
+    "event": "ITT reported Q2 results, beat estimates and raised full-year guidance; shares rose sharply"
+   },
+   {
+    "date": "2026-08-25",
+    "event": "Dependent child's account sold $250,001-$500,000 of ITT (close $205.98), alongside many other sales"
+   },
+   {
+    "date": "2026-08-31",
+    "event": "ITT CEO bought 5,019 shares at $199.56"
+   },
+   {
+    "date": "2026-09-09",
+    "event": "Transaction report filed, 15 days after the ITT sale and within the 45-day limit"
+   },
+   {
+    "date": "2026-09-12",
+    "event": "Maryland Bay News reported on the dependent-child account and the member's trading-bill positions"
+   },
+   {
+    "date": "2026-12-21",
+    "event": "ITT at $229.67, 11.9% above the trade-date close"
+   }
+  ]
+ },
+ "generated": "2026-12-23",
+ "id": "1f3a845ca393",
+ "model": "claude-sonnet-5-6",
+ "price_context": {
+  "close_on_trade_date": 205.98,
+  "latest_close": 229.67,
+  "latest_date": "2026-12-21",
+  "pct_30d_before_trade": 5.2,
+  "pct_since_trade": 11.9
+ },
+ "searches": 8,
+ "trade": {
+  "asset": "ITT Inc. Common Stock",
+  "chamber": "House",
+  "committees": [
+   "House Committee on Agriculture",
+   "House Committee on Science, Space, and Technology"
+  ],
+  "filed": "2026-09-09",
+  "location": "MD-6",
+  "name": "April McClain Delaney",
+  "party": "D",
+  "role": null,
+  "ticker": "ITT",
+  "title": "Representative",
+  "trade_date": "2026-08-25",
+  "type": "Sale",
+  "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035408.pdf"
+ }
+}

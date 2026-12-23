@@ -1,0 +1,155 @@
+{
+ "amounts": [
+  {
+   "amount": "$500,001 - $1,000,000",
+   "owner": "Joint"
+  },
+  {
+   "amount": "$100,001 - $250,000",
+   "owner": "Joint"
+  }
+ ],
+ "analysis": {
+  "caveats": "I did not open the original September 25 transaction report; the CUSIP description comes from a third-party tracker. Disclosures give only broad ranges and may be filed up to 45 days after a trade. The supplied -4.6% price change since September 11 is not a gain or loss from any decision, since the exchange was share for share. The adviser statement concerned the family trust, not necessarily the foundation or other accounts. The input labels Hern a Senator but lists a House committee; he was a Representative on the trade date.",
+  "committee_relevance": "At the time of the trade Hern was in the House and on Ways and Means, which writes tax law that can affect energy companies. I did not specifically search committee hearings or bills affecting ONEOK. Because the exchange was an automatic corporate action, committee work has no apparent bearing on it.",
+  "likely_reasons": [
+   {
+    "confidence": "high",
+    "evidence": "SEC filings show the reorganization was completed September 10, 2026, with each old share converting into an equivalent new share without a certificate exchange. The stock kept the ticker OKE under a new CUSIP. A third-party tracker describes Hern's entries as an exchange for CUSIP 30609A109. The one-day gap from September 10 to 11 is probably brokerage posting (inference).",
+    "reason": "Automatic share conversion in ONEOK's holding company reorganization"
+   },
+   {
+    "confidence": "low",
+    "evidence": "Hern's annual disclosures list ONEOK under both the Hern Family Revocable Trust and the Hern Family Foundation. I did not confirm which account each exchange line belongs to, so this is speculation.",
+    "reason": "The two exchange lines reflect holdings in separate accounts or lots"
+   },
+   {
+    "confidence": "low",
+    "evidence": "Many other holdings were also sold around those dates. In January 2026 Hern's spokesperson said a longtime financial adviser makes the family trust's trades and Hern has no involvement. The motive for these particular sales is not documented. Rebalancing or preparation related to the Senate campaign would be speculation.",
+    "reason": "Context for the separate Aug 31 and Sep 4 partial sales (not the exchange): broader portfolio reshuffling, possibly by an outside adviser"
+   }
+  ],
+  "pattern": "OKE is a long-standing holding: disclosures show it in Hern family accounts since at least 2021, including dividend reinvestment purchases and shares received through the Magellan merger. A third-party summary of the 2025 annual report lists a joint OKE position of $250,001-$500,000, which may be only one of several account lines. In the last 180 days the supplied data shows two partial sales before this exchange. Hern trades frequently across many stocks, and has a reported 2021 STOCK Act late-disclosure violation involving other trades.",
+  "sources": [
+   {
+    "title": "ONEOK 8-K12B: completion of holding company reorganization",
+    "url": "https://www.sec.gov/Archives/edgar/data/1039684/000119312526387972/d81803d8k12b.htm"
+   },
+   {
+    "title": "ONEOK 8-K: description of planned reorganization and new CUSIP",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001039684/000119312526377023/d405989d8k.htm"
+   },
+   {
+    "title": "ONEOK 10-Q equity note (share conversion)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1039684/000103968426000039/R16.htm"
+   },
+   {
+    "title": "ONEOK CUSIP change, 682680103 to 30609A109 (GitHub pull request)",
+    "url": "https://github.com/Ngean0807/mr-fink-Public./pull/17"
+   },
+   {
+    "title": "Kevin Hern trades (YieldTheory)",
+    "url": "https://www.yieldtheory.app/politician-trades/kevin-hern"
+   },
+   {
+    "title": "MarketBeat: ONEOK shares sold by Rep. Kevin Hern",
+    "url": "https://www.marketbeat.com/instant-alerts/congress-oneok-nyse-oke-shares-sold-off-by-rep-kevin-hern-2026-09-29/"
+   },
+   {
+    "title": "Forbes: Kevin Hern sold UnitedHealth amid stock-ban push",
+    "url": "https://www.forbes.com/sites/zacheverson/2026/01/27/kevin-hern-sold-unitedhealth-amid-congressional-stock-ban/"
+   },
+   {
+    "title": "House annual financial disclosure (2023 filing set)",
+    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2023/10060913.pdf"
+   },
+   {
+    "title": "House annual financial disclosure (2021 filing set)",
+    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2021/10048189.pdf"
+   },
+   {
+    "title": "Your Rep's Record: Kevin Hern holdings",
+    "url": "https://yourreprecord.org/members/hern-kevin-ok-1/"
+   },
+   {
+    "title": "ONEOK Q3 2026 earnings release",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001039684/000103968426000036/okeq32026earningsrelease.htm"
+   },
+   {
+    "title": "ONEOK 8-K, September 15, 2026",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001039684/000119312526392003/d162704d8k.htm"
+   },
+   {
+    "title": "KOSU: Kevin Hern sworn in as U.S. Senator",
+    "url": "https://www.kosu.org/politics/2026-12-01/kevin-hern-sworn-in-as-oklahomas-newest-u-s-senator"
+   },
+   {
+    "title": "Wikipedia: Kevin Hern",
+    "url": "https://en.wikipedia.org/wiki/Kevin_Hern"
+   }
+  ],
+  "summary": "The September 11 'Exchange' is almost certainly the automatic conversion of old ONEOK shares into shares of a new ONEOK holding company, completed September 10, 2026. It was a corporate event applying to all shareholders, not an investment choice, so the later price move says nothing about Hern's judgment or information.",
+  "timeline": [
+   {
+    "date": "2026-08-31",
+    "event": "Hern account reports a partial OKE sale of $50,001-$100,000, alongside sales of other stocks"
+   },
+   {
+    "date": "2026-09-04",
+    "event": "Partial OKE sale of $15,001-$50,000; MarketBeat attributes it to the Hern Family Revocable Trust"
+   },
+   {
+    "date": "2026-09-10",
+    "event": "ONEOK completes its holding company reorganization and announces closing of the ONEOK Holdings transaction (a $9 billion minority equity investment)"
+   },
+   {
+    "date": "2026-09-11",
+    "event": "Reported date of the two OKE exchange entries ($500,001-$1,000,000 and $100,001-$250,000, joint)"
+   },
+   {
+    "date": "2026-09-15",
+    "event": "ONEOK announces early results and pricing of a $2 billion debt tender offer and updates a $1 billion at-the-market stock program"
+   },
+   {
+    "date": "2026-09-25",
+    "event": "Hern files the periodic transaction report, 14 days after the exchange date"
+   },
+   {
+    "date": "2026-10-27",
+    "event": "ONEOK reports higher Q3 results and raises 2026 guidance"
+   },
+   {
+    "date": "2026-11-30",
+    "event": "Hern is sworn in as U.S. Senator"
+   }
+  ]
+ },
+ "generated": "2026-12-23",
+ "id": "21f9e4358501",
+ "model": "claude-sonnet-5-6",
+ "price_context": {
+  "close_on_trade_date": 96.62,
+  "latest_close": 91.18,
+  "latest_date": "2026-12-21",
+  "pct_30d_before_trade": 4.5,
+  "pct_since_trade": -4.6
+ },
+ "searches": 6,
+ "trade": {
+  "asset": "ONEOK, Inc. Common Stock",
+  "chamber": "House",
+  "committees": [
+   "House Committee on Ways and Means"
+  ],
+  "filed": "2026-09-25",
+  "location": "OK",
+  "name": "Kevin Hern",
+  "party": "R",
+  "role": null,
+  "ticker": "OKE",
+  "title": "Senator",
+  "trade_date": "2026-09-11",
+  "type": "Exchange",
+  "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf"
+ }
+}

@@ -1,0 +1,138 @@
+{
+ "amounts": [
+  {
+   "amount": "$100,001 - $250,000",
+   "owner": "Spouse"
+  }
+ ],
+ "analysis": {
+  "caveats": "Amounts are broad ranges, and share counts, execution price, time of day, cost basis and remaining holdings are unknown. The $28.67 figure is the closing price, not necessarily the sale price. One news outlet described the October 29 sale as the entire stake, which is hard to reconcile with the November 4 sale, possibly because of separate accounts or a reporting error. The trading history comes largely from third-party trackers, and I did not open the official filing. I found no evidence on whether the trade was pre-arranged or professionally managed, or whether any Liberty Media trading policy applied. The stock rose about 13.8% from the trade date close to December 21. Nothing found indicates wrongdoing.",
+  "committee_relevance": "The Senate Commerce Committee oversees communications and the FCC, which regulates satellite radio, so there is a general jurisdictional link. I found no SiriusXM-specific hearing, bill or briefing tied to this trade, but I did not search committee calendars thoroughly. The other three committees have no evident direct connection. The October 29 company news was public that day, though the exact time of the trade is not disclosed.",
+  "likely_reasons": [
+   {
+    "confidence": "medium",
+    "evidence": "Documented: she is a Liberty Media SVP and formerly sat on SiriusXM's board. 2024 merger filings show she held SiriusXM restricted stock units and Liberty SiriusXM stock, options and units. Trackers show spouse SIRI sales in June 2023, April 2025 and February 2026, then October and November 2026, plus a FWONK sale on 2026-11-09. Not established: that the shares sold came from those awards.",
+    "reason": "Gradual diversification of stock tied to the spouse's employment and former board service (inference)"
+   },
+   {
+    "confidence": "medium",
+    "evidence": "SiriusXM reported on 2026-10-29 and raised guidance. The stock closed up 4.9% at $28.67, and was up about 11% over the prior 30 days. A second, smaller sale followed on 2026-11-04 after a further rally. A wish to lock in gains or raise cash fits, but nothing confirms it.",
+    "reason": "Selling into strength once quarterly results were public (inference)"
+   },
+   {
+    "confidence": "low",
+    "evidence": "Three spouse sales of SIRI and FWONK fell within 12 days in late October and early November. No cost basis, tax position or cash need is disclosed. Given the stock's strong 2026 run, tax-loss selling looks unlikely for recently acquired shares, but this depends on the unknown basis.",
+    "reason": "Year-end financial or tax planning, such as realizing gains or raising liquidity (speculation)"
+   }
+  ],
+  "pattern": "The household has repeatedly sold SIRI and Liberty-family stocks. Spouse SIRI sales include June 2023 ($15,001-$50,000), April 2025 and February 2026 ($50,001-$100,000 each), and the two late-2026 sales. There are also multiple Liberty Media and Liberty Broadband sales. Hickenlooper's office has said he does not personally trade stocks and that his investments are in what it calls a blind trust. A report said the trust had not been certified as a qualified blind trust, and it is unclear whether it covers his wife's holdings. The office also said he co-sponsors a bill to ban congressional stock trading. Past disclosures for the household have been late, including a 2025 Liberty Broadband sale by his wife reported about a year after the deadline.",
+  "sources": [
+   {
+    "title": "SiriusXM Q3 2026 earnings release (SEC)",
+    "url": "https://www.sec.gov/Archives/edgar/data/908937/000090893726000027/siriq32026earningsrelease.htm"
+   },
+   {
+    "title": "CNBC: Berkshire shares surge (includes Sirius XM purchases and prices)",
+    "url": "https://www.cnbc.com/2026/11/07/berkshire-shares-surge-as-wall-street-swoons-amid-ai-fears.html"
+   },
+   {
+    "title": "Disclosure Board: Hickenlooper filing of Nov 29, 2026",
+    "url": "https://disclosureboard.com/filing/1d75cb4e-2c07-44bc-b985-ef13e1142388/"
+   },
+   {
+    "title": "SenatorDB: Hickenlooper stock trades",
+    "url": "https://senatordb.com/senator/john-hickenlooper/trades"
+   },
+   {
+    "title": "Liberty Media merger proxy (spouse's role and equity holdings)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1560385/000110465924081952/tm243546-9_defm14a.htm"
+   },
+   {
+    "title": "MarketScreener: Robin Hickenlooper positions",
+    "url": "https://in.marketscreener.com/insider/ROBIN-HICKENLOOPER-A22C50/"
+   },
+   {
+    "title": "Chipotle board of directors biography",
+    "url": "https://ir.chipotle.com/board-of-directors?item=5"
+   },
+   {
+    "title": "National Jewish Health: Robin Hickenlooper biography",
+    "url": "https://www.nationaljewish.org/about-us/leadership/board-of-directors/robin-hickenlooper"
+   },
+   {
+    "title": "Washington Sun: late disclosures and blind trust statement",
+    "url": "https://www.washingtonsun.com/congress/senators-hickenlooper-rounds-stock-trading-act-violations-palantir-transparency-law?redirected=notus_org"
+   },
+   {
+    "title": "MarketBeat: Hickenlooper SIRI sale",
+    "url": "https://www.marketbeat.com/instant-alerts/congress-sen-john-w-hickenlooper-sells-shares-of-sirius-xm-holdings-inc-nasdaq-siri-2026-12-01/"
+   }
+  ],
+  "summary": "This was a sale by the senator's wife, a Liberty Media executive and former SiriusXM director, and one of a series of sales of SiriusXM and Liberty-related stock. The most plausible explanation is diversifying career-related holdings after an earnings release and price strength, though no stated reason for this trade turned up, so that is inference.",
+  "timeline": [
+   {
+    "date": "2024-09-09",
+    "event": "Robin Hickenlooper's SiriusXM Holdings directorship ends, according to MarketScreener, around the Liberty SiriusXM combination."
+   },
+   {
+    "date": "2026-02-05",
+    "event": "Spouse sells $50,001-$100,000 of SIRI."
+   },
+   {
+    "date": "2026-10-29",
+    "event": "SiriusXM reports Q3 results and raises 2026 guidance. Spouse sells $100,001-$250,000 of SIRI. Stock closes at $28.67, up 4.9%."
+   },
+   {
+    "date": "2026-10-30",
+    "event": "Berkshire Hathaway begins a three-session purchase of 924,281 SIRI shares (Oct 30, Nov 2, Nov 3)."
+   },
+   {
+    "date": "2026-11-03",
+    "event": "Berkshire's purchases are disclosed late in the day."
+   },
+   {
+    "date": "2026-11-04",
+    "event": "SIRI closes at $33.40. Spouse sells a further $50,001-$100,000."
+   },
+   {
+    "date": "2026-11-09",
+    "event": "Spouse sells $100,001-$250,000 of Liberty Media Formula One (FWONK)."
+   },
+   {
+    "date": "2026-11-29",
+    "event": "Periodic transaction report filed, 31 days after the October 29 trade and within the 45-day limit."
+   }
+  ]
+ },
+ "generated": "2026-12-23",
+ "id": "174d59f4f7b2",
+ "model": "claude-sonnet-5-6",
+ "price_context": {
+  "close_on_trade_date": 28.67,
+  "latest_close": 32.35,
+  "latest_date": "2026-12-21",
+  "pct_30d_before_trade": 11.3,
+  "pct_since_trade": 13.8
+ },
+ "searches": 8,
+ "trade": {
+  "asset": "SiriusXM Holdings Inc. - Common Stock",
+  "chamber": "Senate",
+  "committees": [
+   "Senate Committee on Commerce, Science, and Transportation",
+   "Senate Committee on Energy and Natural Resources",
+   "Senate Committee on Health, Education, Labor, and Pensions",
+   "Senate Committee on Small Business and Entrepreneurship"
+  ],
+  "filed": "2026-11-29",
+  "location": "CO",
+  "name": "John W. Hickenlooper",
+  "party": "D",
+  "role": null,
+  "ticker": "SIRI",
+  "title": "Senator",
+  "trade_date": "2026-10-29",
+  "type": "Sale",
+  "url": "https://efdsearch.senate.gov/search/view/ptr/1d75cb4e-2c07-44bc-b985-ef13e1142388/"
+ }
+}

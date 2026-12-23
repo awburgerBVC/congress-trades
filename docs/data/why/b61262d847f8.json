@@ -1,0 +1,169 @@
+{
+ "amounts": [
+  {
+   "amount": "$100,001 - $250,000",
+   "owner": "Child"
+  }
+ ],
+ "analysis": {
+  "caveats": "Amounts are ranges, so exact size, share count, cost basis and gain or loss are unknown. Disclosures can be filed up to 45 days after a trade and do not state reasons. Much of the trade history comes from third-party trackers, whose totals differ, and not from my own review of the original August filing. The later price decline does not show that anyone foresaw it. Nothing found suggests illegal conduct or use of non-public information.",
+  "committee_relevance": "I found no direct link between EMCOR and the Agriculture or Science, Space, and Technology committees. EMCOR's data-center and energy-related construction could loosely touch science and technology policy, but that connection is remote. I did not run a dedicated search of committee hearings, briefings or EMCOR federal contracts, so this is not an exhaustive check.",
+  "likely_reasons": [
+   {
+    "confidence": "high",
+    "evidence": "Trackers reproducing the filing show same-day sales across a long list of unrelated holdings (for example ITT, MLM, NDAQ, PAYX, STE, HUBB), many at $100,001 or more. Small purchases in other names continued through August 24, so the change appears fairly abrupt. The liquidation reading is inference; I did not confirm that every position was closed.",
+    "reason": "Account-wide liquidation, restructuring or strategy shift"
+   },
+   {
+    "confidence": "medium",
+    "evidence": "Public descriptions say she gives a third party discretion over trading. This is a discretionary arrangement as described, not a documented qualified blind trust, and it does not show who ordered this particular sale.",
+    "reason": "Decision made by a third-party manager"
+   },
+   {
+    "confidence": "low",
+    "evidence": "The House passed a bill on July 22, 2026 to bar members, spouses and dependent children from buying individual stocks. She has reportedly cosponsored a broader ban while facing criticism over trading in the child's account. I found nothing saying either prompted the sale.",
+    "reason": "Response to scrutiny of congressional stock trading (speculation)"
+   },
+   {
+    "confidence": "low",
+    "evidence": "EMCOR rose sharply after its July 30 results, then pulled back amid talk of an AI-related retreat. The simultaneous sale of many unrelated businesses makes an EMCOR-specific or AI-specific motive less likely. Cost basis and tax position are unknown.",
+    "reason": "Reducing exposure to AI and data-center stocks, or locking in gains (speculation)"
+   }
+  ],
+  "pattern": "The child's account has traded often, and trackers show EME activity in November 2025, February-March 2026 and May 2026, all in the $1,001-$15,000 range, before the much larger August sale. This conflicts with the empty 180-day list in your input: the February 27, March and May trades fall within that window, so that field should be checked. The size of the August sale relative to the recent small buys suggests part of the position was built earlier or had appreciated (inference).",
+  "sources": [
+   {
+    "title": "GetMarketAlerts: April McClain Delaney trades",
+    "url": "https://getmarketalerts.com/trades/april-mcclain-delaney"
+   },
+   {
+    "title": "Capitol Trader: April McClain Delaney",
+    "url": "https://capitoltrader.com/congressman/april-mcclain-delaney"
+   },
+   {
+    "title": "Wikipedia: April McClain Delaney",
+    "url": "https://en.wikipedia.org/wiki/April_McClain-Delaney"
+   },
+   {
+    "title": "Maryland Bay News: Delaney's family account and trading ban vote",
+    "url": "https://mdbaynews.com/2026/09/12/april-mcclain-delaney-dependent-child-stock-trades-congress-ban/"
+   },
+   {
+    "title": "House Clerk PTR 20033604 (November 2025 trades)",
+    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033604.pdf"
+   },
+   {
+    "title": "Freedom Rankings: Congressional trades in EME",
+    "url": "https://freedomrankings.com/stock/eme"
+   },
+   {
+    "title": "Government Stock Tracker post on March 2026 purchases",
+    "url": "https://x.com/GovStockTracker/status/2041865490532897042"
+   },
+   {
+    "title": "Hillscore: April McClain Delaney recent trades",
+    "url": "https://hillscore.com/politicians/april-mcclain-delaney/"
+   },
+   {
+    "title": "Washington Post: House passes stock-trading restrictions",
+    "url": "https://www.washingtonpost.com/politics/2026/07/22/house-passes-stock-trading-restrictions-lawmakers-not-full-ban/"
+   },
+   {
+    "title": "Investing.com: EMCOR Q2 2026 results and guidance",
+    "url": "https://www.investing.com/news/company-news/emcor-q2-2026-slides-record-earnings-drive-major-guidance-raise-93CH-4825723"
+   },
+   {
+    "title": "MarketBeat: Cantor Fitzgerald EME target change",
+    "url": "https://www.marketbeat.com/instant-alerts/cantor-fitzgerald-issues-pessimistic-forecast-for-emcor-group-nyseeme-stock-price-2026-08-10/"
+   },
+   {
+    "title": "GuruFocus: EME shares fall 3.3% on August 25",
+    "url": "https://www.gurufocus.com/news/9052269/emcor-group-inc-eme-shares-fall-33-gf-value-says-still-overvalued"
+   },
+   {
+    "title": "WallStreetZen: AI pullback stocks",
+    "url": "https://www.wallstreetzen.com/news/ai-pullback-4-stocks-to-buy-on-the-dip"
+   }
+  ],
+  "summary": "The EMCOR sale was one of roughly 30 stocks sold from a dependent child's account around August 25, 2026, which points to an account-wide liquidation or strategy change rather than a view on EMCOR. I found no statement explaining why, and no evidence linking the trade to her committee work.",
+  "timeline": [
+   {
+    "date": "2025-11-17",
+    "event": "Dependent child account partially sold EME ($1,001-$15,000)."
+   },
+   {
+    "date": "2026-02-04",
+    "event": "Account bought EME ($1,001-$15,000)."
+   },
+   {
+    "date": "2026-02-27",
+    "event": "Account bought EME ($1,001-$15,000)."
+   },
+   {
+    "date": "2026-03-03",
+    "event": "Start of further small EME purchases, also reported on March 9 and 10."
+   },
+   {
+    "date": "2026-05-28",
+    "event": "Account partially sold EME ($1,001-$15,000)."
+   },
+   {
+    "date": "2026-07-22",
+    "event": "House passed the Stop Insider Trading Act, 232-198."
+   },
+   {
+    "date": "2026-07-30",
+    "event": "EMCOR beat Q2 estimates (EPS $9.06) and raised 2026 guidance to EPS of $32.00-$33.25; shares jumped from a prior close of $672.48."
+   },
+   {
+    "date": "2026-08-10",
+    "event": "Cantor Fitzgerald cut its EME price target from $1,123 to $1,047 but kept an Overweight rating."
+   },
+   {
+    "date": "2026-08-24",
+    "event": "Account was still making small purchases in other stocks, such as FWONK, LTH and ESE."
+   },
+   {
+    "date": "2026-08-25",
+    "event": "EME sold ($100,001-$250,000) alongside many other holdings; shares fell 3.3% to $739.87."
+   },
+   {
+    "date": "2026-09-09",
+    "event": "Sale disclosed, 15 days after the trade and within the 45-day limit."
+   },
+   {
+    "date": "2026-12-21",
+    "event": "EME closed at $690.30, 6.6% below the trade-date close (figure from the data you supplied)."
+   }
+  ]
+ },
+ "generated": "2026-12-23",
+ "id": "b61262d847f8",
+ "model": "claude-sonnet-5-6",
+ "price_context": {
+  "close_on_trade_date": 739.87,
+  "latest_close": 690.3,
+  "latest_date": "2026-12-21",
+  "pct_30d_before_trade": -0.7,
+  "pct_since_trade": -6.6
+ },
+ "searches": 8,
+ "trade": {
+  "asset": "EMCOR Group, Inc. Common Stock",
+  "chamber": "House",
+  "committees": [
+   "House Committee on Agriculture",
+   "House Committee on Science, Space, and Technology"
+  ],
+  "filed": "2026-09-09",
+  "location": "MD-6",
+  "name": "April McClain Delaney",
+  "party": "D",
+  "role": null,
+  "ticker": "EME",
+  "title": "Representative",
+  "trade_date": "2026-08-25",
+  "type": "Sale",
+  "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035408.pdf"
+ }
+}

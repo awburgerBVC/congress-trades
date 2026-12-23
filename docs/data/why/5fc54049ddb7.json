@@ -1,0 +1,165 @@
+{
+ "amounts": [
+  {
+   "amount": "$100,001 - $250,000",
+   "owner": "Spouse"
+  }
+ ],
+ "analysis": {
+  "caveats": "Disclosures give only dollar ranges and can be filed up to 45 days after a trade. Share count, cost basis, proceeds, remaining holdings and who directed the trade are unknown. I relied mainly on third-party trackers and news summaries of the filing and did not open the House Clerk document itself. At least one tracker flags a Disney sale dated after the filing date, so some dates in the report may contain errors. The later price rise says nothing about intent. The sale came before Amazon's October 29 earnings, but it was one of many sales and this timing is not evidence of wrongdoing.",
+  "committee_relevance": "Limited. Financial Services covers capital markets and financial institutions, and Oversight has a broad investigative remit. I found no hearing, bill, contract or briefing on either committee that connects specifically to Amazon around the trade. My search was not exhaustive on committee calendars.",
+  "likely_reasons": [
+   {
+    "confidence": "high",
+    "evidence": "Documented: on October 2 the spouse account also sold Apple, Microsoft and Costco ($250,001-$500,000 each), Alphabet, Walmart, Abbott, Visa, Mastercard, Nvidia, Tesla and others. Sessions reported a further Amazon sale of $15,001-$50,000 from his own holdings on October 27. Trackers show only sales for him in 2026. Inference: this looks like a deliberate reduction of stock holdings.",
+    "reason": "Part of a broad exit from individual stocks, not an Amazon-specific decision"
+   },
+   {
+    "confidence": "low",
+    "evidence": "Speculation: a multi-stock sale from a trust on one day is consistent with any of these. I found no source showing what was done with the proceeds or whether the account is professionally managed. Tax-loss selling cannot be assessed because cost basis is not disclosed.",
+    "reason": "Reallocation, cash needs, estate or trust planning, or an adviser's decision"
+   },
+   {
+    "confidence": "low",
+    "evidence": "Documented: the Senate failed to advance the Stop Insider Trading Act on September 30, two days before the sale. A new House version passed on December 9 and would bar new purchases and require advance notice of sales, without forcing divestment. Speculation: this could encourage a member to simplify holdings, but nothing links Sessions' decision to it, and his selling began before September 30.",
+    "reason": "Response to the debate over restricting congressional stock trading"
+   },
+   {
+    "confidence": "low",
+    "evidence": "Documented: the FTC and 22 states sued Amazon over advertising practices around August 31, and Amazon had raised its 2026 capital spending plan to about $220 billion. Speculation: these may have mattered, but the same-day sales also covered retailers, health care, payments and telecom, which argues against a tech-specific motive.",
+    "reason": "Reducing exposure to large technology stocks amid concern over AI spending or legal risk"
+   }
+  ],
+  "pattern": "Sessions is an active filer, with trackers counting several hundred trades since 2013, though totals differ by site. He has traded Amazon before; one tracker counts 6 purchases and 2 sales. Recent activity is overwhelmingly selling. 'Trust One' is a long-standing account, with spouse-owned trades reported in it in 2023. A 2022 Benzinga article, citing earlier reporting, said he had failed to properly disclose some 2021 trades. That history does not bear on the reason for this sale, and this filing came 25 days after the trade, within the 45-day limit.",
+  "sources": [
+   {
+    "title": "Disclosure Board: Pete Sessions report 20035563",
+    "url": "https://disclosureboard.com/filing/20035563/"
+   },
+   {
+    "title": "YieldTheory: Pete Sessions stock trades",
+    "url": "https://www.yieldtheory.app/politician-trades/pete-sessions"
+   },
+   {
+    "title": "AlphaScala: Pete Sessions stock trades",
+    "url": "https://alphascala.com/politicians/pete-sessions"
+   },
+   {
+    "title": "MarketBeat: Sessions sells Amazon",
+    "url": "https://www.marketbeat.com/instant-alerts/congress-rep-pete-sessions-sells-shares-of-amazoncom-inc-nasdaq-amzn-2026-10-29/"
+   },
+   {
+    "title": "Benzinga: Sessions keeps selling stocks (September 2026)",
+    "url": "https://www.benzinga.com/news/politics/26/09/61934074/congressman-with-11-5-million-in-trades-keeps-selling-stocks-heres-the-latest-moves"
+   },
+   {
+    "title": "Investing.com: Sessions Apple sale from IRA",
+    "url": "https://ca.investing.com/news/stock-market-news/pete-sessions-makes-significant-stock-sale-in-apple-from-his-ira-93CH-4850371"
+   },
+   {
+    "title": "Independent Center: Status of the congressional stock trading ban",
+    "url": "https://www.independentcenter.org/resources/congressional-stock-trading-ban-status"
+   },
+   {
+    "title": "Washington Post: House passes stock trading bill",
+    "url": "https://www.washingtonpost.com/politics/2026/12/09/house-passes-bill-banning-stock-trading-all-branches-government/"
+   },
+   {
+    "title": "Capital.com: Amazon forecast and FTC advertising lawsuit",
+    "url": "https://capital.com/en-int/analysis/amazon-stock-forecast-is-it-a-buy"
+   },
+   {
+    "title": "Yahoo Finance: Amazon valuation, FTC suit and capex",
+    "url": "https://finance.yahoo.com/markets/stocks/article/amazon-stock-is-trading-at-its-lowest-trailing-pe-ratio-in-years-despite-ai-boom-000819389.html"
+   },
+   {
+    "title": "Ad-hoc-news: Amazon close on October 2, 2026",
+    "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/amazon-com-stock-gains-1-33-percent-as-aws-growth-accelerates/70224420"
+   },
+   {
+    "title": "CNBC: Amazon Q3 2026 earnings",
+    "url": "https://www.cnbc.com/2026/10/29/amazon-amzn-q3-earnings-report-2026.html"
+   },
+   {
+    "title": "PelosiTracker: Sessions 2024 report showing Trust One trades",
+    "url": "https://pelositracker.app/filings/3d9cafc1297b96761881c4fc348794ce02d32ea12685c63089c37d8984651d22"
+   },
+   {
+    "title": "Benzinga: Sessions trading history (2022)",
+    "url": "https://benzinga.com/markets/asia/22/11/29621708/as-recession-fears-grow-this-congressman-buys-2-consumer-defensive-stocks-paying-consistent-dividend"
+   }
+  ],
+  "summary": "The October 2 sale from the spouse's 'Trust One' account was one of many same-day sales of large, well-known stocks, followed by more sales from Sessions' own accounts through late October. This points to a portfolio-wide reduction rather than a view on Amazon, though the reason for that reduction is not publicly known. I found nothing showing the trade was tied to his committee work or to non-public information.",
+  "timeline": [
+   {
+    "date": "2026-07-22",
+    "event": "House passes the original Stop Insider Trading Act, 232-198."
+   },
+   {
+    "date": "2026-08-31",
+    "event": "FTC and 22 states sue Amazon over advertising practices; Amazon disputes the claims."
+   },
+   {
+    "date": "2026-09-14",
+    "event": "Sessions sells Alphabet and AbbVie ($15,001-$50,000 each)."
+   },
+   {
+    "date": "2026-09-22",
+    "event": "Sessions reports an Apple sale of $100,001-$250,000 from an IRA."
+   },
+   {
+    "date": "2026-09-30",
+    "event": "Senate cloture vote on the stock trading bill fails, 53-47."
+   },
+   {
+    "date": "2026-10-02",
+    "event": "Spouse's Trust One account sells Amazon ($100,001-$250,000) along with many other stocks. AMZN closes at $251.52, up 1.33%."
+   },
+   {
+    "date": "2026-10-27",
+    "event": "Periodic transaction report filed. It also lists a $15,001-$50,000 Amazon sale by Sessions dated the same day."
+   },
+   {
+    "date": "2026-10-29",
+    "event": "Amazon reports Q3 results and shares fall more than 6% after hours, with negative free cash flow tied to AI investment."
+   },
+   {
+    "date": "2026-12-09",
+    "event": "House passes a new version of the Stop Insider Trading Act, 296-126."
+   },
+   {
+    "date": "2026-12-21",
+    "event": "AMZN closes at $269.62, 7.2% above the October 2 close (from the supplied price data)."
+   }
+  ]
+ },
+ "generated": "2026-12-23",
+ "id": "5fc54049ddb7",
+ "model": "claude-sonnet-5-6",
+ "price_context": {
+  "close_on_trade_date": 251.52,
+  "latest_close": 269.62,
+  "latest_date": "2026-12-21",
+  "pct_30d_before_trade": -1.4,
+  "pct_since_trade": 7.2
+ },
+ "searches": 8,
+ "trade": {
+  "asset": "Amazon.com, Inc. - Common Stock - F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Trust One",
+  "chamber": "House",
+  "committees": [
+   "House Committee on Financial Services",
+   "House Committee on Oversight and Government Reform"
+  ],
+  "filed": "2026-10-27",
+  "location": "TX-17",
+  "name": "Pete Sessions",
+  "party": "R",
+  "role": null,
+  "ticker": "AMZN",
+  "title": "Representative",
+  "trade_date": "2026-10-02",
+  "type": "Sale",
+  "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035563.pdf"
+ }
+}

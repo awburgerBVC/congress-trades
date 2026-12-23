@@ -1,0 +1,153 @@
+{
+ "amounts": [
+  {
+   "amount": "$100,001 - $250,000",
+   "owner": "Spouse"
+  }
+ ],
+ "analysis": {
+  "caveats": "Disclosures give only dollar ranges and can be filed up to 45 days late; this one was filed in 25 days. I relied on news reports and third-party trackers and did not open the original House Clerk filing. Some trackers label the GOOG sale 'self', though most show 'spouse'. One tracker shows a Disney sale dated 10-28 in a report filed 10-27, which suggests a date error in the filing or the data. Share count, cost basis, tax consequences and remaining holdings are unknown. The stock's later 15.9% fall does not show that the seller knew anything in advance, and nothing here indicates wrongdoing.",
+  "committee_relevance": "Sessions sits on Financial Services (reported to include its Capital Markets Subcommittee) and Oversight and Government Reform. Neither is the main venue for antitrust, which is generally Judiciary's area. Oversight has a broad remit that can reach technology companies. I found no Alphabet-related hearing, briefing or action by either committee near the trade date, but I did not search committee calendars specifically.",
+  "likely_reasons": [
+   {
+    "confidence": "high",
+    "evidence": "Documented: on 2026-10-02 the spouse also sold AAPL, MSFT, COST, AMZN, NVDA, WMT, ABT, V, MA and others. Sales continued through late October, including in Sessions' own accounts. The report has been described as 32 sales across 28 tickers, and Benzinga reported that his 2026 trades were all sales.",
+    "reason": "Part of a portfolio-wide reduction in individual stocks, not an Alphabet-specific decision"
+   },
+   {
+    "confidence": "low",
+    "evidence": "Inference. MarketBeat reports the GOOG shares were in an account labeled 'TRUST ONE', and many names were sold at once. I found nothing saying whether the account is professionally managed or what the money was for. High interest rates may have been a market concern around then, but nothing ties them to this decision.",
+    "reason": "Trust or account-level rebalancing, de-risking or raising cash, possibly handled by an adviser"
+   },
+   {
+    "confidence": "low",
+    "evidence": "Speculation. A Senate cloture vote on a trading-ban bill failed on 2026-09-30, and the election was on 2026-11-03. Against this: the House bill did not require selling existing holdings, and Sessions has publicly called a ban 'silly'.",
+    "reason": "Cutting exposure ahead of possible new trading restrictions or political scrutiny around the election"
+   },
+   {
+    "confidence": "low",
+    "evidence": "Speculation. The sale came 26 days before the 2026-10-28 report, which disappointed. But non-tech stocks such as Costco, Abbott and TJX were sold the same day, which points away from an Alphabet-specific motive. AI spending worries were publicly discussed before the report.",
+    "reason": "A view on Alphabet or big-tech valuations ahead of Q3 earnings"
+   }
+  ],
+  "pattern": "Sessions is an active discloser. His household's recent activity is heavily weighted to sales: one tracker counts 3 purchases and 39 sales for 2025-2026. Before the GOOG sale he sold GOOGL on 2026-09-14. Older filings show spouse trades in large tech names, including small NVDA and MSFT purchases in 2024, and Google shares in an IRA around 2015. Trackers report very different all-time totals, so long-run counts are unreliable.",
+  "sources": [
+   {
+    "title": "YieldTheory: Pete Sessions stock trades",
+    "url": "https://www.yieldtheory.app/politician-trades/pete-sessions"
+   },
+   {
+    "title": "MarketBeat: Alphabet stock unloaded by Rep. Pete Sessions",
+    "url": "https://www.marketbeat.com/instant-alerts/congress-alphabet-nasdaq-goog-stock-unloaded-by-rep-pete-sessions-2026-10-29/"
+   },
+   {
+    "title": "Finbold: Sessions' big tech stock trades",
+    "url": "https://finbold.com/u-s-politician-makes-super-suspicious-big-tech-stock-trades/"
+   },
+   {
+    "title": "Shikshan Nivesh: Pete Sessions stock trades",
+    "url": "https://shikshannivesh.com/congress/pete-sessions"
+   },
+   {
+    "title": "Benzinga: Sessions says ban on stock trading is silly",
+    "url": "https://www.benzinga.com/news/politics/26/11/63658174/republican-congressman-who-has-made-14-million-in-trades-says-ban-on-stock-trading-silly"
+   },
+   {
+    "title": "Penblock: Sessions discloses trades in ABBV, GOOGL",
+    "url": "https://penblock.com/events/rep-pete-sessions-discloses-trade-s-in-abbv-googl-6b5b4f5a-827a-4b89-abe6-f8711b92f6fa"
+   },
+   {
+    "title": "NexusTrade: Pete Sessions disclosures",
+    "url": "https://nexustrade.io/research/congress/pete-sessions"
+   },
+   {
+    "title": "Independent Center: Status of the congressional stock trading ban",
+    "url": "https://www.independentcenter.org/resources/congressional-stock-trading-ban-status"
+   },
+   {
+    "title": "Washington Post: House passes bill banning stock trading",
+    "url": "https://www.washingtonpost.com/politics/2026/12/09/house-passes-bill-banning-stock-trading-all-branches-government/"
+   },
+   {
+    "title": "Bloomberg: Alphabet reports disappointing results",
+    "url": "https://www.bloomberg.com/news/articles/2026-10-28/alphabet-reports-disappointing-revenue-income-shares-drop"
+   },
+   {
+    "title": "CNN: Alphabet's worst day",
+    "url": "https://www.cnn.com/2026/10/29/investing/alphabet-google-stock-ai"
+   },
+   {
+    "title": "Chamberlight: Rep. Pete Sessions",
+    "url": "https://chamberlight.com/representatives/pete-sessions-texas-house"
+   }
+  ],
+  "summary": "The $100,001-$250,000 sale of GOOG, listed as the spouse's, happened the same day as many other large-company sales, so it most likely reflects a broad reduction in individual stocks rather than a view on Alphabet. Why the household was selling is not publicly known from what I found, and I found no evidence linking the trade to Sessions' committee work or to non-public information.",
+  "timeline": [
+   {
+    "date": "2026-09-14",
+    "event": "Sessions (self, reportedly an IRA) sold $15,001-$50,000 of Alphabet Class A (GOOGL)"
+   },
+   {
+    "date": "2026-09-22",
+    "event": "Spouse sale of $100,001-$250,000 of Apple disclosed"
+   },
+   {
+    "date": "2026-09-30",
+    "event": "Senate cloture vote on the Stop Insider Trading Act failed 53-47"
+   },
+   {
+    "date": "2026-10-02",
+    "event": "Spouse sold GOOG ($100,001-$250,000; close $340.35) along with many other stocks"
+   },
+   {
+    "date": "2026-10-27",
+    "event": "Periodic transaction report filed, 25 days after the GOOG trade and within the 45-day limit"
+   },
+   {
+    "date": "2026-10-28",
+    "event": "Alphabet reported Q3 results that missed expectations, with heavy AI spending and negative free cash flow"
+   },
+   {
+    "date": "2026-10-29",
+    "event": "Alphabet shares fell sharply (Class A down about 12.6%)"
+   },
+   {
+    "date": "2026-11-03",
+    "event": "Sessions re-elected (unofficial result)"
+   },
+   {
+    "date": "2026-12-09",
+    "event": "House passed a revised Stop Insider Trading Act 296-126 and sent it to the Senate"
+   }
+  ]
+ },
+ "generated": "2026-12-23",
+ "id": "cb6f3f1f7d84",
+ "model": "claude-sonnet-5-6",
+ "price_context": {
+  "close_on_trade_date": 340.35,
+  "latest_close": 285.87,
+  "latest_date": "2026-12-21",
+  "pct_30d_before_trade": 2.0,
+  "pct_since_trade": -15.9
+ },
+ "searches": 8,
+ "trade": {
+  "asset": "Alphabet Inc. - Class C Capital Stock",
+  "chamber": "House",
+  "committees": [
+   "House Committee on Financial Services",
+   "House Committee on Oversight and Government Reform"
+  ],
+  "filed": "2026-10-27",
+  "location": "TX-17",
+  "name": "Pete Sessions",
+  "party": "R",
+  "role": null,
+  "ticker": "GOOG",
+  "title": "Representative",
+  "trade_date": "2026-10-02",
+  "type": "Sale",
+  "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035563.pdf"
+ }
+}

@@ -1,0 +1,173 @@
+{
+ "amounts": [
+  {
+   "amount": "$250,001 - $500,000",
+   "owner": "Spouse"
+  }
+ ],
+ "analysis": {
+  "caveats": "Amounts are only ranges, and reports can be filed up to 45 days after a trade (this one took 25). I did not open the original filing for this trade, so account details and the full-sale label rest on the supplied data and third-party aggregators. Those aggregators disagree on total trade counts and some dates. I found no information on whether the trust is professionally managed, who directed the sales, its cost basis or any tax motive. The later price drop does not show foresight or wrongdoing: the stock first rose after the sale.",
+  "committee_relevance": "Sessions chairs the Oversight Subcommittee on Government Operations and sits on Financial Services. Microsoft is a technology company, and government operations or cybersecurity topics could touch it in a general way. The 2026 hearings I saw covered fraud, identity verification and Defense Department financial management. I found no hearing, contract action or briefing tying these committees to Microsoft around the trade. My search on this was limited.",
+  "likely_reasons": [
+   {
+    "confidence": "high",
+    "evidence": "Same-day spouse sales included AAPL, COST, AMZN, GOOG, WMT, ABT, V, MA, NVDA, TSLA and others. One aggregator labels them full sales. Further sales, some in the member's own name, followed through late October. This establishes the breadth of the selling, not its motive.",
+    "reason": "Part of a broad liquidation or restructuring of the trust account and household portfolio"
+   },
+   {
+    "confidence": "low",
+    "evidence": "The House passed a first Stop Insider Trading Act on July 22, 2026, and one tracker records Sessions voting yes. It barred new purchases and required advance notice of sales. Reporting indicates it later failed a Senate procedural vote, and it was not law at the trade date. Neither House version described requires divestment, and I found nothing from Sessions linking the sales to it.",
+    "reason": "Moving out of individual stocks as trading-ban legislation advanced (speculative)"
+   },
+   {
+    "confidence": "low",
+    "evidence": "MSFT rose 37.5% in the September quarter after falling 22.9% in the first half. The sale also came before the October 28 earnings report and the November 3 election. The breadth of the selling makes a Microsoft-specific view less likely.",
+    "reason": "Taking gains or reducing risk after a strong quarter (inference)"
+   },
+   {
+    "confidence": "low",
+    "evidence": "A large multi-stock sale from a trust is consistent with these, but I found no documents or reporting showing any of them.",
+    "reason": "Household cash need, estate or trust planning (speculative)"
+   }
+  ],
+  "pattern": "Aggregators show earlier small MSFT purchases ($1,001-$15,000) in February, September and December 2024, with the December one listed as a spouse trade. One tracker counts 17 MSFT trades over time: 14 buys and 3 sales. The October 2026 sale is far larger than those 2024 purchases. Recent activity across the portfolio has been overwhelmingly selling. No other MSFT trades by the member appear in the last 180 days.",
+  "sources": [
+   {
+    "title": "Yield Theory: Pete Sessions stock trades",
+    "url": "https://www.yieldtheory.app/politician-trades/pete-sessions"
+   },
+   {
+    "title": "StockTools: Pete Sessions stock trades",
+    "url": "https://stocktools.ai/congress/pete-sessions"
+   },
+   {
+    "title": "AlphaScala: Pete Sessions trades and portfolio",
+    "url": "https://alphascala.com/politicians/pete-sessions"
+   },
+   {
+    "title": "MarketBeat: Microsoft stock sale reported by Rep. Pete Sessions",
+    "url": "https://www.marketbeat.com/instant-alerts/congress-microsoft-nasdaq-msft-stock-sale-reported-by-rep-pete-sessions-2026-10-29/"
+   },
+   {
+    "title": "Shikshan Nivesh: Pete Sessions stock trades",
+    "url": "https://shikshannivesh.com/congress/pete-sessions"
+   },
+   {
+    "title": "TheMoneyGPS: Pete Sessions disclosures",
+    "url": "https://themoneygps.com/congress-trades/pete-sessions"
+   },
+   {
+    "title": "Yahoo Finance: Microsoft stock up nearly 39% since June 30",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-stock-nearly-39-since-154640166.html"
+   },
+   {
+    "title": "Gate: Microsoft record close on 13 October 2026",
+    "url": "https://www.gate.com/news/detail/microsoft-stocks-close-at-54345-record-on-13-october-2026-24951012"
+   },
+   {
+    "title": "Timothy Sykes: MSFT cloud and AI growth (earnings)",
+    "url": "https://www.timothysykes.com/news/microsoft-corporation-msft-news-2026_10_29/"
+   },
+   {
+    "title": "Rep. Steil: House passes congressional stock trading ban",
+    "url": "https://steil.house.gov/media/press-releases/house-passes-steil-s-congressional-stock-trading-ban"
+   },
+   {
+    "title": "Capitol Markets: How Congress voted on the stock trading ban",
+    "url": "https://capitolmarkets.org/research/stock-trading-ban-vote"
+   },
+   {
+    "title": "AllAboutLawyer: House stock trading ban bill",
+    "url": "https://allaboutlawyer.com/house-stock-trading-ban-bill/"
+   },
+   {
+    "title": "Washington Post: House passes bill banning stock trading",
+    "url": "https://www.washingtonpost.com/politics/2026/12/09/house-passes-bill-banning-stock-trading-all-branches-government/"
+   },
+   {
+    "title": "Ballotpedia: House Oversight and Government Reform Committee",
+    "url": "https://ballotpedia.org/United_States_House_of_Representatives_Committee_on_Oversight_and_Government_Reform"
+   },
+   {
+    "title": "AP via KVUE: Sessions wins re-election",
+    "url": "https://www.kvue.com/article/syndication/associatedpress/republican-pete-sessions-wins-reelection-to-us-house-in-texas-17th-congressional-district/616-83f7160e-76fb-453d-8b5d-c77d683fd386"
+   }
+  ],
+  "summary": "The October 2 Microsoft sale from the spouse's 'Trust One' account was one of at least 16 large-company stock sales that account made the same day, followed by more selling later in October. This points to a portfolio-wide liquidation or restructuring rather than a Microsoft-specific decision, but I found no public statement explaining why.",
+  "timeline": [
+   {
+    "date": "2026-07-22",
+    "event": "House passes the first version of the Stop Insider Trading Act, 232-198."
+   },
+   {
+    "date": "2026-09-14",
+    "event": "Sessions' own account sells ABBV and GOOGL ($15,001-$50,000 each)."
+   },
+   {
+    "date": "2026-09-22",
+    "event": "Spouse account sells AAPL ($100,001-$250,000)."
+   },
+   {
+    "date": "2026-10-02",
+    "event": "Spouse account sells MSFT ($250,001-$500,000) at a time when the stock closed at $517.53, alongside many other holdings."
+   },
+   {
+    "date": "2026-10-13",
+    "event": "MSFT sets a record close of $543.45, above the sale-date close."
+   },
+   {
+    "date": "2026-10-14",
+    "event": "A further run of sales is under way, including CVX and XOM, continuing into late October."
+   },
+   {
+    "date": "2026-10-27",
+    "event": "Periodic transaction report covering the October 2 sale is filed, 25 days after the trade."
+   },
+   {
+    "date": "2026-10-28",
+    "event": "Scheduled release of Microsoft's fiscal Q1 2027 results, which were reported as beating expectations."
+   },
+   {
+    "date": "2026-11-03",
+    "event": "Sessions wins re-election in TX-17."
+   },
+   {
+    "date": "2026-12-09",
+    "event": "House passes a broader version of the stock purchase ban, 296-126. It still needed Senate passage."
+   },
+   {
+    "date": "2026-12-21",
+    "event": "MSFT at $458.76, 11.2% below the sale-date close (from the price data supplied)."
+   }
+  ]
+ },
+ "generated": "2026-12-23",
+ "id": "1f7c26db728d",
+ "model": "claude-sonnet-5-6",
+ "price_context": {
+  "close_on_trade_date": 517.53,
+  "latest_close": 458.76,
+  "latest_date": "2026-12-21",
+  "pct_30d_before_trade": 4.2,
+  "pct_since_trade": -11.2
+ },
+ "searches": 8,
+ "trade": {
+  "asset": "Microsoft Corporation - Common - Stock F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Trust One",
+  "chamber": "House",
+  "committees": [
+   "House Committee on Financial Services",
+   "House Committee on Oversight and Government Reform"
+  ],
+  "filed": "2026-10-27",
+  "location": "TX-17",
+  "name": "Pete Sessions",
+  "party": "R",
+  "role": null,
+  "ticker": "MSFT",
+  "title": "Representative",
+  "trade_date": "2026-10-02",
+  "type": "Sale",
+  "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035563.pdf"
+ }
+}

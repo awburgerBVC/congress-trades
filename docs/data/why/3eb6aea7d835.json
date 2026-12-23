@@ -1,0 +1,168 @@
+{
+ "amounts": [
+  {
+   "amount": "$100,001 - $250,000",
+   "owner": "Joint"
+  }
+ ],
+ "analysis": {
+  "caveats": "Amounts are ranges, so the exact size and the share of the XOM position sold are unknown. 'Partial' indicates some shares were retained at that time. 'Joint' is the disclosed owner code even though the account is a foundation. I relied partly on third-party trackers and news summaries and saw only excerpts of the official filings. I did not search for every company or analyst event around the date, or for the foundation's tax returns. No public explanation for this specific sale turned up. The 2.5% price decline since the trade says nothing about intent.",
+  "committee_relevance": "At the time of the trade Hern was a House member on Ways and Means, which handles taxes, so oil company taxation such as a windfall profits excise tax would fall within its area. The windfall tax push I found was led by Democrats, including a Senate bill from Sen. Whitehouse. I found no Ways and Means action or non-public briefing on it near August 31. The overlap in jurisdiction is not evidence of wrongdoing.",
+  "likely_reasons": [
+   {
+    "confidence": "medium",
+    "evidence": "Documented: filing 20035491 shows August 31 sales from the foundation including XOM and TJX. Other reports of the same filing show Devon, PTC and more sold that day, with further sales in September. A few small purchases (Chubb, Coca-Cola) also occurred. Inference: the breadth points to a portfolio-level decision rather than a view on Exxon alone.",
+    "reason": "Part of a broad reduction of individual stock positions in Hern-linked accounts"
+   },
+   {
+    "confidence": "low",
+    "evidence": "In January 2026 a Hern spokesperson said a longtime adviser handled the family trust's trades and Hern had no role. This sale was in the family foundation, so applying the statement to it is an inference.",
+    "reason": "Trade chosen by a financial adviser"
+   },
+   {
+    "confidence": "low",
+    "evidence": "XOM rose on August 31 as oil climbed after US-Iran strikes, and Devon (same day) and Chevron (September 23) were also sold. Speculation: nothing states that this was the motive.",
+    "reason": "Taking gains or trimming energy exposure during a war-driven oil rally"
+   },
+   {
+    "confidence": "low",
+    "evidence": "Speculation based only on the account being a family foundation. I did not check its grant records or tax filings.",
+    "reason": "Raising cash for foundation grants or other foundation needs"
+   }
+  ],
+  "pattern": "Trackers show a $1,001-$15,000 XOM purchase in December 2024, the July 2026 share exchange (a corporate reorganization, not a discretionary trade, although at least one site labels it a sale) and this August 2026 sale. Hern trades very frequently; one tracker counts 243 trades in 2025-2026, 197 of them sales, though its coverage differs from other trackers. A March 2026 NOTUS analysis said some earlier disclosures appeared late; his office disputed that.",
+  "sources": [
+   {
+    "title": "House Periodic Transaction Report 20035491 (Kevin Hern)",
+    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf"
+   },
+   {
+    "title": "Kevin Hern annual financial disclosure for 2025",
+    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075834.pdf"
+   },
+   {
+    "title": "ExxonMobil Holdings Form 10-Q (redomiciliation)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0002115436/000211543626000020/xom-20260930.htm"
+   },
+   {
+    "title": "MarketBeat: ExxonMobil stock sold by Rep. Kevin Hern",
+    "url": "https://www.marketbeat.com/instant-alerts/congress-exxonmobil-nyse-xom-stock-sold-by-rep-kevin-hern-2026-09-29/"
+   },
+   {
+    "title": "MarketBeat: Devon Energy stock unloaded by Rep. Kevin Hern",
+    "url": "https://www.marketbeat.com/instant-alerts/congress-devon-energy-nyse-dvn-stock-unloaded-by-rep-kevin-hern-2026-09-29/"
+   },
+   {
+    "title": "MarketBeat: Chevron stock sale reported by Rep. Kevin Hern",
+    "url": "https://www.marketbeat.com/instant-alerts/congress-chevron-nyse-cvx-stock-sale-reported-by-rep-kevin-hern-2026-10-15/"
+   },
+   {
+    "title": "YieldTheory: Kevin Hern stock trades",
+    "url": "https://www.yieldtheory.app/politician-trades/kevin-hern"
+   },
+   {
+    "title": "YieldTheory: XOM congressional trades",
+    "url": "https://www.yieldtheory.app/politician-trades/ticker/XOM"
+   },
+   {
+    "title": "American Investigator: Kevin Hern is set to join the Senate",
+    "url": "https://americaninvestigator.substack.com/p/kevin-hern-is-set-to-join-the-senate"
+   },
+   {
+    "title": "AD HOC NEWS: Exxon Mobil rises as oil prices lift energy shares (Aug 31, 2026)",
+    "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/exxon-mobil-stock-rises-as-oil-prices-lift-energy-shares/70031263"
+   },
+   {
+    "title": "AD HOC NEWS: Exxon eases as oil slides (Aug 26, 2026)",
+    "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/exxon-mobil-stock-eases-as-oil-slide-tests-record-high-ambitions/70002529"
+   },
+   {
+    "title": "NPR: Oil companies report sky-high profits",
+    "url": "https://www.npr.org/2026/07/31/nx-s1-5910660/big-oil-earnings-q2-2026"
+   },
+   {
+    "title": "CNBC: Exxon told senators a windfall tax would raise fuel costs",
+    "url": "https://www.cnbc.com/2026/12/15/exxon-windfall-tax-iran-war-oil-profits.html"
+   },
+   {
+    "title": "Informed Ballot: Kevin Hern (summarizes NOTUS late-filing analysis)",
+    "url": "https://informedballot.org/candidate/ok-kevin-hern-u-s-senate"
+   }
+  ],
+  "summary": "The August 31 partial sale of $100,001-$250,000 in XOM came from the Hern Family Foundation and was one of many sales disclosed around that date, including other energy and non-energy stocks. A portfolio restructuring or routine management is the most plausible reading, though the actual reason is not public, and I found no evidence linking the sale to non-public information.",
+  "timeline": [
+   {
+    "date": "2024-12-10",
+    "event": "Hern discloses a $1,001-$15,000 XOM purchase (joint)."
+   },
+   {
+    "date": "2026-02-28",
+    "event": "US and Israel begin military strikes on Iran; oil markets are later disrupted."
+   },
+   {
+    "date": "2026-07-01",
+    "event": "Exxon completes its Texas redomiciliation, exchanging shares one-for-one. Hern's filing dates the exchange July 2 in some trackers and July 1 in another."
+   },
+   {
+    "date": "2026-07-31",
+    "event": "Exxon reports Q2 profit of about $14.5 billion, roughly double a year earlier. The CEO criticizes windfall tax proposals."
+   },
+   {
+    "date": "2026-08-26",
+    "event": "Oil and XOM pull back as Iran-related supply risk appears to ease."
+   },
+   {
+    "date": "2026-08-31",
+    "event": "Foundation partially sells XOM as oil rises after weekend US-Iran strikes; many other holdings are sold the same day."
+   },
+   {
+    "date": "2026-09-23",
+    "event": "Foundation discloses further sales, including Chevron and Devon."
+   },
+   {
+    "date": "2026-09-25",
+    "event": "XOM sale is filed, 25 days after the trade and within the 45-day limit."
+   },
+   {
+    "date": "2026-11-03",
+    "event": "Hern wins the Oklahoma Senate election."
+   },
+   {
+    "date": "2026-11-30",
+    "event": "Date Hern was scheduled to join the Senate, according to a late-November report."
+   },
+   {
+    "date": "2026-12-15",
+    "event": "CNBC reports that Exxon had written to Senators Warren and Whitehouse in September opposing an excessive windfall tax."
+   }
+  ]
+ },
+ "generated": "2026-12-23",
+ "id": "3eb6aea7d835",
+ "model": "claude-sonnet-5-6",
+ "price_context": {
+  "close_on_trade_date": 160.95,
+  "latest_close": 155.9,
+  "latest_date": "2026-12-21",
+  "pct_30d_before_trade": 4.2,
+  "pct_since_trade": -2.5
+ },
+ "searches": 8,
+ "trade": {
+  "asset": "ExxonMobil Holdings Corporation Common Stock",
+  "chamber": "House",
+  "committees": [
+   "House Committee on Ways and Means"
+  ],
+  "filed": "2026-09-25",
+  "location": "OK",
+  "name": "Kevin Hern",
+  "party": "R",
+  "role": null,
+  "ticker": "XOM",
+  "title": "Senator",
+  "trade_date": "2026-08-31",
+  "type": "Sale (partial)",
+  "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf"
+ }
+}
