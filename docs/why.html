@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why this trade? · Congress Trade Watch</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="why-wrap" id="main">
+  <a class="back" href="./">← All trades</a>
+  <div id="content" class="muted">Loading…</div>
+</main>
+<script>
+(() => {
+  const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const safeUrl = (u) => /^https?:\/\//i.test(u || "") ? u : "#";
+  const fmtDate = (iso) => {
+    if (!iso || !/^\d{4}-\d{2}-\d{2}/.test(iso)) return esc(iso || "—");
+    const [y, m, d] = iso.slice(0, 10).split("-").map(Number);
+    return new Date(y, m - 1, d).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
+  };
+  const PARTY = { D: "Democrat", R: "Republican", I: "Independent" };
+  const id = new URLSearchParams(location.search).get("id") || "";
+  const el = document.getElementById("content");
+  if (!/^[a-z0-9]{6,20}$/i.test(id)) { el.textContent = "Missing or invalid research id."; return; }
+
+  fetch(`data/why/${id}.json`, { cache: "no-cache" }).then((r) => { if (!r.ok) throw new Error("not found"); return r.json(); }).then((d) => {
+    const t = d.trade || {}, a = d.analysis || {}, pc = d.price_context || {};
+    const kind = (t.type || "").startsWith("Purchase") ? "buy" : (t.type || "").startsWith("Sale") ? "sell" : "ex";
+    const verb = kind === "buy" ? "bought" : kind === "sell" ? "sold" : "exchanged";
+    const base = kind === "buy" ? "buy" : kind === "sell" ? "sell" : "exchange";
+    document.title = `${t.name} ${verb} ${t.ticker} · Why?`;
+    const pct = (v) => v == null ? "—" : `<span class="${v >= 0 ? "up" : "down"}">${v >= 0 ? "+" : "−"}${Math.abs(v).toFixed(1)}%</span>`;
+    const timeline = (a.timeline || []).slice().sort((x, y) => String(x.date).localeCompare(String(y.date)));
+    if (t.trade_date && !timeline.some((x) => x.date === t.trade_date)) timeline.push({ date: t.trade_date, event: `Trade: ${t.name} ${verb} ${t.ticker}`, _trade: true });
+    timeline.sort((x, y) => String(x.date).localeCompare(String(y.date)));
+    el.className = "";
+    el.innerHTML = `
+      <div class="why-head">
+        <div class="muted">${esc(t.title || "")} · ${esc(PARTY[t.party] || "")} · ${esc(t.location || "")}${t.role ? " · " + esc(t.role) : ""}</div>
+        <h1>Why did ${esc(t.name)} ${base} ${esc(t.ticker)}?</h1>
+        <div class="sub">${esc(t.asset || "")}</div>
+      </div>
+      <div class="facts">
+        <div class="kpi"><div class="label">Traded</div><div class="value tnum">${fmtDate(t.trade_date)}</div><div class="sub">filed ${fmtDate(t.filed)}</div></div>
+        <div class="kpi"><div class="label">Amount</div><div class="value tnum" style="font-size:15px;white-space:normal">${(d.amounts || []).map((x) => esc(x.amount)).join("<br>")}</div><div class="sub">${(d.amounts || []).map((x) => esc(x.owner)).join(", ")}</div></div>
+        <div class="kpi"><div class="label">30 days before</div><div class="value tnum">${pct(pc.pct_30d_before_trade)}</div><div class="sub">stock move into the trade</div></div>
+        <div class="kpi"><div class="label">Since trade</div><div class="value tnum">${pct(pc.pct_since_trade)}</div><div class="sub">as of ${fmtDate(pc.latest_date)}</div></div>
+      </div>
+      <div class="summary">${esc(a.summary || "No summary.")}</div>
+      ${(a.likely_reasons || []).length ? `<div class="section"><h2>Possible reasons</h2>${a.likely_reasons.map((r) => `
+        <div class="reason"><div class="r-head"><span>${esc(r.reason)}</span><span class="conf conf-${esc((r.confidence || "low").toLowerCase())}">${esc(r.confidence || "low")} confidence</span></div>
+        ${r.evidence ? `<p>${esc(r.evidence)}</p>` : ""}</div>`).join("")}</div>` : ""}
+      ${timeline.length ? `<div class="section"><h2>Timeline</h2><ul class="timeline">${timeline.map((x) => `<li class="${x._trade || x.date === t.trade_date ? "trade" : ""}"><time>${fmtDate(x.date)}</time>${esc(x.event)}</li>`).join("")}</ul></div>` : ""}
+      ${a.committee_relevance ? `<div class="section"><h2>Committee connection</h2><p>${esc(a.committee_relevance)}</p>${(t.committees || []).length ? `<p class="muted">Committees: ${t.committees.map(esc).join(" · ")}</p>` : ""}</div>` : ""}
+      ${a.pattern ? `<div class="section"><h2>Trading pattern</h2><p>${esc(a.pattern)}</p></div>` : ""}
+      ${a.caveats ? `<div class="section"><h2>Caveats</h2><p>${esc(a.caveats)}</p></div>` : ""}
+      ${(a.sources || []).length ? `<div class="section"><h2>Sources</h2><ol class="sources">${a.sources.map((s) => `<li><a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener nofollow">${esc(s.title || s.url)}</a></li>`).join("")}</ol></div>` : ""}
+      <div class="disclaimer">
+        AI-generated research (${esc(d.model || "Claude")}, ${esc(String(d.searches ?? "?"))} web searches, ${fmtDate(d.generated)}). It combines documented facts with informed speculation about motive; the member's actual reasons are not disclosed. Nothing here is an allegation of wrongdoing or investment advice.
+        ${t.url ? `<br><a href="${esc(safeUrl(t.url))}" target="_blank" rel="noopener">View the original disclosure ↗</a>` : ""}
+      </div>`;
+  }).catch(() => { el.textContent = "This research note isn't available yet. It's generated during the next scheduled update."; });
+})();
+</script>
+</body>
+</html>

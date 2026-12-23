@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Congress Trade Watch</title>
+<meta name="description" content="Stock trades disclosed by members of the U.S. Congress over the last 180 days.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="brand">
+      <h1>Congress Trade Watch</h1>
+      <p>Stock trades disclosed by members of Congress · last 180 days</p>
+    </div>
+    <div class="meta" id="meta">Loading…</div>
+  </header>
+
+  <div id="banner"></div>
+
+  <section class="kpis" id="kpis"></section>
+
+  <section class="filters" id="filters">
+    <input type="search" id="q" placeholder="Search politician, ticker or company" autocomplete="off">
+    <button class="btn ftoggle" id="ftoggle" type="button">Filters</button>
+    <select id="f-chamber"><option value="">Both chambers</option><option>Senate</option><option>House</option></select>
+    <select id="f-party"><option value="">All parties</option><option value="D">Democrat</option><option value="R">Republican</option><option value="I">Independent</option></select>
+    <select id="f-type"><option value="">Buys &amp; sells</option><option value="buy">Purchases</option><option value="sell">Sales</option><option value="ex">Exchanges</option></select>
+    <select id="f-state"><option value="">All states</option></select>
+    <select id="f-owner"><option value="">Any owner</option><option>Self</option><option>Spouse</option><option>Joint</option><option>Child</option></select>
+    <select id="f-days"><option value="">Traded: last 180 days</option><option value="7">Last 7 days</option><option value="30">Last 30 days</option><option value="60">Last 60 days</option><option value="90">Last 90 days</option></select>
+    <select id="f-min"><option value="">Any amount</option><option value="15001">$15K+</option><option value="50001">$50K+</option><option value="100001">$100K+</option><option value="250001">$250K+</option><option value="1000001">$1M+</option></select>
+    <label class="chip-toggle" id="f-why-wrap"><input type="checkbox" id="f-why"> Has explanation</label>
+    <select id="sort-mobile" class="sort-mobile" aria-label="Sort">
+      <option value="filed:desc">Newest filed</option><option value="trade_date:desc">Newest trade</option>
+      <option value="amount_mid:desc">Largest amount</option><option value="perf:desc">Best since trade</option>
+      <option value="perf:asc">Worst since trade</option><option value="name:asc">Politician A–Z</option>
+    </select>
+  </section>
+
+  <div class="results-bar">
+    <span class="active-filters"><span id="count"></span><span class="active-filters" id="active"></span></span>
+    <span class="active-filters"><button class="btn sm" id="reset">Reset filters</button><button class="btn sm" id="csv" title="Download the filtered rows as CSV">Download CSV</button></span>
+  </div>
+
+  <div class="table-card">
+    <table>
+      <thead><tr id="head"></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+    <div class="empty" id="empty" hidden>No trades match these filters.</div>
+  </div>
+  <div class="cards" id="cards"></div>
+  <div class="pager" id="pager"></div>
+
+  <footer>
+    Source: official Periodic Transaction Reports from the
+    <a href="https://disclosures-clerk.house.gov/FinancialDisclosure" target="_blank" rel="noopener">House Clerk</a> and
+    <a href="https://efdsearch.senate.gov/" target="_blank" rel="noopener">Senate eFD</a>, refreshed every 6 hours.
+    Members disclose a dollar <em>range</em>, not shares or price, and may file up to 45 days after a trade.
+    <b>Price (est.)</b> is the closing price on the trade date; <b>Shares (est.)</b> is the range midpoint ÷ that price.
+    <b>Since trade</b> is the stock's total return from the trade-date close to the latest close (for sales, how the stock moved after it was sold).
+    Explanations for trades over $150K (estimated) are AI-generated research and partly speculative. Stocks and ETFs with tickers only; scanned paper filings can't be read.
+    Prices from Yahoo Finance. Not investment advice.
+  </footer>
+</div>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-hidden="true"></aside>
+
+<script src="app.js"></script>
+</body>
+</html>
