@@ -39,7 +39,7 @@
 
   // ---------- columns
   const COLS = [
-    { key: "name", label: "Politician", render: (r) => `<div class="who"><b><a class="linkish" href="#" data-filter-name="${esc(r.name)}">${esc(r.name)}</a>${r.former ? '<span class="former">former</span>' : ""}</b>${r.role ? `<small>${esc(r.role)}</small>` : ""}</div>` },
+    { key: "name", label: "Politician", render: (r) => `<div class="who"><b><a class="linkish" href="#" data-filter-name="${esc(r.name)}">${esc(r.name)}</a></b>${r.role ? `<small>${esc(r.role)}</small>` : ""}</div>` },
     { key: "title", label: "Title", render: (r) => esc(r.title === "Representative" ? "Rep." : r.title === "Resident Commissioner" ? "Res. Comm." : r.title) },
     { key: "party", label: "Party", render: (r) => partyBadge(r.party) },
     { key: "location", label: "From", render: (r) => esc(r.location || r.state || "—") },
@@ -48,7 +48,7 @@
     { key: "trade_date", label: "Traded", render: (r) => fmtDate(r.trade_date) },
     { key: "filed", label: "Filed", render: (r) => fmtDate(r.filed) },
     { key: "est_price", label: "Price", num: true, render: (r) => r.est_price == null ? '<span class="muted">—</span>' : money(r.est_price) + '<span class="est">est</span>' },
-    { key: "est_shares", label: "Shares", num: true, render: (r) => r.est_shares == null ? '<span class="muted">—</span>' : "~" + r.est_shares.toLocaleString() + '<span class="est">est</span>' },
+    { key: "est_shares", label: "Shares", num: true, render: (r) => r.est_shares == null ? '<span class="muted">—</span>' : r.shares ? `<span title="Share count stated in the filing">${r.shares.toLocaleString()}</span>` : "~" + r.est_shares.toLocaleString() + '<span class="est">est</span>' },
     { key: "amount_mid", label: "Amount", num: true, render: (r) => `<span title="${esc(r.amount)}">${shortAmt(r)}</span>` },
     { key: "perf", label: "Since trade", num: true, render: (r) => pct(r.perf) },
     { key: "why", label: "Why", render: whyCell },
@@ -160,10 +160,10 @@
 
   function card(r) {
     return `<div class="card" data-id="${esc(r.id)}">
-      <div class="row1"><div class="who"><b>${esc(r.name)}${r.former ? '<span class="former">former</span>' : ""}</b><small>${esc(r.title)} · ${esc(r.location || r.state || "")}</small></div>${partyBadge(r.party)}</div>
+      <div class="row1"><div class="who"><b>${esc(r.name)}</b><small>${esc(r.title)} · ${esc(r.location || r.state || "")}</small></div>${partyBadge(r.party)}</div>
       <div class="row2"><span><b>${esc(r.ticker)}</b> ${typeLabel(r.type)}</span><span>${shortAmt(r)}</span></div>
       <div class="row3"><span>Traded <b>${fmtDate(r.trade_date)}</b></span><span>Since <b>${pct(r.perf)}</b></span>
-      ${r.est_price != null ? `<span>~${(r.est_shares || 0).toLocaleString()} sh @ ${money(r.est_price)}</span>` : ""}${whyCell(r)}</div></div>`;
+      ${r.est_price != null ? `<span>${r.shares ? "" : "~"}${(r.est_shares || 0).toLocaleString()} sh @ ${money(r.est_price)}</span>` : ""}${whyCell(r)}</div></div>`;
   }
 
   function renderActive() {
@@ -215,7 +215,7 @@
         <dt>Filed</dt><dd>${fmtDate(r.filed)}${r.trade_date && r.filed ? ` <span class="muted">(${Math.round((new Date(r.filed) - new Date(r.trade_date)) / 864e5)} days later)</span>` : ""}</dd>
         <dt>Amount</dt><dd>${esc(r.amount)}</dd>
         <dt>Price (est.)</dt><dd>${r.est_price != null ? money(r.est_price) + " <span class='muted'>trade-date close</span>" : "—"}</dd>
-        <dt>Shares (est.)</dt><dd>${r.est_shares != null ? "~" + r.est_shares.toLocaleString() + " <span class='muted'>midpoint ÷ price</span>" : "—"}</dd>
+        <dt>Shares</dt><dd>${r.shares ? r.shares.toLocaleString() + " <span class='muted'>stated in filing</span>" : r.est_shares != null ? "~" + r.est_shares.toLocaleString() + " <span class='muted'>est. midpoint ÷ price</span>" : "—"}</dd>
         <dt>Latest price</dt><dd>${r.last_price != null ? money(r.last_price) + (r.last_date ? ` <span class="muted">${fmtDate(r.last_date)}</span>` : "") : "—"}</dd>
         <dt>Since trade</dt><dd>${pct(r.perf)}</dd>
         <dt>Filing</dt><dd>${r.url ? `<a href="${esc(r.url)}" target="_blank" rel="noopener">Original disclosure ↗</a>` : "—"}</dd>

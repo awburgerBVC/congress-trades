@@ -223,10 +223,10 @@ class BrowserClient:
         self._pw.stop()
 
 
-def collect(max_new=None, delay=0.5):
+def collect(max_new=None, delay=1.5):
     cache = load_json(CACHE, {})
     start = window_start()
-    start_str = start.strftime("%m/%d/%Y")
+    start_str = start.strftime("%m/%d/%Y") + " 00:00:00"
     client, mode = None, None
     try:
         client, mode = HttpClient(), "http"
@@ -241,22 +241,33 @@ def collect(max_new=None, delay=0.5):
             found = None
 
     if found is not None:
+        found = [f for f in found if (f.get("filed") or "") >= start.isoformat()
+                 and "candidate" not in f.get("office", "").lower()]
         log.info("Senate: %d PTR filings since %s (%s)", len(found), start_str, mode)
         todo = [f for f in found if cache.get(f["doc"], {}).get("v") != PARSER_VERSION]
+        todo.sort(key=lambda f: f.get("filed") or "", reverse=True)
         if max_new:
             todo = todo[:max_new]
+        fails = 0
         for i, f in enumerate(todo, 1):
+            if fails >= 4:
+                log.warning("Senate: rate-limited; %d filings left for the next run", len(todo) - i + 1)
+                break
             if f["paper"]:
                 cache[f["doc"]] = {**f, "readable": False, "trades": [], "v": PARSER_VERSION}
                 continue
             try:
                 trades = parse_ptr_html(client.page(f["url"]))
             except Exception as e:  # noqa: BLE001
-                log.warning("Senate %s failed: %s", f["doc"], e)
-                continue
+                trades, err = None, e
+            else:
+                err = "no table"
             if trades is None:
-                log.warning("Senate %s: no table (blocked?)", f["doc"])
+                fails += 1
+                log.warning("Senate %s failed (%s); backing off", f["doc"], err)
+                time.sleep(60 * fails)
                 continue
+            fails = 0
             cache[f["doc"]] = {**f, "readable": True, "trades": trades, "v": PARSER_VERSION}
             if i % 25 == 0:
                 save_json(CACHE, cache)

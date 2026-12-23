@@ -6,6 +6,7 @@ import argparse
 import datetime as dt
 import logging
 import os
+import re
 import sys
 
 from . import house, prices, senate, why
@@ -25,6 +26,33 @@ def _location(m, fallback_dist=None):
         d = fallback_dist[2:].lstrip("0") or "AL"
         return f"{fallback_dist[:2]}-{d}"
     return None
+
+
+_ASSET_JUNK = re.compile(r"(?:\s+|^)(?:F\s+S|S\s+O|D|L|C)(?:\s*:.*|\s*$)|\s+gfedcb?\b.*", re.S)
+
+
+_SHARES = re.compile(r"(?i)\b(?:D|DESCRIPTION)\s*:[^:]*?\b([\d,]{1,9}(?:\.\d+)?)\s+shares?\b")
+
+
+def disclosed_shares(a):
+    """Some filers put the share count in the description line (D: 100 shares)."""
+    m = _SHARES.search((a or "").replace("\x00", " "))
+    if not m:
+        return None
+    try:
+        n = float(m.group(1).replace(",", ""))
+    except ValueError:
+        return None
+    return int(n) if n >= 1 else None
+
+
+def clean_asset(a):
+    a = (a or "").replace("\x00", " ")
+    a = re.sub(r"^\d{6,}\s+(?:(?:SP|JT|DC)\s+)?", "", a)
+    a = _ASSET_JUNK.sub("", a)
+    a = re.sub(r"\s+-\s+-\s+", " - ", a)
+    a = re.sub(r"\s+F$", "", " ".join(a.split()))
+    return a.strip(" -")
 
 
 def fmt_amount(low, high, raw):
@@ -56,9 +84,10 @@ def normalize(filings, chamber, members):
                 "state": m["state"] if m else (f.get("dist") or "")[:2] or None,
                 "location": _location(m, f.get("dist")),
                 "committees": m["committees"] if m else [],
-                "former": m is None,
+                "unmatched": m is None,
                 "ticker": t["ticker"],
-                "asset": t.get("asset"),
+                "asset": clean_asset(t.get("asset")),
+                "shares": disclosed_shares(t.get("asset")),
                 "type": t["type"],
                 "owner": t.get("owner") or "Self",
                 "trade_date": t.get("trade_date"),

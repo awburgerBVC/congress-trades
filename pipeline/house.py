@@ -43,7 +43,7 @@ def _type(code):
 
 
 def _clean(s):
-    return " ".join((s or "").split())
+    return " ".join((s or "").replace("\x00", " ").split())
 
 
 def _asset_fields(asset_text):

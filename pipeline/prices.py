@@ -68,7 +68,9 @@ def enrich(trade, series):
         return
     trade["est_price"] = round(price, 2)
     mid = trade.get("amount_mid")
-    if mid:
+    if trade.get("shares"):
+        trade["est_shares"] = trade["shares"]
+    elif mid:
         trade["est_shares"] = max(1, round(mid / price))
     trade["last_price"] = round(series["close"][-1], 2)
     trade["last_date"] = series["dates"][-1]
