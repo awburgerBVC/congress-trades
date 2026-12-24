@@ -1,0 +1,172 @@
+{
+ "amounts": [
+  {
+   "amount": "$100,001 - $250,000",
+   "owner": "Joint"
+  }
+ ],
+ "analysis": {
+  "caveats": "Disclosures give only dollar ranges and can be filed up to 45 days after a trade; this one was filed quickly, about 8 days after. Share count, cost basis, gain or loss and remaining holdings are unknown. I found no information on whether the accounts are professionally managed or who made the decision. One third-party tracker dates the disclosure of this trade to Dec. 18 rather than Dec. 22. My searches were limited, and the timing overlap with legislative events is not evidence of wrongdoing.",
+  "committee_relevance": "Ways and Means handles tax and trade matters that can affect an industrial manufacturer such as Rockwell. That is a general connection only. Hern had moved to the Senate before Dec. 14, and I did not find his current Senate committee assignments or any committee action, briefing or contract tied to this sale.",
+  "likely_reasons": [
+   {
+    "confidence": "medium",
+    "evidence": "Fact: ROK sales are listed on Sept. 2, 14 and 17, Nov. 16, 17 and 27, and Dec. 14 and 15. The Dec. 15 trade is listed as 'Sale' rather than 'Sale (partial)'. Inference: the account may have sold in tranches and exited on Dec. 15, though other Hern accounts could still hold shares.",
+    "reason": "Staged reduction of a large or concentrated position"
+   },
+   {
+    "confidence": "medium",
+    "evidence": "Fact: the Dec. 22 report also shows sales of many other companies across technology, energy, financial, consumer and industrial names, through the trust, a family foundation and an IRA. Inference: this points to a portfolio-level decision more than a view on Rockwell alone. Tax or charitable motives are possible, but I found nothing confirming either. Cost basis is unknown.",
+    "reason": "Broader portfolio rebalancing or de-risking, possibly including year-end planning"
+   },
+   {
+    "confidence": "low",
+    "evidence": "Fact: Hern was sworn into the Senate on Nov. 30. The House passed a purchase ban on Dec. 9 that would let members keep or sell existing holdings, and other proposals would require divestment. Speculation: this could encourage trimming. The ROK sales began in September, before these December developments, and no source links them to Hern's decisions.",
+    "reason": "Positioning around the move to the Senate and possible new stock-ownership rules (speculative)"
+   },
+   {
+    "confidence": "low",
+    "evidence": "Fact: the stock fell sharply on Nov. 5 earnings and guidance day, although quarterly EPS beat estimates. A Dec. 7 analyst downgrade to underweight cut the price target to $378, while the overall consensus stayed at Hold with a higher average target. No evidence shows Hern or an adviser acted on any of this.",
+    "reason": "Company-specific caution on valuation or outlook (speculative)"
+   }
+  ],
+  "pattern": "Every ROK trade in the supplied list is a sale. The eight listed sales, including this one, total roughly $495,000 to $1.25 million based on disclosure ranges, and some same-day sales by other family entities may not be in that list. One data aggregator shows earlier ROK purchases (4 buys, 7 sales as of Nov. 17), which I did not verify. Hern is a frequent trader. He worked as an engineer at Rockwell International in the 1980s, a predecessor of today's Rockwell Automation, but I found nothing showing how or why he acquired these shares.",
+  "sources": [
+   {
+    "title": "Investing.com: Rockwell Automation sales by Kevin Hern disclosed (Dec. 2026)",
+    "url": "https://www.investing.com/news/company-news/rockwell-automation-sales-by-kevin-hern-disclosed-93CH-5102758"
+   },
+   {
+    "title": "House Clerk periodic transaction report 20036875",
+    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036875.pdf"
+   },
+   {
+    "title": "Rockwell Automation fiscal 2026 Q4 earnings release (SEC)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001024478/000102447826000045/fy2026ex99.htm"
+   },
+   {
+    "title": "The Cerbat Gem: Rockwell FY2027 guidance and share reaction",
+    "url": "https://www.thecerbatgem.com/2026/11/05/rockwell-automation-nyserok-announces-fy-2027-earnings-guidance.html"
+   },
+   {
+    "title": "Defense World: analyst actions and CEO purchase",
+    "url": "https://defenseworld.net/2026/12/23/zacks-research-issues-negative-forecast-for-rok-earnings.html"
+   },
+   {
+    "title": "Stockhouse: Rockwell and NVIDIA announcement",
+    "url": "https://stockhouse.com/news/press-releases/2026/12/03/rockwell-automation-demonstrates-secure-fully-offline-agentic-ai-for-industrial"
+   },
+   {
+    "title": "Arnold & Porter Capital Snapshot, December 2026",
+    "url": "https://www.arnoldporter.com/-/media/files/perspectives/publications/2026/12/december-2026-capital-snapshot.pdf"
+   },
+   {
+    "title": "Washington Post: House passes stock trading ban",
+    "url": "https://www.washingtonpost.com/politics/2026/12/09/house-passes-bill-banning-stock-trading-all-branches-government/"
+   },
+   {
+    "title": "NBC News: stock ban stalls in Senate",
+    "url": "https://www.nbcnews.com/politics/congress/push-ban-lawmakers-president-buying-stocks-stalls-senate-rcna614958"
+   },
+   {
+    "title": "Political.org: STOP Stock Trading Act",
+    "url": "https://political.org/2026/12/18/bipartisan-senate-bill-would-force-trump-congress-supreme-court-justices-and-fed-officials-to-sell-stocks-and-crypto-within-90-days/"
+   },
+   {
+    "title": "Quantisnow: Kevin Hern trades",
+    "url": "https://www.quantisnow.com/congress/37-kevin-hern"
+   },
+   {
+    "title": "Arkansas Tech: A Golden Opportunity (Hern profile)",
+    "url": "https://www.arkansastechnews.com/a-golden-opportunity/"
+   }
+  ],
+  "summary": "Hern's Dec. 14 sale looks like part of a multi-month reduction in Rockwell Automation that began in September, alongside sales of many other stocks. I found no company event or committee action that clearly explains the date, and no public explanation from Hern. The shares rose about 5% from the trade date to Dec. 23.",
+  "timeline": [
+   {
+    "date": "2026-09-02",
+    "event": "First ROK sales in the supplied 180-day list ($15,001-$50,000)"
+   },
+   {
+    "date": "2026-11-05",
+    "event": "Rockwell reports fiscal Q4 results and FY2027 adjusted EPS guidance of $14.50-$15.50; shares drop sharply intraday"
+   },
+   {
+    "date": "2026-11-09",
+    "event": "Rockwell CEO Blake Moret reported to have bought 4,000 shares"
+   },
+   {
+    "date": "2026-11-16",
+    "event": "Hern trust sells ROK ($100,001-$250,000), followed by further sales on Nov. 17"
+   },
+   {
+    "date": "2026-11-27",
+    "event": "Hern trust and family foundation report more ROK sales"
+   },
+   {
+    "date": "2026-11-30",
+    "event": "Hern sworn into the Senate"
+   },
+   {
+    "date": "2026-12-03",
+    "event": "Rockwell announces an industrial AI integration with NVIDIA"
+   },
+   {
+    "date": "2026-12-07",
+    "event": "Analyst downgrade of ROK to underweight, target cut from $400 to $378"
+   },
+   {
+    "date": "2026-12-09",
+    "event": "House passes the Stop Insider Trading Act, 296-126"
+   },
+   {
+    "date": "2026-12-14",
+    "event": "This partial sale ($100,001-$250,000); close $382.80"
+   },
+   {
+    "date": "2026-12-15",
+    "event": "Another ROK sale ($100,001-$250,000), not marked partial"
+   },
+   {
+    "date": "2026-12-16",
+    "event": "Senate fails to advance a similar stock-purchase ban"
+   },
+   {
+    "date": "2026-12-17",
+    "event": "Senators Gillibrand and Moody unveil a bill that would require officials to divest individual stocks"
+   },
+   {
+    "date": "2026-12-22",
+    "event": "Hern's transaction report is signed and filed"
+   }
+  ]
+ },
+ "generated": "2026-12-24",
+ "id": "abbad3cc8166",
+ "model": "claude-sonnet-5-6",
+ "price_context": {
+  "close_on_trade_date": 382.8,
+  "latest_close": 402.88,
+  "latest_date": "2026-12-23",
+  "pct_30d_before_trade": -4.5,
+  "pct_since_trade": 5.2
+ },
+ "searches": 8,
+ "trade": {
+  "asset": "Rockwell Automation, Inc. Common Stock",
+  "chamber": "House",
+  "committees": [
+   "House Committee on Ways and Means"
+  ],
+  "filed": "2026-12-22",
+  "location": "OK",
+  "name": "Kevin Hern",
+  "party": "R",
+  "role": null,
+  "ticker": "ROK",
+  "title": "Senator",
+  "trade_date": "2026-12-14",
+  "type": "Sale (partial)",
+  "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
+ }
+}

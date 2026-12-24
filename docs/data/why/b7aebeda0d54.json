@@ -1,0 +1,172 @@
+{
+ "amounts": [
+  {
+   "amount": "$100,001 - $250,000",
+   "owner": "Joint"
+  }
+ ],
+ "analysis": {
+  "caveats": "Disclosures give only dollar ranges, so share counts, prices, gains and any remaining holdings are unknown. Reports can be filed up to 45 days late, though this one took 7 days. The supplied list of earlier trades may be incomplete: the reports also show smaller or additional ROK sales by the trust and foundation. I did not open the Dec. 22 filing itself and relied on a press summary of it. The adviser statement does not specifically address ROK. The motives above are inferences, and nothing found indicates wrongdoing.",
+  "committee_relevance": "Little to none that I could find. Hern served on House Ways and Means (tax, trade and health), but left the House before this trade. Tax and tariff policy can affect Rockwell, which received IEEPA tariff refunds in fiscal Q4, but I found no committee action or briefing tied to the company around the trade. New-Congress Senate committee assignments had not been announced; he has voiced interest in Armed Services and Commerce.",
+  "likely_reasons": [
+   {
+    "confidence": "high",
+    "evidence": "Documented: sales on Sept. 2, 14 and 17, Nov. 16, 17 and 27, and Dec. 14 and 15. The Dec. 15 trade is reported as a 'Sale', while earlier ones were marked partial. The 2025 annual report appears to show the trust holding roughly $500,001-$1,000,000 of ROK (my reading of a garbled text extract). Inference: the Dec. 15 trade likely closed out the trust's remaining shares. This is not confirmed, and it says nothing about other accounts.",
+    "reason": "Staged reduction, and probably an exit, of the trust's Rockwell position"
+   },
+   {
+    "confidence": "medium",
+    "evidence": "A spokesperson told Forbes in January 2026 that a longtime adviser handled the family trust's trades and Hern had no role. The statement concerned a UnitedHealth sale, and I saw it only as relayed by a Substack article. I found nothing specific to the ROK sales, and this is not evidence of a formal blind trust.",
+    "reason": "Trade decided by a financial adviser as part of portfolio management"
+   },
+   {
+    "confidence": "medium",
+    "evidence": "The Dec. 22 report also lists sales of ASML, Cadence, Chevron, Cummins, Home Depot, JPMorgan, Lowe's, Quanta, TJX and others. The tax or liquidity motive is speculation; cost basis and use of proceeds are unknown.",
+    "reason": "Broader portfolio rebalancing, possibly with year-end tax or liquidity planning"
+   },
+   {
+    "confidence": "low",
+    "evidence": "JPMorgan downgraded ROK to Underweight on Dec. 7, Wells Fargo cut its target on Dec. 15, and the stock fell 7.6% in the 30 days before the trade. The link to this sale is speculative, especially since the selling began in September.",
+    "reason": "Response to weakening sentiment and price momentum"
+   }
+  ],
+  "pattern": "As of late November, Benzinga counted the Nov. 16 trade as his fifth ROK trade in two years, all partial sales. Selling then grew in size and frequency in November and December. Hern is a very active filer, with roughly a thousand disclosed transactions (tracker counts differ). Press accounts say he violated STOCK Act disclosure rules in 2021 through late or missing reports; that is a past reporting issue and unrelated to this trade's timing. He also worked for Rockwell International early in his career; I found nothing showing that this is where the shares came from.",
+  "sources": [
+   {
+    "title": "Rockwell Automation sales by Kevin Hern disclosed (Investing.com, Dec. 23, 2026)",
+    "url": "https://ph.investing.com/news/stock-market-news/rockwell-automation-sales-by-kevin-hern-disclosed-93CH-2767567"
+   },
+   {
+    "title": "House Periodic Transaction Report, signed Nov. 24, 2026",
+    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036875.pdf"
+   },
+   {
+    "title": "Kevin Hern annual financial disclosure for 2025",
+    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075834.pdf"
+   },
+   {
+    "title": "Kevin Hern is set to join the Senate (American Investigator)",
+    "url": "https://americaninvestigator.substack.com/p/kevin-hern-is-set-to-join-the-senate"
+   },
+   {
+    "title": "Rep. Kevin Hern Trims Rockwell Automation Holdings Again (Benzinga)",
+    "url": "https://www.benzinga.com/news/politics/26/11/63700960/rep-kevin-hern-trims-rockwell-automation-holdings-again-selling-up-to-250000-of-rok"
+   },
+   {
+    "title": "Oklahoma's Kevin Hern sworn in as a member of the US Senate",
+    "url": "https://www.newsfromthestates.com/article/oklahomas-kevin-hern-sworn-member-us-senate"
+   },
+   {
+    "title": "Insight Brief: Kevin Hern sworn in as U.S. Senator",
+    "url": "https://cccw.hku.hk/publications/insight-brief/insight-brief-kevin-hern-sworn-in-as-u-s-senator-from-oklahoma/"
+   },
+   {
+    "title": "Kevin Hern (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Kevin_Hern"
+   },
+   {
+    "title": "Rockwell fiscal Q4 2026 results (SEC 8-K exhibit)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001024478/000102447826000045/fy2026ex99.htm"
+   },
+   {
+    "title": "Rockwell CEO Form 4, Nov. 9, 2026",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001024478/000151515426000003/wk-form4_1794264488.xml"
+   },
+   {
+    "title": "ROK downgraded by JP Morgan (GuruFocus)",
+    "url": "https://www.gurufocus.com/news/9242119/rok-downgraded-by-jp-morgan-to-underweight-pt-cut-to-378"
+   },
+   {
+    "title": "Wells Fargo adjusts Rockwell price target (MarketScreener)",
+    "url": "https://www.marketscreener.com/news/wells-fargo-adjusts-price-target-on-rockwell-automation-to-390-from-426-ce7850dfd981f321"
+   },
+   {
+    "title": "ROK shares fall 3.7% on Dec. 10 (GuruFocus)",
+    "url": "https://www.gurufocus.com/news/9251511/rockwell-automation-inc-rok-shares-fall-37-gf-value-says-still-overvalued"
+   }
+  ],
+  "summary": "The Dec. 15 sale of $100,001-$250,000 in Rockwell Automation was part of a series of sales since September through Hern family vehicles, and came alongside sales of many other stocks. The most likely explanation is an adviser-run reduction or exit of the position; I found no company event or committee link that points to anything else, and the stock rose 8.7% after the sale.",
+  "timeline": [
+   {
+    "date": "2026-09-02",
+    "event": "First of the recent disclosed ROK partial sales ($15,001-$50,000), followed by others on Sept. 14 and 17"
+   },
+   {
+    "date": "2026-11-05",
+    "event": "Rockwell reports fiscal Q4 2026 results and guides fiscal 2027 adjusted EPS to $14.50-$15.50"
+   },
+   {
+    "date": "2026-11-09",
+    "event": "Rockwell CEO Blake Moret buys shares at about $386-$387 (SEC Form 4)"
+   },
+   {
+    "date": "2026-11-16",
+    "event": "Hern vehicles sell ROK on Nov. 16 and 17"
+   },
+   {
+    "date": "2026-11-27",
+    "event": "Further ROK sales by the trust and the Hern Family Foundation; Hern's House service ends"
+   },
+   {
+    "date": "2026-11-30",
+    "event": "Hern is sworn in as a U.S. Senator"
+   },
+   {
+    "date": "2026-12-07",
+    "event": "JPMorgan downgrades ROK to Underweight and cuts its target from $400 to $378"
+   },
+   {
+    "date": "2026-12-10",
+    "event": "ROK falls 3.7% to $384.37"
+   },
+   {
+    "date": "2026-12-14",
+    "event": "Trust partial sale of ROK ($100,001-$250,000)"
+   },
+   {
+    "date": "2026-12-15",
+    "event": "Wells Fargo cuts its target from $426 to $390; ROK closes down 3.2% at $370.62; trust sells $100,001-$250,000"
+   },
+   {
+    "date": "2026-12-17",
+    "event": "BNP Paribas lowers its ROK target from $520 to $470"
+   },
+   {
+    "date": "2026-12-22",
+    "event": "Report disclosing the sale is signed, 7 days after the trade"
+   },
+   {
+    "date": "2026-12-23",
+    "event": "ROK closes at $402.88, 8.7% above the trade-date close (figure from the supplied data)"
+   }
+  ]
+ },
+ "generated": "2026-12-24",
+ "id": "b7aebeda0d54",
+ "model": "claude-sonnet-5-6",
+ "price_context": {
+  "close_on_trade_date": 370.62,
+  "latest_close": 402.88,
+  "latest_date": "2026-12-23",
+  "pct_30d_before_trade": -7.6,
+  "pct_since_trade": 8.7
+ },
+ "searches": 8,
+ "trade": {
+  "asset": "Rockwell Automation, Inc. Common - Stock",
+  "chamber": "House",
+  "committees": [
+   "House Committee on Ways and Means"
+  ],
+  "filed": "2026-12-22",
+  "location": "OK",
+  "name": "Kevin Hern",
+  "party": "R",
+  "role": null,
+  "ticker": "ROK",
+  "title": "Senator",
+  "trade_date": "2026-12-15",
+  "type": "Sale",
+  "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
+ }
+}
