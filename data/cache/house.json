@@ -38476,6 +38476,27 @@
   "v": 2,
   "year": 2026
  },
+ "20038106": {
+  "dist": "PA03",
+  "doc": "20038106",
+  "filed": "2026-12-23",
+  "first": "Dwight",
+  "last": "Evans",
+  "readable": true,
+  "trades": [
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "NVIDIA Corporation - Common Stock",
+    "owner": "Self",
+    "ticker": "NVDA",
+    "trade_date": "2026-12-11",
+    "type": "Sale"
+   }
+  ],
+  "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038106.pdf",
+  "v": 2,
+  "year": 2026
+ },
  "9116197": {
   "dist": "TX03",
   "doc": "9116197",
