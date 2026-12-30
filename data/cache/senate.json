@@ -1662,44 +1662,6 @@
   "url": "https://efdsearch.senate.gov/search/view/ptr/4a558db2-e492-4e8f-8a28-7b703a5c8e08/",
   "v": 2
  },
- "4aa0094d-d9da-4a05-aa13-6d9f5d376105": {
-  "amendment": false,
-  "doc": "4aa0094d-d9da-4a05-aa13-6d9f5d376105",
-  "filed": "2026-06-02",
-  "first": "Sheldon",
-  "last": "Whitehouse",
-  "office": "Whitehouse, Sheldon (Senator)",
-  "paper": false,
-  "readable": true,
-  "trades": [
-   {
-    "amount": "$15,001 - $50,000",
-    "asset": "Oracle Corporation Common Stock",
-    "owner": "Self",
-    "ticker": "ORCL",
-    "trade_date": "2026-05-07",
-    "type": "Sale (partial)"
-   },
-   {
-    "amount": "$100,001 - $250,000",
-    "asset": "NVIDIA Corporation - Common Stock",
-    "owner": "Self",
-    "ticker": "NVDA",
-    "trade_date": "2026-05-08",
-    "type": "Sale (partial)"
-   },
-   {
-    "amount": "$100,001 - $250,000",
-    "asset": "NVIDIA Corporation - Common Stock",
-    "owner": "Spouse",
-    "ticker": "NVDA",
-    "trade_date": "2026-05-08",
-    "type": "Sale (partial)"
-   }
-  ],
-  "url": "https://efdsearch.senate.gov/search/view/ptr/4aa0094d-d9da-4a05-aa13-6d9f5d376105/",
-  "v": 2
- },
  "4b69867f-0376-4526-93f2-cd556b1155c9": {
   "amendment": false,
   "doc": "4b69867f-0376-4526-93f2-cd556b1155c9",
