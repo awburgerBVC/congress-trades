@@ -1,0 +1,164 @@
+{
+ "amounts": [
+  {
+   "amount": "$250,001 - $500,000",
+   "owner": "Self"
+  }
+ ],
+ "analysis": {
+  "caveats": "Amounts are disclosed only as ranges. Reports can be filed up to 45 days after a trade (sooner if the member is notified earlier); this Apple trade was filed 31 days after. Outlets report that the November 9 Nvidia sales in the same filing were past the 45-day limit. I did not review the full filing line by line, and did not confirm which account made the November 30 Apple buy. Several details come from trade aggregators and secondary news sites. Timing alongside any event is not evidence of wrongdoing.",
+  "committee_relevance": "The link is indirect. Fields sits on House Financial Services, and early-2026 reporting placed him on its Capital Markets and its Oversight and Investigations subcommittees. The committee's payments work can touch Apple's business, for example a June 24, 2026 hearing on payments regulation that covered digital wallets. I found no Apple-specific hearing, bill or briefing near the trade date, though my search was limited and this does not rule one out.",
+  "likely_reasons": [
+   {
+    "confidence": "high",
+    "evidence": "The December 31 filing shows three Nvidia sales on November 9 totaling roughly $7M to $35M. The Inference counts 46 buys across 12 companies from November 13 to December 10, including Alphabet, Apple, AMD, Anthropic and SpaceX. He also bought back some Nvidia, so this was not a full exit. The link between sale proceeds and the Apple buy is my inference.",
+    "reason": "Redeploying Nvidia proceeds and diversifying away from a concentrated position"
+   },
+   {
+    "confidence": "high",
+    "evidence": "An aggregator counted 23 Apple purchases and no sales from June 2025 to September 2026. His 2025 annual disclosure lists Apple in several accounts, including a $1M to $5M position. He also reported a $250,001 to $500,000 Apple buy dated October 30, 2025, so this size has precedent.",
+    "reason": "Continuing a long-standing habit of accumulating Apple"
+   },
+   {
+    "confidence": "low",
+    "evidence": "Apple reported fiscal 2026 revenue of $478.83B, up 15.1%, and hit a one-year high of $358.54 on November 27. Late-November headlines described it as spared from an AI selloff. He bought on a day it fell 1.27% to $354. Nothing shows these factors drove his decision, so this is speculation.",
+    "reason": "Favoring Apple's relative strength and fundamentals"
+   },
+   {
+    "confidence": "low",
+    "evidence": "The House passed the Stop Insider Trading Act on December 9, after this trade. The bill would bar new purchases while letting members keep existing holdings, and it had stalled in the Senate by mid-December. That this influenced his timing is pure speculation.",
+    "reason": "Buying ahead of a possible congressional stock-buying ban"
+   }
+  ],
+  "pattern": "Fields is an active, heavily tech-focused buyer, with Nvidia, Apple and Alphabet among his most-traded names. His 2026 Apple buys before November were mostly small ($1,001 to $15,000, for example in February, May, August and September), while 2025 included much larger ones. The cluster from November 30 to December 4 totals about $365,000 to $750,000, a clear step up from those small 2026 buys. It is still small next to the Nvidia sales. Critics have questioned his past trades, including Oracle and Netflix purchases. In 2025 he denied ever buying a stock on inside information and said he intended to keep trading. I found no confirmation that these accounts are professionally managed, or that he picks the trades himself.",
+  "sources": [
+   {
+    "title": "House Clerk Periodic Transaction Report, Cleo Fields, signed Dec. 31, 2026",
+    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036842.pdf"
+   },
+   {
+    "title": "The Inference: Rep. Cleo Fields sold up to $35 million of Nvidia and bought 12 AI stocks",
+    "url": "https://theinference.org/article/rep-cleo-fields-sold-as-much-as-35-million-of-nvidia-in-one-day"
+   },
+   {
+    "title": "Investing.com: Nvidia sale by Cleo Fields tops reported stock transactions",
+    "url": "https://uk.investing.com/news/stock-market-news/nvidia-sale-by-cleo-fields-tops-reported-stock-transactions-93CH-5057129"
+   },
+   {
+    "title": "Daily Letter: Cleo Fields files late on Nvidia sales",
+    "url": "https://dailyletter.us/story/cleo-fields-files-late-on-7-million-to-35-million-in-nvidia-sales"
+   },
+   {
+    "title": "YieldTheory: Cleo Fields AAPL trades",
+    "url": "https://www.yieldtheory.app/politician-trades/cleo-fields/AAPL"
+   },
+   {
+    "title": "Equibles: Cleo Fields 2025 annual disclosure summary",
+    "url": "https://equibles.com/congress/members/6ab86e73-029e-499e-99c6-0a8cfa6e054e/cleo-fields"
+   },
+   {
+    "title": "ShikshanNivesh: Cleo Fields stock trades",
+    "url": "https://shikshannivesh.com/congress/cleo-fields"
+   },
+   {
+    "title": "JournalArta: Apple closes at $354 after retreat from yearly high",
+    "url": "https://journalarta.com/en/2026/12/01/apple-stock-tests-momentum-after-retreat-from-358-54-high/"
+   },
+   {
+    "title": "JournalArta: Apple closes at one-year high on US share gains",
+    "url": "https://journalarta.com/en/2026/11/28/apple-shares-edge-to-a-one-year-high-as-us-smartphone-share-grows/"
+   },
+   {
+    "title": "GuruFocus: OpenAI lawsuit expands to 481 trade secrets",
+    "url": "https://www.gurufocus.com/news/9232895/apple-stocks-move-lower-as-openai-lawsuit-expands-to-481-trade-secrets"
+   },
+   {
+    "title": "24/7 Wall St.: Suozzi Nvidia sale (background on trading-ban bill)",
+    "url": "https://247wallst.com/investing/2027/01/01/a-congressman-on-the-panel-investigating-nvidia-just-sold-nvidia-stock"
+   },
+   {
+    "title": "Washington Sun: Cleo Fields Netflix stock purchases",
+    "url": "https://www.washingtonsun.com/money/cleo-fields-stock-netflix-paramount-merger-donald-trump?redirected=notus_org"
+   },
+   {
+    "title": "Louisiana Radio Network: Fields denies insider trading allegations",
+    "url": "https://louisianaradionetwork.com/2025/10/03/43889/"
+   },
+   {
+    "title": "Legis1: House Financial Services payments hearing, June 2026",
+    "url": "https://legis1.com/news/fintech-regulation-congress-divided-payments"
+   }
+  ],
+  "summary": "The most likely explanation is that Fields was reinvesting part of a very large November 9 Nvidia sale across AI and big-tech names, including adding to an Apple position he already held. I found no Apple-specific committee action or non-public event tied to the November 30 purchase, and the filing states no reason for it.",
+  "timeline": [
+   {
+    "date": "2025-10-30",
+    "event": "Earlier Apple purchase of $250,001 to $500,000"
+   },
+   {
+    "date": "2026-09-08",
+    "event": "Small Apple purchase ($1,001 to $15,000)"
+   },
+   {
+    "date": "2026-11-09",
+    "event": "Three Nvidia sales totaling roughly $7M to $35M"
+   },
+   {
+    "date": "2026-11-16",
+    "event": "Apple purchase of $1,001 to $15,000"
+   },
+   {
+    "date": "2026-11-27",
+    "event": "Apple closes at a one-year high of $358.54 after data showing US smartphone share gains"
+   },
+   {
+    "date": "2026-11-30",
+    "event": "Apple purchase of $250,001 to $500,000; shares close at $354, down 1.27%"
+   },
+   {
+    "date": "2026-12-01",
+    "event": "Two more Apple purchases ($50,001 to $100,000 and $15,001 to $50,000). Apple also moves to expand its trade-secrets suit against OpenAI to at least 481 alleged secrets"
+   },
+   {
+    "date": "2026-12-04",
+    "event": "Another Apple purchase of $50,001 to $100,000"
+   },
+   {
+    "date": "2026-12-09",
+    "event": "House passes the Stop Insider Trading Act"
+   },
+   {
+    "date": "2026-12-31",
+    "event": "Transaction report filed; Apple at $337.33, 4.7% below the November 30 close"
+   }
+  ]
+ },
+ "generated": "2027-01-02",
+ "id": "5a16a109c69b",
+ "model": "claude-sonnet-5-6",
+ "price_context": {
+  "close_on_trade_date": 354.0,
+  "latest_close": 337.33,
+  "latest_date": "2026-12-31",
+  "pct_30d_before_trade": 2.8,
+  "pct_since_trade": -4.7
+ },
+ "searches": 8,
+ "trade": {
+  "asset": "Apple Inc. - Common Stock",
+  "chamber": "House",
+  "committees": [
+   "House Committee on Financial Services"
+  ],
+  "filed": "2026-12-31",
+  "location": "LA-6",
+  "name": "Cleo Fields",
+  "party": "D",
+  "role": null,
+  "ticker": "AAPL",
+  "title": "Representative",
+  "trade_date": "2026-11-30",
+  "type": "Purchase",
+  "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036842.pdf"
+ }
+}

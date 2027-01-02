@@ -1,0 +1,171 @@
+{
+ "amounts": [
+  {
+   "amount": "$100,001 - $250,000",
+   "owner": "Self"
+  }
+ ],
+ "analysis": {
+  "caveats": "Amounts are broad ranges. This trade was reported 21 days after execution, within the 45-day limit. One outlet reports that the Nov. 9 Nvidia sales in the same filing were disclosed after 52 days, past that limit. I found nothing establishing whether Fields or an outside adviser makes these decisions. I did not review the original House filing directly and relied on secondary reports. Reasons for the trade are inferences, and timing next to any event is not evidence of wrongdoing. The price gain since the trade says nothing about what was known when it was made.",
+  "committee_relevance": "Limited and indirect. House Financial Services has jurisdiction over securities and exchanges, and earlier reporting places Fields on its Capital Markets and Oversight and Investigations subcommittees. I found no committee action specific to SpaceX around the trade. SpaceX's CEO is due to testify on AI on Feb. 9, 2027, but before Energy and Commerce, which is not among Fields' listed committees; plans for that hearing were first announced Dec. 16, after the trade.",
+  "likely_reasons": [
+   {
+    "confidence": "medium",
+    "evidence": "His Dec. 31 report shows three Nov. 9 Nvidia sales bracketed at $7M-$35M combined. Later purchases include SpaceX, Anthropic, Nvidia, Alphabet, Apple, Amazon, Intel, Micron, Microsoft, TSMC and others. The link between the sale proceeds and this particular buy is inferred, since the filing does not show it.",
+    "reason": "Redeploying money after large Nvidia sales into a broader set of AI-related names"
+   },
+   {
+    "confidence": "medium",
+    "evidence": "Disclosed SpaceX buys on Nov. 24, Nov. 30, Dec. 1 and Dec. 10. One tracker counted 228 purchases and 13 sales in 2025-2026 filings through October.",
+    "reason": "Building a SpaceX position in stages, consistent with his frequent, tech-heavy buying"
+   },
+   {
+    "confidence": "low",
+    "evidence": "Tesla disclosed on Dec. 7 that talks had ended, the main lock-up ended Dec. 8, and Cochise County, Arizona, advanced SpaceX's planned $50B data center around Dec. 10. His buying started on Nov. 24, before these events, so they cannot explain the whole position.",
+    "reason": "Speculative: buying once two overhangs had cleared (Tesla merger talks and the main IPO lock-up), with fresh data-center news"
+   }
+  ],
+  "pattern": "SpaceX has only been public since June 2026. The disclosures supplied show four buys from Nov. 24 to Dec. 10, totaling roughly $251,000-$615,000; one outlet counts six SpaceX lots, which may reflect entries across accounts that the supplied list does not separate. Reports show SpaceX buys in his E*TRADE account and E*TRADE IRA and no SpaceX sales. More broadly he has been a heavy buyer of technology stocks. In 2025 he drew scrutiny over Oracle purchases made before a TikTok-related announcement; he denied having inside information and said he had been trading for years.",
+  "sources": [
+   {
+    "title": "Nvidia sale by Cleo Fields tops reported stock transactions (Investing.com)",
+    "url": "https://www.investing.com/news/company-news/nvidia-sale-by-cleo-fields-tops-reported-stock-transactions-93CH-5109701"
+   },
+   {
+    "title": "Rep. Cleo Fields sold up to $35 million of Nvidia and bought 12 AI stocks (The Inference)",
+    "url": "https://theinference.org/article/rep-cleo-fields-sold-as-much-as-35-million-of-nvidia-in-one-day"
+   },
+   {
+    "title": "Cleo Fields Files Late on $7 Million to $35 Million in Nvidia Sales (Daily Letter)",
+    "url": "https://dailyletter.us/story/cleo-fields-files-late-on-7-million-to-35-million-in-nvidia-sales"
+   },
+   {
+    "title": "SpaceX historical prices (Yahoo Finance)",
+    "url": "https://finance.yahoo.com/quote/SPCX/history/"
+   },
+   {
+    "title": "SpaceX Stock Rises 0.9% for 3rd Straight Session (Dec 10) (Gotrade)",
+    "url": "https://www.heygotrade.com/en/news/spacex-spcx-stock-news-december-11-2026/"
+   },
+   {
+    "title": "SpaceX Stock Rises 5.4% After Tesla Merger Talks End (Gotrade)",
+    "url": "https://www.heygotrade.com/en/news/spacex-spcx-stock-news-december-9-2026/"
+   },
+   {
+    "title": "How to Buy SpaceX Stock: lock-up dates (MatchMyBroker)",
+    "url": "https://www.matchmybroker.com/articles/how-to-buy-spacex-stock"
+   },
+   {
+    "title": "SpaceX Stock Rises 3.0% After Starship Double Catch (Gotrade)",
+    "url": "https://www.heygotrade.com/en/news/spacex-spcx-stock-news-december-24-2026/"
+   },
+   {
+    "title": "First known congressional SpaceX stock buys surface after record IPO (CNBC)",
+    "url": "https://www.cnbc.com/2026/07/03/spacex-stock-congress-meuser-cisneros-ipo-disclosure.html"
+   },
+   {
+    "title": "House Financial Services Democrats: Dec. 2, 2026 full committee hearing",
+    "url": "https://democrats-financialservices.house.gov/events/eventsingle.aspx?EventID=415391"
+   },
+   {
+    "title": "Musk, Altman, Zuckerberg, Amodei to testify at House AI hearing (NBC News)",
+    "url": "https://www.nbcnews.com/business/corporations/musk-altman-zuckerberg-amodei-testify-house-ai-hearing-rcna616915"
+   },
+   {
+    "title": "US Congress summons AI chief executives (hearing plans announced Dec. 16)",
+    "url": "https://www.petertheil.com/183362/"
+   },
+   {
+    "title": "Cleo Fields stock trades (YieldTheory)",
+    "url": "https://www.yieldtheory.app/politician-trades/cleo-fields"
+   },
+   {
+    "title": "Democratic Rep. Cleo Fields Goes on Netflix Stock-Buying Binge (Washington Sun)",
+    "url": "https://www.washingtonsun.com/money/cleo-fields-stock-netflix-paramount-merger-donald-trump?redirected=notus_org"
+   },
+   {
+    "title": "Rep. Cleo Fields buys Oracle stock before TikTok deal (WAFB)",
+    "url": "https://www.wafb.com/2025/10/04/rep-cleo-fields-buys-oracle-stock-before-tiktok-deal/"
+   }
+  ],
+  "summary": "Fields' $100,001-$250,000 SpaceX purchase looks most like part of a late-2026 shift from a large Nvidia position into a basket of AI-linked companies, and it added to SpaceX buying he began in November. This is an inference from the trading pattern; I found no explanation from him and no evidence that committee information played a role.",
+  "timeline": [
+   {
+    "date": "2026-06-12",
+    "event": "SpaceX lists on Nasdaq as SPCX; IPO price $135"
+   },
+   {
+    "date": "2026-11-09",
+    "event": "Fields reports three Nvidia sales"
+   },
+   {
+    "date": "2026-11-24",
+    "event": "SpaceX purchase, $50,001-$100,000"
+   },
+   {
+    "date": "2026-11-30",
+    "event": "SpaceX purchase, $1,001-$15,000"
+   },
+   {
+    "date": "2026-12-01",
+    "event": "SpaceX purchase, $100,001-$250,000"
+   },
+   {
+    "date": "2026-12-02",
+    "event": "House Financial Services holds a hearing on the future of financial services, including AI (some sources date it Dec. 3)"
+   },
+   {
+    "date": "2026-12-07",
+    "event": "Tesla filing discloses the end of merger talks with SpaceX; SPCX closes at $128.20"
+   },
+   {
+    "date": "2026-12-08",
+    "event": "Main 180-day lock-up ends, making up to about 798M shares eligible for sale"
+   },
+   {
+    "date": "2026-12-09",
+    "event": "House passes the Stop Insider Trading Act, as reported by The Inference; it would bar covered officials from buying stocks"
+   },
+   {
+    "date": "2026-12-10",
+    "event": "Fields buys $100,001-$250,000 of SPCX; shares close at $139.22 (+0.9%) while QQQ falls 3.2%"
+   },
+   {
+    "date": "2026-12-23",
+    "event": "SPCX rises 3% after Starship's first recovery of both stages"
+   },
+   {
+    "date": "2026-12-31",
+    "event": "Fields' report is filed; SPCX closes at $152.34, 9.4% above the trade-date close"
+   }
+  ]
+ },
+ "generated": "2027-01-02",
+ "id": "89acbccffcce",
+ "model": "claude-sonnet-5-6",
+ "price_context": {
+  "close_on_trade_date": 139.22,
+  "latest_close": 152.34,
+  "latest_date": "2026-12-31",
+  "pct_30d_before_trade": -2.7,
+  "pct_since_trade": 9.4
+ },
+ "searches": 8,
+ "trade": {
+  "asset": "Space Exploration Technologies Corp. - Class A Common Stock",
+  "chamber": "House",
+  "committees": [
+   "House Committee on Financial Services"
+  ],
+  "filed": "2026-12-31",
+  "location": "LA-6",
+  "name": "Cleo Fields",
+  "party": "D",
+  "role": null,
+  "ticker": "SPCX",
+  "title": "Representative",
+  "trade_date": "2026-12-10",
+  "type": "Purchase",
+  "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036842.pdf"
+ }
+}

@@ -1,0 +1,178 @@
+{
+ "amounts": [
+  {
+   "amount": "$100,001 - $250,000",
+   "owner": "Self"
+  }
+ ],
+ "analysis": {
+  "caveats": "Disclosures give only dollar ranges and can be filed up to 45 days after a trade. The November 19 purchase was disclosed 42 days later. News reports say the November 9 Nvidia sales in the same filing were reported after the 45-day deadline. The 48.9% gain is measured from the $97.17 first-day close, not his actual price, which is unknown. The stock opened at $111.50 and traded higher intraday, so his gain could be smaller. I do not know whether he received any IPO allocation. I relied on news and tracker summaries of the December 31 filing and did not review the original document. The purchases do not look like tax-loss selling, and nothing I found shows whether liquidity needs or tax planning drove the Nvidia sales. The explanations above are inferences about motive.",
+  "committee_relevance": "The link is indirect. House Financial Services oversees securities markets, the SEC and AI use in financial services, and a 2025 news report placed Fields on its Capital Markets subcommittee. The committee held an AI-related hearing on December 2, one day after his December 1 purchase and after the November 19 and 24 buys. The hearing was announced publicly by November 25, and Anthropic was not among the five listed witnesses. I found no committee action, contract or briefing specific to Anthropic, though my search was limited. The timing is not evidence of wrongdoing.",
+  "likely_reasons": [
+   {
+    "confidence": "medium",
+    "evidence": "November 19 was Anthropic's first trading day, after a record IPO priced at $83. The listing and date had been widely reported in advance. Fields' earlier disclosures are concentrated in technology names such as Nvidia, Apple and Alphabet.",
+    "reason": "Buying a landmark AI IPO on its first day of public trading, in line with his existing focus on AI and technology stocks (inference)"
+   },
+   {
+    "confidence": "medium",
+    "evidence": "The December 31 report shows three Nvidia sales on November 9, totaling somewhere between $7M and $35M. It also shows later purchases across about a dozen companies, including Nvidia itself, AMD, SpaceX and Anthropic. The filing does not link any sale to any purchase. The Nvidia repurchases also mean this was not a clean exit from Nvidia.",
+    "reason": "Moving money from Nvidia into other AI and tech names, including Anthropic (inference)"
+   },
+   {
+    "confidence": "medium",
+    "evidence": "After the November 19 purchase ($100,001-$250,000), he disclosed more buys on November 24, December 1 and December 8. November 24 was the first close below the IPO price ($81.91). By December 8 the stock closed at $116.80, so the buying was not only on dips. One news-site count puts the total at twelve Anthropic lots, made through E*TRADE, IRA and law-firm accounts.",
+    "reason": "Building a position in stages rather than making a single bet (inference)"
+   }
+  ],
+  "pattern": "Anthropic only began trading on November 19, so this was the first day he could have bought it on the public market. Before this filing, one tracker counted 228 purchases and 13 sales across 33 stocks from February 2025 to October 9, 2026, with Nvidia traded most. Tracker totals differ somewhat. His September and October trades shown by trackers were mostly in the $1,001-$15,000 range, so the November and December purchases are much larger than those. He made six-figure buys earlier in 2026 and in 2025. In 2025, after scrutiny of an Oracle purchase, Fields denied trading on inside information and said he would keep buying stocks. One 2026 article says he makes his own trades. An earlier report said it was unclear whether he or an adviser initiated the Oracle trade. I found nothing showing these accounts are professionally managed.",
+  "sources": [
+   {
+    "title": "Anthropic announces closing of initial public offering",
+    "url": "https://www.anthropic.com/news/ipo-close"
+   },
+   {
+    "title": "Yahoo Finance: Anthropic stock drops after first day of trading",
+    "url": "https://finance.yahoo.com/technology/live/anthropic-ipo-live-anthropic-stock-begins-trading-in-record-81b-raise-with-15t-valuation-192410598.html"
+   },
+   {
+    "title": "Investing.com: Nvidia sale by Cleo Fields tops reported stock transactions",
+    "url": "https://www.investing.com/news/company-news/nvidia-sale-by-cleo-fields-tops-reported-stock-transactions-93CH-5109701"
+   },
+   {
+    "title": "The Inference: Rep. Cleo Fields sold up to $35 million of Nvidia and bought 12 AI stocks",
+    "url": "https://theinference.org/article/rep-cleo-fields-sold-as-much-as-35-million-of-nvidia-in-one-day"
+   },
+   {
+    "title": "Daily Letter: Cleo Fields files late on Nvidia sales",
+    "url": "https://dailyletter.us/story/cleo-fields-files-late-on-7-million-to-35-million-in-nvidia-sales"
+   },
+   {
+    "title": "TechTimes: Anthropic stock falls below $83 IPO price",
+    "url": "https://www.techtimes.com/articles/331481/20261125/anthropic-stock-falls-below-83-ipo-price-after-morgan-stanley-ended-price-support-early.htm"
+   },
+   {
+    "title": "Tech Night Desk: Anthropic shares fall below IPO price",
+    "url": "https://technightdesk.com/business/anthropic-shares-fall-below-ipo-price/"
+   },
+   {
+    "title": "StockAnalysis: Anthropic price history",
+    "url": "https://stockanalysis.com/stocks/ant/history/"
+   },
+   {
+    "title": "Yahoo Finance: Dec. 15 could be a huge day for Anthropic stock",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/dec-15-could-huge-day-213001078.html"
+   },
+   {
+    "title": "The Optimist: Anthropic stock and Nasdaq-100 entry",
+    "url": "https://theoptimist.news/anthropic-ant-stock-nasdaq-100/"
+   },
+   {
+    "title": "TipRanks: Anthropic stock drops after Claude privacy leak",
+    "url": "https://www.tipranks.com/news/anthropic-stock-ant-drops-5-65-on-final-day-of-2026-after-claude-privacy-leak"
+   },
+   {
+    "title": "Legis1: House panel examines AI and consumer rules",
+    "url": "https://legis1.com/news/ai-liability-house-panel-examines-and-consumer"
+   },
+   {
+    "title": "Legis1: House panel to examine AI risks and financial services innovation",
+    "url": "https://legis1.com/news/financial-services-hearing-panel-will-fintech"
+   },
+   {
+    "title": "Yield Theory: Cleo Fields stock trades",
+    "url": "https://www.yieldtheory.app/politician-trades/cleo-fields"
+   },
+   {
+    "title": "Louisiana Radio Network: Fields denies insider trading allegations",
+    "url": "https://louisianaradionetwork.com/2025/10/03/43889/"
+   },
+   {
+    "title": "24/7 Wall St.: AI stock picks in Congress",
+    "url": "https://247wallst.com/investing/2026/07/01/up-72-this-millionaire-congresswoman-is-breathing-down-nancy-pelosis-neck-with-ai-stock-picks/"
+   }
+  ],
+  "summary": "The most likely explanation is that Fields, an active, AI-focused stock buyer, bought into Anthropic's heavily publicized Nasdaq debut on November 19 and then kept adding to the position. His December 31 report also shows large Nvidia sales on November 9 followed by many purchases, so this looks like part of a broader reshuffling of AI holdings, though the filing gives no reason and I found no evidence that he used non-public information.",
+  "timeline": [
+   {
+    "date": "2026-11-09",
+    "event": "Fields sells Nvidia in three transactions (combined range $7M-$35M), disclosed December 31"
+   },
+   {
+    "date": "2026-11-13",
+    "event": "Start of the run of purchases reported in the December 31 filing"
+   },
+   {
+    "date": "2026-11-18",
+    "event": "Anthropic prices its IPO at $83, above the marketed $70-$78 range"
+   },
+   {
+    "date": "2026-11-19",
+    "event": "ANT debuts, opens at $111.50 and closes at $97.17. Fields buys $100,001-$250,000"
+   },
+   {
+    "date": "2026-11-24",
+    "event": "ANT closes below its IPO price at $81.91 amid a tech selloff, valuation concerns and reports of founder share sales. Fields buys $15,001-$50,000"
+   },
+   {
+    "date": "2026-11-25",
+    "event": "ANT hits an intraday low of $73.85"
+   },
+   {
+    "date": "2026-12-01",
+    "event": "Fields buys $100,001-$250,000"
+   },
+   {
+    "date": "2026-12-02",
+    "event": "House Financial Services holds a hearing covering AI in finance, with no vote or bill"
+   },
+   {
+    "date": "2026-12-08",
+    "event": "Fields buys $50,001-$100,000. ANT closes at $116.80"
+   },
+   {
+    "date": "2026-12-14",
+    "event": "Wall Street banks, including IPO underwriters, begin coverage with bullish ratings"
+   },
+   {
+    "date": "2026-12-15",
+    "event": "First lock-up release, up to 303 million shares"
+   },
+   {
+    "date": "2026-12-21",
+    "event": "ANT joins the Nasdaq-100"
+   },
+   {
+    "date": "2026-12-31",
+    "event": "Fields signs and files the report. ANT falls 5.65% to $144.70 after reports of a Claude privacy leak"
+   }
+  ]
+ },
+ "generated": "2027-01-02",
+ "id": "6e3d01631249",
+ "model": "claude-sonnet-5-6",
+ "price_context": {
+  "close_on_trade_date": 97.17,
+  "latest_close": 144.7,
+  "latest_date": "2026-12-31",
+  "pct_since_trade": 48.9
+ },
+ "searches": 8,
+ "trade": {
+  "asset": "Anthropic, PBC - Class A Common - Stock",
+  "chamber": "House",
+  "committees": [
+   "House Committee on Financial Services"
+  ],
+  "filed": "2026-12-31",
+  "location": "LA-6",
+  "name": "Cleo Fields",
+  "party": "D",
+  "role": null,
+  "ticker": "ANT",
+  "title": "Representative",
+  "trade_date": "2026-11-19",
+  "type": "Purchase",
+  "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036842.pdf"
+ }
+}

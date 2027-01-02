@@ -1,0 +1,171 @@
+{
+ "amounts": [
+  {
+   "amount": "$100,001 - $250,000",
+   "owner": "Self"
+  }
+ ],
+ "analysis": {
+  "caveats": "Disclosures give only dollar ranges, so share counts, exact cost and current holdings are unknown. Reports can be filed up to 45 days after a trade. This one came 37 days after Nov. 24. One news outlet reports that the Nov. 9 Nvidia sales in the same report were filed past the 45-day limit. Those sales also came three days before Nvidia announced Huang's resignation. That is a timing coincidence, it concerns a different company, and it is not evidence of wrongdoing. A routine purchase, dip-buying and portfolio reshuffling cannot be told apart from public data. Tax-loss selling does not explain an AMD purchase. The later 12.8% gain says nothing about what he knew. Fields is due to leave the House as the new Congress begins, but I found nothing linking that to this trade.",
+  "committee_relevance": "Limited on the evidence found. Fields sits on House Financial Services. The major chip export legislation I found was tied to House Foreign Affairs and Senate Banking. I found no Financial Services hearing, contract or briefing specific to AMD around the trade, though my search was not exhaustive. Fields could have voted on the Dec. 21 House bill as a member of the full House, but I did not check his vote, and the vote came about four weeks after the trade.",
+  "likely_reasons": [
+   {
+    "confidence": "medium",
+    "evidence": "The Dec. 31 report lists three Nvidia sales on Nov. 9, with top-of-range values totaling up to $35 million. It also lists purchases across 12 companies from Nov. 13 to Dec. 10, including AMD, Intel, Micron, TSMC and Anthropic. He also bought Nvidia back, so this was not a clean exit. The filing does not show that particular sale proceeds paid for AMD.",
+    "reason": "Reallocating money within an AI and tech portfolio after selling Nvidia"
+   },
+   {
+    "confidence": "medium",
+    "evidence": "AMD fell 8.9% on Nov. 24. Reported drivers were a broad chip selloff, a filing to register about 337 million shares for potential resale, and new US blacklisting of some AI chip buyers. Earlier buys on Nov. 13 and Nov. 19 also fell on sharp down days (about -8.8% and -7.7%). Purchase sizes grew over the four trades, from $15,001-$50,000 to $100,001-$250,000.",
+    "reason": "Buying the dip in AMD"
+   },
+   {
+    "confidence": "medium",
+    "evidence": "AMD reported record Q3 revenue on Nov. 3 and guided to more than 80% revenue growth in 2027. Fields had already bought AMD on Feb. 3, 2026 and has bought Nvidia, Micron and other chip stocks repeatedly.",
+    "reason": "Continued conviction in AI and semiconductors, supported by public company news"
+   }
+  ],
+  "pattern": "Fields is a frequent, buy-heavy trader concentrated in large tech. One tracker counted 188 purchases and 13 sales in filings from 2019 through Oct. 22, 2026. He bought AMD on Feb. 3, 2026, then four times from Nov. 13 to 24, for a combined $180,004-$450,000 in that cluster. The Nov. 24 trade is listed as his own (Self). Reports show he trades through E*TRADE accounts, and he has described himself as a long-time trader. I found no information that the accounts are professionally managed or in a blind trust, and none establishing who chose this trade.",
+  "sources": [
+   {
+    "title": "Investing.com: Nvidia sale by Cleo Fields tops reported stock transactions",
+    "url": "https://www.investing.com/news/company-news/nvidia-sale-by-cleo-fields-tops-reported-stock-transactions-93CH-5109701"
+   },
+   {
+    "title": "The Inference: Rep. Cleo Fields sold up to $35 million of Nvidia and bought 12 AI stocks",
+    "url": "https://theinference.org/article/rep-cleo-fields-sold-as-much-as-35-million-of-nvidia-in-one-day"
+   },
+   {
+    "title": "Daily Letter: Cleo Fields files late on Nvidia sales",
+    "url": "https://dailyletter.us/story/cleo-fields-files-late-on-7-million-to-35-million-in-nvidia-sales"
+   },
+   {
+    "title": "Motley Fool: AMD plunges 9% as resale filing adds to AI selloff (Nov. 24)",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/11/24/stock-market-today-nov-24-amd-plunges-9-as-337-million-share-resale-filing-adds-to-ai-sell-off/"
+   },
+   {
+    "title": "Wisevoter: AMD shares fall 8.9% as chip stocks slide",
+    "url": "https://wisevoter.com/world/us/2026/11/25/amd-stock-falls-chip-trade-blacklist"
+   },
+   {
+    "title": "Hunterbrook: AMD Has Its Own China Problem",
+    "url": "https://newsletter.hntrbrk.com/p/amd-has-its-own-china-problem"
+   },
+   {
+    "title": "CNBC: AMD under scrutiny over China",
+    "url": "https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html"
+   },
+   {
+    "title": "Trefis: What changed for AMD stock",
+    "url": "https://www.trefis.com/stock/amd/articles/624965/what-changed-for-amd-stock-and-what-did-not/2026-11-13"
+   },
+   {
+    "title": "PBS NewsHour: House passes bill to limit AI chip exports",
+    "url": "https://www.pbs.org/newshour/politics/watch-house-passes-bill-to-limit-ai-chip-exports-in-wake-of-nvidia-hearings-following-the-senate"
+   },
+   {
+    "title": "MarketWatch via Longbridge: lawmakers who own Nvidia",
+    "url": "https://longbridge.com/en/news/308353687"
+   },
+   {
+    "title": "Shikshan Nivesh: Cleo Fields stock trades",
+    "url": "https://shikshannivesh.com/congress/cleo-fields"
+   },
+   {
+    "title": "ABC News: Rep. Cleo Fields won't seek reelection",
+    "url": "https://abcnews.com/Politics/wireStory/louisiana-rep-cleo-fields-seek-reelection-after-democrats-134968925"
+   }
+  ],
+  "summary": "Fields's $100,001-$250,000 AMD purchase was the largest of four AMD buys from Nov. 13 to 24, made during a steep chip selloff and after large reported Nvidia sales on Nov. 9. The most plausible reading is that he was redeploying money across AI and tech names and adding to AMD on weakness. This is inference, and nothing I found shows a committee-related or non-public basis.",
+  "timeline": [
+   {
+    "date": "2026-02-03",
+    "event": "Fields buys AMD (reported as $50,001-$100,000)."
+   },
+   {
+    "date": "2026-07-21",
+    "event": "Fields says he will not seek reelection to Congress after his district was redrawn, and will run for the state Senate."
+   },
+   {
+    "date": "2026-11-03",
+    "event": "AMD reports Q3 results: record revenue and a higher 2027 outlook. Midterm elections held the same day."
+   },
+   {
+    "date": "2026-11-05",
+    "event": "AMD falls 17.3% in a chip selloff."
+   },
+   {
+    "date": "2026-11-09",
+    "event": "Fields sells Nvidia in three accounts (reported in the Dec. 31 filing)."
+   },
+   {
+    "date": "2026-11-12",
+    "event": "Nvidia announces CEO Jensen Huang's resignation amid a national security scandal."
+   },
+   {
+    "date": "2026-11-13",
+    "event": "Fields's first AMD buy in this cluster ($15,001-$50,000); AMD falls about 8.8%."
+   },
+   {
+    "date": "2026-11-17",
+    "event": "Second AMD buy ($15,001-$50,000), a day after a 5.6% drop."
+   },
+   {
+    "date": "2026-11-19",
+    "event": "Short seller Hunterbrook alleges China export-control exposure, which AMD disputes. Fields buys $50,001-$100,000."
+   },
+   {
+    "date": "2026-11-20",
+    "event": "AMD falls 13.25% as the AI chip selloff deepens."
+   },
+   {
+    "date": "2026-11-23",
+    "event": "AMD rebounds about 6.8%; Nvidia rehires Huang; AMD files to register about 337 million shares for resale."
+   },
+   {
+    "date": "2026-11-24",
+    "event": "AMD closes at $413.27, down 8.9%. Fields buys $100,001-$250,000."
+   },
+   {
+    "date": "2026-12-01",
+    "event": "Huang appears before House investigators on Nvidia chip export compliance."
+   },
+   {
+    "date": "2026-12-21",
+    "event": "House passes an AI chip export control package 331-0."
+   },
+   {
+    "date": "2026-12-31",
+    "event": "Fields's transaction report is filed. AMD closes at $466.37, 12.8% above the Nov. 24 close."
+   }
+  ]
+ },
+ "generated": "2027-01-02",
+ "id": "e67da621d32d",
+ "model": "claude-sonnet-5-6",
+ "price_context": {
+  "close_on_trade_date": 413.27,
+  "latest_close": 466.37,
+  "latest_date": "2026-12-31",
+  "pct_30d_before_trade": -20.0,
+  "pct_since_trade": 12.8
+ },
+ "searches": 8,
+ "trade": {
+  "asset": "Advanced Micro Devices, Inc.",
+  "chamber": "House",
+  "committees": [
+   "House Committee on Financial Services"
+  ],
+  "filed": "2026-12-31",
+  "location": "LA-6",
+  "name": "Cleo Fields",
+  "party": "D",
+  "role": null,
+  "ticker": "AMD",
+  "title": "Representative",
+  "trade_date": "2026-11-24",
+  "type": "Purchase",
+  "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036842.pdf"
+ }
+}

@@ -35730,6 +35730,371 @@
   "v": 2,
   "year": 2026
  },
+ "20036842": {
+  "dist": "LA06",
+  "doc": "20036842",
+  "filed": "2026-12-31",
+  "first": "Cleo",
+  "last": "Fields",
+  "readable": true,
+  "trades": [
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Advanced Micro Devices, Inc.",
+    "owner": "Self",
+    "ticker": "AMD",
+    "trade_date": "2026-11-13",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$100,001 - $250,000",
+    "asset": "Advanced Micro Devices, Inc.",
+    "owner": "Self",
+    "ticker": "AMD",
+    "trade_date": "2026-11-24",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Advanced Micro Devices, Inc.",
+    "owner": "Self",
+    "ticker": "AMD",
+    "trade_date": "2026-11-17",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$50,001 - $100,000",
+    "asset": "Advanced Micro Devices, Inc.",
+    "owner": "Self",
+    "ticker": "AMD",
+    "trade_date": "2026-11-19",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Alphabet Inc. - Class A Common Stock",
+    "owner": "Self",
+    "ticker": "GOOGL",
+    "trade_date": "2026-12-08",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Alphabet Inc. - Class C Capital Stock",
+    "owner": "Self",
+    "ticker": "GOOG",
+    "trade_date": "2026-12-01",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$100,001",
+    "asset": "Alphabet Inc. - Class C Capital Stock",
+    "owner": "Self",
+    "ticker": "GOOG",
+    "trade_date": "2026-11-24",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$250,001 - $500,000",
+    "asset": "Alphabet Inc. - Class C Capital Stock",
+    "owner": "Self",
+    "ticker": "GOOG",
+    "trade_date": "2026-11-24",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Amazon.com, Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "AMZN",
+    "trade_date": "2026-12-01",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$50,001",
+    "asset": "Anthropic, PBC - Class A Common - Stock",
+    "owner": "Self",
+    "ticker": "ANT",
+    "trade_date": "2026-12-08",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$100,001 - $250,000",
+    "asset": "Anthropic, PBC - Class A Common Stock",
+    "owner": "Self",
+    "ticker": "ANT",
+    "trade_date": "2026-12-01",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$100,001",
+    "asset": "Anthropic, PBC - Class A Common - Stock",
+    "owner": "Self",
+    "ticker": "ANT",
+    "trade_date": "2026-12-01",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Anthropic, PBC - Class A Common Stock",
+    "owner": "Self",
+    "ticker": "ANT",
+    "trade_date": "2026-11-24",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$100,001",
+    "asset": "Anthropic, PBC - Class A Common - Stock",
+    "owner": "Self",
+    "ticker": "ANT",
+    "trade_date": "2026-11-19",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Anthropic, PBC - Class A Common Stock",
+    "owner": "Self",
+    "ticker": "ANT",
+    "trade_date": "2026-11-19",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Anthropic, PBC - Class A Common Stock",
+    "owner": "Self",
+    "ticker": "ANT",
+    "trade_date": "2026-11-19",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$50,001 - $100,000",
+    "asset": "Anthropic, PBC - Class A Common Stock",
+    "owner": "Self",
+    "ticker": "ANT",
+    "trade_date": "2026-11-19",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$50,001",
+    "asset": "Anthropic, PBC - Class A Common - Stock",
+    "owner": "Self",
+    "ticker": "ANT",
+    "trade_date": "2026-11-19",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$100,001 - $250,000",
+    "asset": "Anthropic, PBC - Class A Common Stock",
+    "owner": "Self",
+    "ticker": "ANT",
+    "trade_date": "2026-11-19",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Apple Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "AAPL",
+    "trade_date": "2026-11-16",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$250,001 - $500,000",
+    "asset": "Apple Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "AAPL",
+    "trade_date": "2026-11-30",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$50,001",
+    "asset": "Apple Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "AAPL",
+    "trade_date": "2026-12-01",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$50,001 - $100,000",
+    "asset": "Apple Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "AAPL",
+    "trade_date": "2026-12-04",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Apple Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "AAPL",
+    "trade_date": "2026-12-01",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Intel Corporation - Common Stock",
+    "owner": "Self",
+    "ticker": "INTC",
+    "trade_date": "2026-11-30",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "lululemon athletica inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "LULU",
+    "trade_date": "2026-12-08",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Micron Technology, Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "MU",
+    "trade_date": "2026-11-17",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Micron Technology, Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "MU",
+    "trade_date": "2026-11-13",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Microsoft Corporation - Common Stock",
+    "owner": "Self",
+    "ticker": "MSFT",
+    "trade_date": "2026-12-10",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Microsoft Corporation - Common Stock",
+    "owner": "Self",
+    "ticker": "MSFT",
+    "trade_date": "2026-12-01",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$50,001",
+    "asset": "Netflix, Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "NFLX",
+    "trade_date": "2026-12-08",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Netflix, Inc. - Common Stock",
+    "owner": "Self",
+    "ticker": "NFLX",
+    "trade_date": "2026-11-19",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$100,001 - $250,000",
+    "asset": "NVIDIA Corporation - Common Stock",
+    "owner": "Self",
+    "ticker": "NVDA",
+    "trade_date": "2026-11-24",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$5,000,001",
+    "asset": "NVIDIA Corporation - Common Stock",
+    "owner": "Self",
+    "ticker": "NVDA",
+    "trade_date": "2026-11-09",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,000,001 - $5,000,000",
+    "asset": "NVIDIA Corporation - Common Stock",
+    "owner": "Self",
+    "ticker": "NVDA",
+    "trade_date": "2026-11-09",
+    "type": "Sale"
+   },
+   {
+    "amount": "$1,000,001",
+    "asset": "NVIDIA Corporation - Common Stock",
+    "owner": "Self",
+    "ticker": "NVDA",
+    "trade_date": "2026-11-09",
+    "type": "Sale"
+   },
+   {
+    "amount": "$250,001 - $500,000",
+    "asset": "NVIDIA Corporation - Common Stock",
+    "owner": "Self",
+    "ticker": "NVDA",
+    "trade_date": "2026-11-23",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$50,001",
+    "asset": "NVIDIA Corporation - Common Stock",
+    "owner": "Self",
+    "ticker": "NVDA",
+    "trade_date": "2026-11-24",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$50,001 - $100,000",
+    "asset": "Space Exploration Technologies Corp. - Class A Common Stock",
+    "owner": "Self",
+    "ticker": "SPCX",
+    "trade_date": "2026-11-24",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Space Exploration Technologies Corp. - Class A Common Stock",
+    "owner": "Self",
+    "ticker": "SPCX",
+    "trade_date": "2026-11-30",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$100,001",
+    "asset": "Space Exploration Technologies Corp. - - Class A Common Stock",
+    "owner": "Self",
+    "ticker": "SPCX",
+    "trade_date": "2026-12-10",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$1,001 - $15,000",
+    "asset": "Space Exploration Technologies Corp. - Class A Common Stock",
+    "owner": "Self",
+    "ticker": "SPCX",
+    "trade_date": "2026-12-10",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$100,001",
+    "asset": "Space Exploration Technologies Corp. - - Class A Common Stock",
+    "owner": "Self",
+    "ticker": "SPCX",
+    "trade_date": "2026-12-01",
+    "type": "Purchase"
+   },
+   {
+    "amount": "$15,001 - $50,000",
+    "asset": "Taiwan Semiconductor Manufacturing Company Ltd.",
+    "owner": "Self",
+    "ticker": "TSM",
+    "trade_date": "2026-12-01",
+    "type": "Purchase"
+   }
+  ],
+  "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036842.pdf",
+  "v": 2,
+  "year": 2026
+ },
  "20036844": {
   "dist": "NJ07",
   "doc": "20036844",
@@ -39091,6 +39456,18 @@
   "readable": false,
   "trades": [],
   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116452.pdf",
+  "v": 2,
+  "year": 2026
+ },
+ "9116458": {
+  "dist": "GA06",
+  "doc": "9116458",
+  "filed": "2026-12-22",
+  "first": "Lucia Kay Ms",
+  "last": "McBath",
+  "readable": false,
+  "trades": [],
+  "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116458.pdf",
   "v": 2,
   "year": 2026
  }

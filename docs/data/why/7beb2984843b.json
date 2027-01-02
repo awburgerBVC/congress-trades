@@ -1,0 +1,184 @@
+{
+ "amounts": [
+  {
+   "amount": "$100,001 - $250,000",
+   "owner": "Self"
+  }
+ ],
+ "analysis": {
+  "caveats": "Amounts are broad ranges, so the share of the sold position that was repurchased cannot be calculated precisely. The Nov. 24 trade was disclosed 37 days later, within the 45-day limit. The same report was reportedly 7 days past that limit for the Nov. 9 sales. The supplied trade list shows two Nov. 9 sales, while news reports describe three. Secondary sources differ on which accounts held some of the trades, and I saw only excerpts of the official filing. Tax-loss harvesting looks unlikely as the main motive for the round trip, because buying back within 30 days can disallow a loss in a taxable account and IRA sales produce no deductible loss; his cost basis is unknown. Routine rebalancing or liquidity needs cannot be ruled out. Timing alone is not evidence of wrongdoing.",
+  "committee_relevance": "Limited on the evidence found. Fields sits on House Financial Services, and one tracker lists him on its Capital Markets, Financial Institutions, and Oversight and Investigations subcommittees. The committee oversees the SEC, which is reported to be investigating Nvidia, but I found no Financial Services hearing, bill or briefing on Nvidia around the trade. The congressional hearings I found were before other panels. Nvidia's board cited input from senior U.S. government officials in reinstating Huang; nothing found indicates Fields had any part in or advance knowledge of that. The purchase followed the public announcement.",
+  "likely_reasons": [
+   {
+    "confidence": "medium",
+    "evidence": "Nvidia announced Huang's reinstatement on Nov. 23 and the stock rallied sharply. Fields' disclosures show Nvidia buys on Nov. 23 and Nov. 24. The link between the news and the trades is inference.",
+    "reason": "Buying back some exposure after the leadership crisis appeared resolved"
+   },
+   {
+    "confidence": "medium",
+    "evidence": "After the Nov. 9 sales, the filing shows purchases of AMD, Alphabet, Apple and other technology companies, plus renewed but much smaller Nvidia buys.",
+    "reason": "Part of a broader repositioning from one concentrated holding into a wider set of AI and tech names"
+   },
+   {
+    "confidence": "low",
+    "evidence": "He was overwhelmingly a buyer of Nvidia in 2025-2026. At the Nov. 24 close of $155.38, the stock was down 26.3% over the prior 30 days, even after the reinstatement rally. A valuation-driven motive is speculative.",
+    "reason": "Resuming a long-running habit of accumulating Nvidia, including after price declines"
+   },
+   {
+    "confidence": "low",
+    "evidence": "He announced in July 2026 that he would not seek re-election to Congress. Nothing found ties this to the timing or size of the Nvidia trades.",
+    "reason": "Portfolio changes connected to leaving Congress (speculative)"
+   }
+  ],
+  "pattern": "Fields has been a frequent, mostly buy-side trader. One tracker counted 49 Nvidia purchases and 1 sale from February 2025 through early October 2026, including heavy buying in mid-2025. The Nov. 9 sales were a sharp departure from that pattern. The trades are listed as his own, in Morgan Stanley E*TRADE accounts, including an IRA and a law firm account. I found no evidence either way on whether someone else makes the investment decisions; the brokerage's name does not show professional management.",
+  "sources": [
+   {
+    "title": "House Clerk Periodic Transaction Report 20036842 (Cleo Fields)",
+    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036842.pdf"
+   },
+   {
+    "title": "Daily Letter: Cleo Fields Files Late on $7 Million to $35 Million in Nvidia Sales",
+    "url": "https://dailyletter.us/story/cleo-fields-files-late-on-7-million-to-35-million-in-nvidia-sales"
+   },
+   {
+    "title": "Investing.com: Nvidia sale by Cleo Fields tops reported stock transactions",
+    "url": "https://www.investing.com/news/company-news/nvidia-sale-by-cleo-fields-tops-reported-stock-transactions-93CH-5109701"
+   },
+   {
+    "title": "The Inference: Rep. Cleo Fields sold up to $35 million of Nvidia",
+    "url": "https://theinference.org/article/rep-cleo-fields-sold-as-much-as-35-million-of-nvidia-in-one-day"
+   },
+   {
+    "title": "Yahoo Finance: Nvidia live updates after Huang's resignation",
+    "url": "https://finance.yahoo.com/technology/live/nvidia-live-updates-following-jensen-huangs-resignation-as-ceo-allegations-of-a-third-affair-emerge-195535310.html"
+   },
+   {
+    "title": "Nvidia 8-K exhibit: CEO Transition",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm"
+   },
+   {
+    "title": "Nvidia press release: Board Reinstates Jensen Huang",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm"
+   },
+   {
+    "title": "Yahoo Finance: Nvidia stock has best day since May 2003",
+    "url": "https://finance.yahoo.com/technology/article/nvidia-reinstates-jensen-huang-as-ceo-stock-rockets-141145439.html"
+   },
+   {
+    "title": "CNBC: Nvidia Q3 fiscal 2027 earnings report",
+    "url": "https://www.cnbc.com/2026/11/17/nvidia-nvda-earnings-report-q3-2027.html"
+   },
+   {
+    "title": "Al Jazeera: Nvidia board reinstates Jensen Huang as CEO",
+    "url": "https://www.aljazeera.com/economy/2026/11/23/nvidia-board-reinstates-jensen-huang-as-ceo"
+   },
+   {
+    "title": "TECHi: Nvidia delays 10-Q over material weaknesses",
+    "url": "https://www.techi.com/nvidia-delays-10-q-material-weaknesses-late-filing-notice/"
+   },
+   {
+    "title": "NPR: Nvidia's CEO returns to the Hill",
+    "url": "https://www.npr.org/2026/12/10/nx-s1-6069777/nvidias-ceo-jensen-huang-returns-to-the-hill-for-another-congressional-hearing"
+   },
+   {
+    "title": "StockCircle: Cleo Fields Trades",
+    "url": "https://stockcircle.com/congress-stock-trades/cleo-fields"
+   },
+   {
+    "title": "YieldTheory: Cleo Fields stock trades",
+    "url": "https://www.yieldtheory.app/politician-trades/cleo-fields"
+   },
+   {
+    "title": "Roll Call: Cleo Fields forgoes reelection",
+    "url": "https://rollcall.com/2026/07/21/louisianas-cleo-fields-forgoes-reelection-after-redistricting-eliminated-his-seat/"
+   }
+  ],
+  "summary": "Fields' Nov. 24 purchase looks like a small, partial re-entry into Nvidia, made one day after Jensen Huang's reinstatement and about two weeks after Fields sold $7M-$35M of the stock. This is inferred from timing, since no stated reason was found, and the news involved was public. The shares were down about 13% from the trade-date close as of Dec. 31.",
+  "timeline": [
+   {
+    "date": "2026-07-21",
+    "event": "Fields announces he will not seek re-election to Congress and will run for the Louisiana Senate"
+   },
+   {
+    "date": "2026-10-01",
+    "event": "Fields buys $1,001-$15,000 of NVDA"
+   },
+   {
+    "date": "2026-11-08",
+    "event": "Huang admits to an affair amid the scandal"
+   },
+   {
+    "date": "2026-11-09",
+    "event": "Fields sells NVDA; reports describe three sales totaling $7M-$35M"
+   },
+   {
+    "date": "2026-11-12",
+    "event": "Huang resigns; CFO Colette Kress becomes interim CEO"
+   },
+   {
+    "date": "2026-11-17",
+    "event": "Nvidia beats estimates and issues strong guidance"
+   },
+   {
+    "date": "2026-11-18",
+    "event": "Shares close down about 2.9% despite the results"
+   },
+   {
+    "date": "2026-11-23",
+    "event": "Huang is reinstated and shares jump more than 30%; Fields buys $250,001-$500,000"
+   },
+   {
+    "date": "2026-11-24",
+    "event": "Fields buys $100,001-$250,000 (the trade analyzed here)"
+   },
+   {
+    "date": "2026-12-01",
+    "event": "Huang testifies before House committee leaders in a closed session"
+   },
+   {
+    "date": "2026-12-03",
+    "event": "Huang testifies before the Senate Banking Committee"
+   },
+   {
+    "date": "2026-12-04",
+    "event": "Nvidia files notice that its 10-Q will be late and discloses material control weaknesses; shares fall 7.8%"
+   },
+   {
+    "date": "2026-12-10",
+    "event": "Huang appears at a classified House Intelligence Committee hearing"
+   },
+   {
+    "date": "2026-12-31",
+    "event": "Fields files the transaction report; NVDA closes at $134.85"
+   }
+  ]
+ },
+ "generated": "2027-01-02",
+ "id": "7beb2984843b",
+ "model": "claude-sonnet-5-6",
+ "price_context": {
+  "close_on_trade_date": 155.38,
+  "latest_close": 134.85,
+  "latest_date": "2026-12-31",
+  "pct_30d_before_trade": -26.3,
+  "pct_since_trade": -13.1
+ },
+ "searches": 8,
+ "trade": {
+  "asset": "NVIDIA Corporation - Common Stock",
+  "chamber": "House",
+  "committees": [
+   "House Committee on Financial Services"
+  ],
+  "filed": "2026-12-31",
+  "location": "LA-6",
+  "name": "Cleo Fields",
+  "party": "D",
+  "role": null,
+  "ticker": "NVDA",
+  "title": "Representative",
+  "trade_date": "2026-11-24",
+  "type": "Purchase",
+  "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036842.pdf"
+ }
+}

@@ -1,0 +1,167 @@
+{
+ "amounts": [
+  {
+   "amount": "$100,001 - $250,000",
+   "owner": "Self"
+  },
+  {
+   "amount": "$250,001 - $500,000",
+   "owner": "Self"
+  }
+ ],
+ "analysis": {
+  "caveats": "Amounts are ranges, so exact size and net exposure are unknown. This trade was filed within the 45-day limit, but one outlet reports the November 9 Nvidia sales in the same filing were filed late. The assignment of the two Alphabet lots to particular accounts (apparently an IRA and E*TRADE #2) rests on a fragmented text extract of the filing. Trade history comes partly from third-party trackers whose counts differ. One outlet refers to a witness list that includes Alphabet's CEO; I could not identify or verify that event, and it should be checked before ruling out a closer congressional link. The stated motives are inferences.",
+  "committee_relevance": "Indirect. House Financial Services covers AI in finance; a Google Cloud representative testified at a committee AI hearing in December 2025, and the committee held a hearing touching on AI on December 2, 2026, eight days after the trade. The witness list reported for that hearing did not include Google. Fields has been reported to sit on the Capital Markets and Oversight and Investigations subcommittees. Alphabet's main price drivers at the time (earnings, capital spending, debt markets) were public and not specific to this committee. Any timing overlap is not evidence of wrongdoing.",
+  "likely_reasons": [
+   {
+    "confidence": "medium",
+    "evidence": "The December 31 report shows three Nvidia sales dated November 9, followed by purchases of Alphabet, AMD, Amazon, Apple, Microsoft, Anthropic, SpaceX and others, plus some Nvidia buybacks. The sales are far larger than the Alphabet buys. The link between sale proceeds and this purchase is inference, and the buybacks show he did not abandon Nvidia.",
+    "reason": "Reallocating after the large Nvidia sales, spreading money across AI and tech companies"
+   },
+   {
+    "confidence": "medium",
+    "evidence": "GOOG was down 12.8% in the 30 days before the trade. Reporting ties the weakness to negative free cash flow, very high AI capital spending, concern about search ad monetization, borrowing and credit-risk worries, and a broad AI selloff. That he saw this as a bargain is inference.",
+    "reason": "Buying Alphabet after a steep decline"
+   },
+   {
+    "confidence": "high",
+    "evidence": "Third-party trackers showed many GOOG and GOOGL purchases and no sales in their data through October 2026, including large buys in January and February 2026. He also bought GOOG on September 14 and December 1.",
+    "reason": "Continuation of a long-running habit of accumulating Alphabet and large tech stocks"
+   }
+  ],
+  "pattern": "Fields is a very active, mostly buy-side trader concentrated in large tech and semiconductor stocks, with Nvidia, Apple and Alphabet among his most traded. The November 9 Nvidia sales are a notable departure in size. His 2025 Oracle purchases and later Netflix purchases drew press scrutiny. He has denied using inside information and said he intends to keep trading. Reports note the trades run through Morgan Stanley E*TRADE accounts; I could not establish whether he or an adviser directs them.",
+  "sources": [
+   {
+    "title": "House Clerk Periodic Transaction Report 20036842 (Cleo Fields)",
+    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036842.pdf"
+   },
+   {
+    "title": "The Inference: Fields sold Nvidia and bought AI stocks",
+    "url": "https://theinference.org/article/rep-cleo-fields-sold-as-much-as-35-million-of-nvidia-in-one-day"
+   },
+   {
+    "title": "Daily Letter: Fields files late on Nvidia sales",
+    "url": "https://dailyletter.us/story/cleo-fields-files-late-on-7-million-to-35-million-in-nvidia-sales"
+   },
+   {
+    "title": "Investing.com: Nvidia sale by Cleo Fields tops reported transactions",
+    "url": "https://ca.investing.com/news/stock-market-news/nvidia-sale-by-cleo-fields-tops-reported-stock-transactions-93CH-5033993"
+   },
+   {
+    "title": "Implicator: Alphabet loses $500 billion as AI spending pushes cash flow negative",
+    "url": "https://www.implicator.ai/alphabets-stock-falls-12-3-wiping-record-500b-market-cap/"
+   },
+   {
+    "title": "MarketBeat: Alphabet stock falls 1.1% (Nov 24)",
+    "url": "https://www.marketbeat.com/instant-alerts/price-alphabet-nasdaq-googl-stock-falls-11-whats-next-2026-11-24/"
+   },
+   {
+    "title": "Gotrade: Google stock falls as AI stocks slide (Nov 5)",
+    "url": "https://www.heygotrade.com/en/news/google-googl-stock-news-november-6-2026/"
+   },
+   {
+    "title": "TIKR: Alphabet falls on AI credit fears",
+    "url": "https://www.tikr.com/blog/alphabet-falls-4-on-ai-credit-fears-as-strategist-warns-capex-is-as-good-as-it-gets"
+   },
+   {
+    "title": "SEC: Alphabet Canadian-dollar notes pricing term sheet",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001652044/000119312526469213/d21316dfwp.htm"
+   },
+   {
+    "title": "Credit and Collection News: HFSC December 2, 2026 hearing",
+    "url": "https://www.creditandcollectionnews.com/house-financial-services-committee-examines-the-future-of-financial-services-innovation-artificial-intelligence-payments-and-consumer-protection/"
+   },
+   {
+    "title": "Citizen Portal: HFSC AI hearing with Google Cloud testimony",
+    "url": "https://citizenportal.ai/articles/7517680/federal/legislative/house/house-committee/house-committee-on-financial-services/house-financial-services-hearing-highlights-industry-push-for-federal-ai-standards-and-consumer-advocates-call-for-enforceable-safeguards"
+   },
+   {
+    "title": "WAFB: Rep. Cleo Fields buys Oracle stock before TikTok deal",
+    "url": "https://www.wafb.com/2025/10/04/rep-cleo-fields-buys-oracle-stock-before-tiktok-deal/"
+   },
+   {
+    "title": "Audacy WWL: Fields denies insider trading allegations",
+    "url": "https://www.audacy.com/wwl/news/local/congressman-cleo-fields-denies-insider-trading-allegations"
+   },
+   {
+    "title": "Washington Sun: Fields Netflix stock buying",
+    "url": "https://www.washingtonsun.com/money/cleo-fields-stock-netflix-paramount-merger-donald-trump?redirected=notus_org"
+   },
+   {
+    "title": "Yield Theory: Cleo Fields stock trades",
+    "url": "https://www.yieldtheory.app/politician-trades/cleo-fields"
+   }
+  ],
+  "summary": "Fields bought roughly $350,000 to $750,000 of GOOG on November 24 (two lots), about two weeks after reporting Nvidia sales of $7 million to $35 million, and as part of many tech and AI purchases. The most plausible reading is that he moved some money from Nvidia into other AI-related names, including a beaten-down Alphabet he had bought many times before. I found no evidence linking the trade to non-public information, and no statement from him explaining it.",
+  "timeline": [
+   {
+    "date": "2026-09-14",
+    "event": "Fields buys $1,001-$15,000 of GOOG."
+   },
+   {
+    "date": "2026-10-29",
+    "event": "KeyCorp lowers its Alphabet price target; around this time the stock drops about 13% after quarterly results (the exact day of the drop is my inference)."
+   },
+   {
+    "date": "2026-11-05",
+    "event": "AI stocks sell off after the midterm elections; GOOGL falls 2.2%, with media citing fears of tougher AI regulation and slower data center construction."
+   },
+   {
+    "date": "2026-11-09",
+    "event": "Fields sells Nvidia in three transactions totaling $7 million to $35 million (disclosed December 31)."
+   },
+   {
+    "date": "2026-11-19",
+    "event": "Alphabet prices a Canadian-dollar bond offering, part of its borrowing during the AI buildout."
+   },
+   {
+    "date": "2026-11-24",
+    "event": "Fields buys GOOG in two lots ($100,001-$250,000 and $250,001-$500,000); GOOG closes at $276.58. Alphabet's Canadian-dollar notes offering closes."
+   },
+   {
+    "date": "2026-11-25",
+    "event": "Alphabet falls further amid worries about AI spending and record costs to insure its debt."
+   },
+   {
+    "date": "2026-12-01",
+    "event": "Fields buys another $15,001-$50,000 of GOOG."
+   },
+   {
+    "date": "2026-12-02",
+    "event": "House Financial Services holds a full committee hearing on the future of financial services, including AI."
+   },
+   {
+    "date": "2026-12-31",
+    "event": "Fields signs and files the report, 37 days after the November 24 trade. GOOG closes at $277.68, up 0.5% from the trade date close."
+   }
+  ]
+ },
+ "generated": "2027-01-02",
+ "id": "872c6fb156f3",
+ "model": "claude-sonnet-5-6",
+ "price_context": {
+  "close_on_trade_date": 276.58,
+  "latest_close": 277.68,
+  "latest_date": "2026-12-31",
+  "pct_30d_before_trade": -12.8,
+  "pct_since_trade": 0.5
+ },
+ "searches": 8,
+ "trade": {
+  "asset": "Alphabet Inc. - Class C Capital Stock",
+  "chamber": "House",
+  "committees": [
+   "House Committee on Financial Services"
+  ],
+  "filed": "2026-12-31",
+  "location": "LA-6",
+  "name": "Cleo Fields",
+  "party": "D",
+  "role": null,
+  "ticker": "GOOG",
+  "title": "Representative",
+  "trade_date": "2026-11-24",
+  "type": "Purchase",
+  "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036842.pdf"
+ }
+}
